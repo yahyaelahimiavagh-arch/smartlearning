@@ -1,0 +1,268 @@
+{
+  "schema_version": 1,
+  "course_id": "en",
+  "lesson_id": "EN-PREA1-001",
+  "content_version": 1,
+  "items": [
+    {
+      "item_id": "P01",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل کوچک حرف نمایش‌داده‌شده را انتخاب کن.",
+      "stimulus": "A",
+      "choices": [
+        "b",
+        "a",
+        "c"
+      ],
+      "answer": [
+        "a"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل بزرگ و کوچک این حرف A و a هستند. به شکل خود حرف دقت کن، نه موقعیت آن.",
+      "error_codes": [
+        "letter_case"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "P02",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل بزرگ این حرف را انتخاب کن.",
+      "stimulus": "b",
+      "choices": [
+        "D",
+        "C",
+        "B"
+      ],
+      "answer": [
+        "B"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل بزرگ و کوچک این حرف B و b هستند. به شکل خود حرف دقت کن، نه موقعیت آن.",
+      "error_codes": [
+        "letter_case"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "P03",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل کوچک را پیدا کن.",
+      "stimulus": "C",
+      "choices": [
+        "a",
+        "d",
+        "c"
+      ],
+      "answer": [
+        "c"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل بزرگ و کوچک این حرف C و c هستند. به شکل خود حرف دقت کن، نه موقعیت آن.",
+      "error_codes": [
+        "letter_case"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "P04",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل بزرگ هم‌نام را پیدا کن.",
+      "stimulus": "d",
+      "choices": [
+        "B",
+        "D",
+        "E"
+      ],
+      "answer": [
+        "D"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل بزرگ و کوچک این حرف D و d هستند. به شکل خود حرف دقت کن، نه موقعیت آن.",
+      "error_codes": [
+        "letter_confusion"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "P05",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل کوچک را انتخاب کن.",
+      "stimulus": "E",
+      "choices": [
+        "e",
+        "f",
+        "g"
+      ],
+      "answer": [
+        "e"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل بزرگ و کوچک این حرف E و e هستند. به شکل خود حرف دقت کن، نه موقعیت آن.",
+      "error_codes": [
+        "letter_case"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "P06",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل بزرگ را انتخاب کن.",
+      "stimulus": "f",
+      "choices": [
+        "E",
+        "G",
+        "F"
+      ],
+      "answer": [
+        "F"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل بزرگ و کوچک این حرف F و f هستند. به شکل خود حرف دقت کن، نه موقعیت آن.",
+      "error_codes": [
+        "letter_case"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "P07",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل کوچک هم‌نام را پیدا کن.",
+      "stimulus": "G",
+      "choices": [
+        "c",
+        "g",
+        "d"
+      ],
+      "answer": [
+        "g"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل بزرگ و کوچک این حرف G و g هستند. به شکل خود حرف دقت کن، نه موقعیت آن.",
+      "error_codes": [
+        "letter_confusion"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "P08",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "در ردیف بالا، حرف کوچک هم‌نام D کدام است؟",
+      "stimulus": "b  a  d",
+      "choices": [
+        "b",
+        "a",
+        "d"
+      ],
+      "answer": [
+        "d"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل بزرگ و کوچک این حرف D و d هستند. به شکل خود حرف دقت کن، نه موقعیت آن.",
+      "error_codes": [
+        "letter_confusion"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "P09",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "در ردیف بالا، کدام حرف بزرگ هم‌نام f است؟",
+      "stimulus": "E  F  C",
+      "choices": [
+        "E",
+        "F",
+        "C"
+      ],
+      "answer": [
+        "F"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل بزرگ و کوچک این حرف F و f هستند. به شکل خود حرف دقت کن، نه موقعیت آن.",
+      "error_codes": [
+        "letter_confusion"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "P10",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "کدام حرف کوچک هم‌نام C است؟",
+      "stimulus": "g  e  c",
+      "choices": [
+        "g",
+        "e",
+        "c"
+      ],
+      "answer": [
+        "c"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل بزرگ و کوچک این حرف C و c هستند. به شکل خود حرف دقت کن، نه موقعیت آن.",
+      "error_codes": [
+        "letter_confusion"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "P11",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "short_answer",
+      "instruction": "شکل بزرگ حرف اول ردیف را تایپ کن.",
+      "stimulus": "a  g  f  d",
+      "choices": [],
+      "answer": [
+        "A"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "پاسخ A است؛ حرف اول a بود.",
+      "error_codes": [
+        "letter_case"
+      ],
+      "role": "primary",
+      "media_ref": null
+    }
+  ]
+}
