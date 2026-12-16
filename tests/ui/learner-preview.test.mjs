@@ -10,6 +10,7 @@ function uiTests(html){
   click(){if(!this.disabled)return this.listeners.click?.()}focus(){}select(){}
  }
  const els=Object.fromEntries([...html.matchAll(/\bid="([^"]+)"/g)].map(x=>[x[1],new El()]));
+ for(const id of ["fatal","exam","result","practice-next","practice-done","prompt"])els[id].hidden=true;
  els.bundle.textContent=html.match(/<script type="application\/json" id="bundle">([\s\S]*?)<\/script>/)[1];
  const data=JSON.parse(els.bundle.textContent);els.mode.value="practice";
  const doc={getElementById:id=>els[id],createElement:t=>new El(t)};
