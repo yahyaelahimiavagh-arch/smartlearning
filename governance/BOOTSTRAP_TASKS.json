@@ -1,0 +1,98 @@
+{
+  "plan_version": "1.0",
+  "phase": "P00",
+  "active_task": "P00-T01",
+  "phase_gate": "PENDING_INDEPENDENT_REVIEW",
+  "tasks": [
+    {
+      "id": "P00-T01",
+      "phase": "P00",
+      "executor": "chatgpt",
+      "reviewer": "gemini",
+      "objective": "Verify repository and foundation documents.",
+      "depends_on": [],
+      "allowed_paths": [
+        "MASTER_PLAN.md",
+        "AGENTS.md",
+        "PROJECT_CONSTITUTION.md",
+        "DECISIONS.md",
+        "governance/GLOBAL_PROJECT_GOVERNANCE.md"
+      ],
+      "expected_deliverables": [
+        "MASTER_PLAN.md",
+        "AGENTS.md",
+        "PROJECT_CONSTITUTION.md",
+        "DECISIONS.md",
+        "governance/GLOBAL_PROJECT_GOVERNANCE.md"
+      ],
+      "acceptance": [
+        "Repository access verified; public visibility matches owner override.",
+        "Master plan v1.0 preserved; instructions and shared governance consistent.",
+        "Independent review of actual committed files."
+      ],
+      "max_revisions": 2,
+      "review_rounds_per_attempt": 1,
+      "publishable": false,
+      "status": "REVIEW_READY",
+      "deliverables_prepared": true
+    },
+    {
+      "id": "P00-T02",
+      "phase": "P00",
+      "executor": "chatgpt",
+      "reviewer": "gemini",
+      "objective": "Verify isolated hosting directory and authorized access.",
+      "depends_on": [
+        "P00-T01"
+      ],
+      "allowed_paths": [
+        "evidence/P00-foundation.md"
+      ],
+      "expected_deliverables": [
+        "evidence/P00-foundation.md"
+      ],
+      "acceptance": [
+        "Owner-supplied SSH output confirms intended directory existed and was empty on creation.",
+        "No credentials or account-specific filesystem paths in public evidence.",
+        "Independent reviewer acknowledges evidence limitations; no deployment claimed."
+      ],
+      "max_revisions": 2,
+      "review_rounds_per_attempt": 1,
+      "publishable": false,
+      "status": "LOCKED",
+      "deliverables_prepared": true
+    },
+    {
+      "id": "P00-T03",
+      "phase": "P00",
+      "executor": "chatgpt",
+      "reviewer": "gemini",
+      "objective": "Register bootstrap tasks and define bounded P01 contract.",
+      "depends_on": [
+        "P00-T02"
+      ],
+      "allowed_paths": [
+        "governance/BOOTSTRAP_TASKS.json",
+        "contracts/bootstrap-task.schema.json",
+        "governance/P01_CONTRACT.md",
+        "evidence/P00-foundation.md",
+        "PROJECT_STATE.md"
+      ],
+      "expected_deliverables": [
+        "governance/BOOTSTRAP_TASKS.json",
+        "contracts/bootstrap-task.schema.json",
+        "governance/P01_CONTRACT.md"
+      ],
+      "acceptance": [
+        "Unique IDs, ordered dependencies, bounded scope and explicit evidence.",
+        "Only one active review task; phase P01 locked until P00 accepted.",
+        "Independent review of registry and contract."
+      ],
+      "max_revisions": 2,
+      "review_rounds_per_attempt": 1,
+      "publishable": false,
+      "status": "LOCKED",
+      "deliverables_prepared": true
+    }
+  ]
+}
