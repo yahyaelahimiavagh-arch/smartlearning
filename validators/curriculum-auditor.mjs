@@ -2,7 +2,7 @@ import {validateLesson,validateContent,validatePractice,validateAssessment,valid
 
 // A deterministic audit, not an AI teacher or a certification of educational quality.
 const normalize=s=>s.normalize("NFKC").toLowerCase().replace(/\s+/gu," ").trim();
-const placeholder=s=>/^(?:todo|tbd|placeholder|lorem ipsum|coming soon|not implemented|sample content|متن نمونه|به زودی)[.!…\s]*$/iu.test(normalize(s))||/\b(?:lorem ipsum|TODO:|TBD:)\b/iu.test(s);
+const placeholder=s=>/^(?:todo|tbd|placeholder|lorem ipsum|coming soon|not implemented|sample content|متن نمونه|به زودی)[.!…\s]*$/iu.test(normalize(s))||/\blorem ipsum\b/iu.test(s)||/^\s*(?:TODO|TBD|PLACEHOLDER)\s*:/iu.test(s);
 const same=(a,b)=>a.length===b.length&&a.every(x=>b.includes(x));
 const unique=a=>new Set(a).size===a.length;
 const stringArray=a=>Array.isArray(a)&&a.every(x=>typeof x==="string"&&x.trim());
@@ -45,6 +45,7 @@ export function auditBundles(plan,bundles,{requireComplete=false}={}){
  const map=auditMap(plan),issues=[...map.issues],notes=[],seenLessons=new Set,seenExplanations=new Map;
  const add=(c,l,d,severity)=>issues.push(format(c,l,d,severity));
  if(!Array.isArray(bundles)||bundles.length===0){add("EMPTY_BATCH",null,"No lesson bundle supplied");return {structural_pass:false,release_ready:false,issues,notes,checked:0};}
+ if(!map.valid)return {structural_pass:false,release_ready:false,issues,notes,checked:0};
  let checked=0;
  const planned=new Map((plan?.lessons||[]).map(l=>[l?.lesson_id,l]));
  const ordered=[...bundles].sort((a,b)=>(a?.lesson?.sequence??0)-(b?.lesson?.sequence??0));
