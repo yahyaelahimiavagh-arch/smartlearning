@@ -1,0 +1,583 @@
+{
+  "schema_version": 1,
+  "map_version": 1,
+  "course_id": "en",
+  "kind": "overview_not_lesson_catalog",
+  "plan": "1.1",
+  "decision": "D008",
+  "sources": [
+    {
+      "id": "COE-CV2020",
+      "url": "https://book.coe.int/en/education-and-modern-languages/8150-common-european-framework-of-reference-for-languages-learning-teaching-assessment-companion-volume.html"
+    },
+    {
+      "id": "COE-DESCRIPTORS",
+      "url": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors-search"
+    },
+    {
+      "id": "COE-GLOBAL",
+      "url": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale"
+    },
+    {
+      "id": "COE-GRID",
+      "url": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-2-cefr-3.3-common-reference-levels-self-assessment-grid"
+    }
+  ],
+  "levels": [
+    {
+      "level": "Pre-A1",
+      "provisional_days": 20,
+      "entry_level": null,
+      "objectives": [
+        {
+          "id": "EN-OV-PRE-A1-L",
+          "skill": "listening",
+          "can_do": "Identify a familiar number, name or basic word from slow repeated audio.",
+          "evidence": "Match new audio to a picture or number.",
+          "prerequisites": [],
+          "spiral_reuse": [],
+          "source_refs": [
+            "COE-CV2020",
+            "COE-DESCRIPTORS"
+          ],
+          "assessment": "independent_receptive_task"
+        },
+        {
+          "id": "EN-OV-PRE-A1-R",
+          "skill": "reading",
+          "can_do": "Recognize familiar signs, letters and very short labels with visual support.",
+          "evidence": "Match unseen examples of taught labels to meanings.",
+          "prerequisites": [],
+          "spiral_reuse": [],
+          "source_refs": [
+            "COE-CV2020",
+            "COE-DESCRIPTORS"
+          ],
+          "assessment": "independent_receptive_task"
+        },
+        {
+          "id": "EN-OV-PRE-A1-SI",
+          "skill": "spoken_interaction",
+          "can_do": "Exchange a greeting and give a name using memorized phrases and support.",
+          "evidence": "Short supported greeting exchange with a new partner prompt.",
+          "prerequisites": [
+            "EN-OV-PRE-A1-L"
+          ],
+          "spiral_reuse": [],
+          "source_refs": [
+            "COE-CV2020",
+            "COE-DESCRIPTORS"
+          ],
+          "assessment": "rubric_or_needs_evaluation"
+        },
+        {
+          "id": "EN-OV-PRE-A1-SP",
+          "skill": "spoken_production",
+          "can_do": "Say basic personal information in isolated words or fixed phrases.",
+          "evidence": "Produce name, origin or another basic detail from visual cues.",
+          "prerequisites": [
+            "EN-OV-PRE-A1-L"
+          ],
+          "spiral_reuse": [],
+          "source_refs": [
+            "COE-CV2020",
+            "COE-DESCRIPTORS"
+          ],
+          "assessment": "rubric_or_needs_evaluation"
+        },
+        {
+          "id": "EN-OV-PRE-A1-W",
+          "skill": "writing",
+          "can_do": "Enter familiar personal details in a simple form or copy a short meaningful phrase.",
+          "evidence": "Complete a new miniature form; distinguish copying from independent recall.",
+          "prerequisites": [
+            "EN-OV-PRE-A1-R"
+          ],
+          "spiral_reuse": [],
+          "source_refs": [
+            "COE-CV2020",
+            "COE-DESCRIPTORS"
+          ],
+          "assessment": "rubric_or_needs_evaluation"
+        }
+      ]
+    },
+    {
+      "level": "A1",
+      "provisional_days": 60,
+      "entry_level": "Pre-A1",
+      "objectives": [
+        {
+          "id": "EN-OV-A1-L",
+          "skill": "listening",
+          "can_do": "Identify essential information in slow everyday questions and simple directions.",
+          "evidence": "Answer questions after a new short everyday audio clip.",
+          "prerequisites": [
+            "EN-OV-PRE-A1-L"
+          ],
+          "spiral_reuse": [
+            "EN-OV-PRE-A1-L"
+          ],
+          "source_refs": [
+            "COE-GLOBAL",
+            "COE-GRID"
+          ],
+          "assessment": "independent_receptive_task"
+        },
+        {
+          "id": "EN-OV-A1-R",
+          "skill": "reading",
+          "can_do": "Find key facts in a short familiar notice, message or form.",
+          "evidence": "Extract specific details from a new short text.",
+          "prerequisites": [
+            "EN-OV-PRE-A1-R"
+          ],
+          "spiral_reuse": [
+            "EN-OV-PRE-A1-R"
+          ],
+          "source_refs": [
+            "COE-GLOBAL",
+            "COE-GRID"
+          ],
+          "assessment": "independent_receptive_task"
+        },
+        {
+          "id": "EN-OV-A1-SI",
+          "skill": "spoken_interaction",
+          "can_do": "Ask and answer simple personal or practical questions with occasional repetition.",
+          "evidence": "Complete a basic information-gap exchange.",
+          "prerequisites": [
+            "EN-OV-PRE-A1-SI",
+            "EN-OV-A1-L"
+          ],
+          "spiral_reuse": [
+            "EN-OV-PRE-A1-SI"
+          ],
+          "source_refs": [
+            "COE-GLOBAL",
+            "COE-GRID"
+          ],
+          "assessment": "rubric_or_needs_evaluation"
+        },
+        {
+          "id": "EN-OV-A1-SP",
+          "skill": "spoken_production",
+          "can_do": "Describe oneself, familiar people or surroundings in short simple sentences.",
+          "evidence": "Give a brief description from new visual cues.",
+          "prerequisites": [
+            "EN-OV-PRE-A1-SP",
+            "EN-OV-A1-L"
+          ],
+          "spiral_reuse": [
+            "EN-OV-PRE-A1-SP"
+          ],
+          "source_refs": [
+            "COE-GLOBAL",
+            "COE-GRID"
+          ],
+          "assessment": "rubric_or_needs_evaluation"
+        },
+        {
+          "id": "EN-OV-A1-W",
+          "skill": "writing",
+          "can_do": "Compose a brief personal message or simple connected details.",
+          "evidence": "Write a short message to a specified recipient.",
+          "prerequisites": [
+            "EN-OV-PRE-A1-W",
+            "EN-OV-A1-R"
+          ],
+          "spiral_reuse": [
+            "EN-OV-PRE-A1-W"
+          ],
+          "source_refs": [
+            "COE-GLOBAL",
+            "COE-GRID"
+          ],
+          "assessment": "rubric_or_needs_evaluation"
+        }
+      ]
+    },
+    {
+      "level": "A2",
+      "provisional_days": 75,
+      "entry_level": "A1",
+      "objectives": [
+        {
+          "id": "EN-OV-A2-L",
+          "skill": "listening",
+          "can_do": "Extract practical details and gist from short routine announcements and exchanges.",
+          "evidence": "Select relevant times, places and actions from novel audio.",
+          "prerequisites": [
+            "EN-OV-A1-L"
+          ],
+          "spiral_reuse": [
+            "EN-OV-A1-L"
+          ],
+          "source_refs": [
+            "COE-GLOBAL",
+            "COE-GRID"
+          ],
+          "assessment": "independent_receptive_task"
+        },
+        {
+          "id": "EN-OV-A2-R",
+          "skill": "reading",
+          "can_do": "Locate relevant facts in short everyday correspondence, schedules or instructions.",
+          "evidence": "Use a new timetable and message to make a practical decision.",
+          "prerequisites": [
+            "EN-OV-A1-R"
+          ],
+          "spiral_reuse": [
+            "EN-OV-A1-R"
+          ],
+          "source_refs": [
+            "COE-GLOBAL",
+            "COE-GRID"
+          ],
+          "assessment": "independent_receptive_task"
+        },
+        {
+          "id": "EN-OV-A2-SI",
+          "skill": "spoken_interaction",
+          "can_do": "Handle a routine transaction and request clarification when needed.",
+          "evidence": "Role-play arranging a service or purchase with an information gap.",
+          "prerequisites": [
+            "EN-OV-A1-SI",
+            "EN-OV-A2-L"
+          ],
+          "spiral_reuse": [
+            "EN-OV-A1-SI"
+          ],
+          "source_refs": [
+            "COE-GLOBAL",
+            "COE-GRID"
+          ],
+          "assessment": "rubric_or_needs_evaluation"
+        },
+        {
+          "id": "EN-OV-A2-SP",
+          "skill": "spoken_production",
+          "can_do": "Describe routines, surroundings or a recent event using linked phrases.",
+          "evidence": "Give an ordered account of a familiar experience.",
+          "prerequisites": [
+            "EN-OV-A1-SP",
+            "EN-OV-A2-L"
+          ],
+          "spiral_reuse": [
+            "EN-OV-A1-SP"
+          ],
+          "source_refs": [
+            "COE-GLOBAL",
+            "COE-GRID"
+          ],
+          "assessment": "rubric_or_needs_evaluation"
+        },
+        {
+          "id": "EN-OV-A2-W",
+          "skill": "writing",
+          "can_do": "Write short practical messages and a simple linked account.",
+          "evidence": "Produce an email or short narrative with required details.",
+          "prerequisites": [
+            "EN-OV-A1-W",
+            "EN-OV-A2-R"
+          ],
+          "spiral_reuse": [
+            "EN-OV-A1-W"
+          ],
+          "source_refs": [
+            "COE-GLOBAL",
+            "COE-GRID"
+          ],
+          "assessment": "rubric_or_needs_evaluation"
+        }
+      ]
+    },
+    {
+      "level": "B1",
+      "provisional_days": 100,
+      "entry_level": "A2",
+      "objectives": [
+        {
+          "id": "EN-OV-B1-L",
+          "skill": "listening",
+          "can_do": "Follow the central message and relevant details of clear speech on familiar topics.",
+          "evidence": "Identify main points and supporting facts from a new account.",
+          "prerequisites": [
+            "EN-OV-A2-L"
+          ],
+          "spiral_reuse": [
+            "EN-OV-A2-L"
+          ],
+          "source_refs": [
+            "COE-GLOBAL",
+            "COE-GRID"
+          ],
+          "assessment": "independent_receptive_task"
+        },
+        {
+          "id": "EN-OV-B1-R",
+          "skill": "reading",
+          "can_do": "Understand the main ideas and relevant information in straightforward factual texts.",
+          "evidence": "Explain key details and reason from a new familiar-topic text.",
+          "prerequisites": [
+            "EN-OV-A2-R"
+          ],
+          "spiral_reuse": [
+            "EN-OV-A2-R"
+          ],
+          "source_refs": [
+            "COE-GLOBAL",
+            "COE-GRID"
+          ],
+          "assessment": "independent_receptive_task"
+        },
+        {
+          "id": "EN-OV-B1-SI",
+          "skill": "spoken_interaction",
+          "can_do": "Manage common travel or work situations and explain a choice or problem.",
+          "evidence": "Negotiate a practical solution and respond to follow-up questions.",
+          "prerequisites": [
+            "EN-OV-A2-SI",
+            "EN-OV-B1-L"
+          ],
+          "spiral_reuse": [
+            "EN-OV-A2-SI"
+          ],
+          "source_refs": [
+            "COE-GLOBAL",
+            "COE-GRID"
+          ],
+          "assessment": "rubric_or_needs_evaluation"
+        },
+        {
+          "id": "EN-OV-B1-SP",
+          "skill": "spoken_production",
+          "can_do": "Give a connected account of experiences, plans or opinions with reasons.",
+          "evidence": "Deliver a short organized account with supporting reasons.",
+          "prerequisites": [
+            "EN-OV-A2-SP",
+            "EN-OV-B1-L"
+          ],
+          "spiral_reuse": [
+            "EN-OV-A2-SP"
+          ],
+          "source_refs": [
+            "COE-GLOBAL",
+            "COE-GRID"
+          ],
+          "assessment": "rubric_or_needs_evaluation"
+        },
+        {
+          "id": "EN-OV-B1-W",
+          "skill": "writing",
+          "can_do": "Write a coherent familiar-topic text with sequence and explanation.",
+          "evidence": "Produce a narrative or opinion message with linked ideas.",
+          "prerequisites": [
+            "EN-OV-A2-W",
+            "EN-OV-B1-R"
+          ],
+          "spiral_reuse": [
+            "EN-OV-A2-W"
+          ],
+          "source_refs": [
+            "COE-GLOBAL",
+            "COE-GRID"
+          ],
+          "assessment": "rubric_or_needs_evaluation"
+        }
+      ]
+    },
+    {
+      "level": "B2",
+      "provisional_days": 120,
+      "entry_level": "B1",
+      "objectives": [
+        {
+          "id": "EN-OV-B2-L",
+          "skill": "listening",
+          "can_do": "Track the argument and key distinctions in extended speech on a reasonably familiar issue.",
+          "evidence": "Compare positions and supporting evidence in a new discussion.",
+          "prerequisites": [
+            "EN-OV-B1-L"
+          ],
+          "spiral_reuse": [
+            "EN-OV-B1-L"
+          ],
+          "source_refs": [
+            "COE-GLOBAL",
+            "COE-GRID"
+          ],
+          "assessment": "independent_receptive_task"
+        },
+        {
+          "id": "EN-OV-B2-R",
+          "skill": "reading",
+          "can_do": "Interpret detailed texts and distinguish claims, evidence and viewpoint.",
+          "evidence": "Analyze two contrasting texts on a relevant topic.",
+          "prerequisites": [
+            "EN-OV-B1-R"
+          ],
+          "spiral_reuse": [
+            "EN-OV-B1-R"
+          ],
+          "source_refs": [
+            "COE-GLOBAL",
+            "COE-GRID"
+          ],
+          "assessment": "independent_receptive_task"
+        },
+        {
+          "id": "EN-OV-B2-SI",
+          "skill": "spoken_interaction",
+          "can_do": "Discuss a substantive issue, respond to counterarguments and clarify misunderstandings.",
+          "evidence": "Sustain a discussion and negotiate a justified conclusion.",
+          "prerequisites": [
+            "EN-OV-B1-SI",
+            "EN-OV-B2-L"
+          ],
+          "spiral_reuse": [
+            "EN-OV-B1-SI"
+          ],
+          "source_refs": [
+            "COE-GLOBAL",
+            "COE-GRID"
+          ],
+          "assessment": "rubric_or_needs_evaluation"
+        },
+        {
+          "id": "EN-OV-B2-SP",
+          "skill": "spoken_production",
+          "can_do": "Present a structured explanation or position with examples and alternatives.",
+          "evidence": "Give an organized presentation and answer questions.",
+          "prerequisites": [
+            "EN-OV-B1-SP",
+            "EN-OV-B2-L"
+          ],
+          "spiral_reuse": [
+            "EN-OV-B1-SP"
+          ],
+          "source_refs": [
+            "COE-GLOBAL",
+            "COE-GRID"
+          ],
+          "assessment": "rubric_or_needs_evaluation"
+        },
+        {
+          "id": "EN-OV-B2-W",
+          "skill": "writing",
+          "can_do": "Develop a clear detailed argument with support and contrasting options.",
+          "evidence": "Write an evidence-based comparison or position paper.",
+          "prerequisites": [
+            "EN-OV-B1-W",
+            "EN-OV-B2-R"
+          ],
+          "spiral_reuse": [
+            "EN-OV-B1-W"
+          ],
+          "source_refs": [
+            "COE-GLOBAL",
+            "COE-GRID"
+          ],
+          "assessment": "rubric_or_needs_evaluation"
+        }
+      ]
+    },
+    {
+      "level": "C1",
+      "provisional_days": 130,
+      "entry_level": "B2",
+      "objectives": [
+        {
+          "id": "EN-OV-C1-L",
+          "skill": "listening",
+          "can_do": "Interpret implicit stance, relationships and detail in demanding extended speech.",
+          "evidence": "Explain inferred position and supporting cues from a new recording.",
+          "prerequisites": [
+            "EN-OV-B2-L"
+          ],
+          "spiral_reuse": [
+            "EN-OV-B2-L"
+          ],
+          "source_refs": [
+            "COE-GLOBAL",
+            "COE-GRID"
+          ],
+          "assessment": "independent_receptive_task"
+        },
+        {
+          "id": "EN-OV-C1-R",
+          "skill": "reading",
+          "can_do": "Analyze complex texts across registers and identify implicit reasoning.",
+          "evidence": "Synthesize and critique unfamiliar texts with cited textual evidence.",
+          "prerequisites": [
+            "EN-OV-B2-R"
+          ],
+          "spiral_reuse": [
+            "EN-OV-B2-R"
+          ],
+          "source_refs": [
+            "COE-GLOBAL",
+            "COE-GRID"
+          ],
+          "assessment": "independent_receptive_task"
+        },
+        {
+          "id": "EN-OV-C1-SI",
+          "skill": "spoken_interaction",
+          "can_do": "Interact flexibly in academic, professional and social contexts, adapting register and repairing ambiguity.",
+          "evidence": "Participate in a nuanced discussion or negotiation with follow-up.",
+          "prerequisites": [
+            "EN-OV-B2-SI",
+            "EN-OV-C1-L",
+            "EN-OV-C1-R"
+          ],
+          "spiral_reuse": [
+            "EN-OV-B2-SI"
+          ],
+          "source_refs": [
+            "COE-GLOBAL",
+            "COE-GRID"
+          ],
+          "assessment": "rubric_or_needs_evaluation"
+        },
+        {
+          "id": "EN-OV-C1-SP",
+          "skill": "spoken_production",
+          "can_do": "Deliver a coherent detailed treatment of a complex topic with nuanced distinctions.",
+          "evidence": "Present a complex issue and respond to challenging questions.",
+          "prerequisites": [
+            "EN-OV-B2-SP",
+            "EN-OV-C1-L",
+            "EN-OV-C1-R"
+          ],
+          "spiral_reuse": [
+            "EN-OV-B2-SP"
+          ],
+          "source_refs": [
+            "COE-GLOBAL",
+            "COE-GRID"
+          ],
+          "assessment": "rubric_or_needs_evaluation"
+        },
+        {
+          "id": "EN-OV-C1-W",
+          "skill": "writing",
+          "can_do": "Produce a well-organized complex text adapted to audience, purpose and register.",
+          "evidence": "Synthesize sources into a structured report or argument.",
+          "prerequisites": [
+            "EN-OV-B2-W",
+            "EN-OV-C1-R"
+          ],
+          "spiral_reuse": [
+            "EN-OV-B2-W"
+          ],
+          "source_refs": [
+            "COE-GLOBAL",
+            "COE-GRID"
+          ],
+          "assessment": "rubric_or_needs_evaluation"
+        }
+      ]
+    }
+  ]
+}
