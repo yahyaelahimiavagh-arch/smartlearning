@@ -1,7 +1,7 @@
 {
   "plan_version": "1.0",
   "phase": "P00",
-  "active_task": "P00-T01",
+  "active_task": "P00-T02",
   "phase_gate": "PENDING_INDEPENDENT_REVIEW",
   "tasks": [
     {
@@ -33,7 +33,7 @@
       "max_revisions": 2,
       "review_rounds_per_attempt": 1,
       "publishable": false,
-      "status": "REVIEW_READY",
+      "status": "COMPLETED",
       "deliverables_prepared": true
     },
     {
@@ -59,7 +59,7 @@
       "max_revisions": 2,
       "review_rounds_per_attempt": 1,
       "publishable": false,
-      "status": "LOCKED",
+      "status": "REVIEW_READY",
       "deliverables_prepared": true
     },
     {
