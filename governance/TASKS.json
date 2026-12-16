@@ -1,0 +1,1504 @@
+{
+  "version": "1.0",
+  "plan_version": "1.0",
+  "authority": [
+    "MASTER_PLAN.md",
+    "DECISIONS.md:D001-D005",
+    "PROJECT_CONSTITUTION.md"
+  ],
+  "baseline_count": 38,
+  "completion_rule": "completed / baseline_count; no rounding to 100 until complete",
+  "tasks": [
+    {
+      "task_id": "P00-T01",
+      "order": 1,
+      "phase": "P00",
+      "title": "Foundation repository and governance",
+      "objective": "Verify repository and foundation documents.",
+      "depends_on": [],
+      "executor": "chatgpt",
+      "reviewer": "gemini",
+      "publishable": false,
+      "allowed_paths": [
+        "MASTER_PLAN.md",
+        "AGENTS.md",
+        "PROJECT_CONSTITUTION.md",
+        "DECISIONS.md",
+        "governance/GLOBAL_PROJECT_GOVERNANCE.md"
+      ],
+      "expected_deliverables": [
+        "MASTER_PLAN.md",
+        "AGENTS.md",
+        "PROJECT_CONSTITUTION.md",
+        "DECISIONS.md",
+        "governance/GLOBAL_PROJECT_GOVERNANCE.md"
+      ],
+      "acceptance": [
+        {
+          "id": "AC1",
+          "evidence": "Repository access verified; public visibility matches owner override."
+        },
+        {
+          "id": "AC2",
+          "evidence": "Master plan v1.0 preserved; instructions and shared governance consistent."
+        },
+        {
+          "id": "AC3",
+          "evidence": "Independent review of actual committed files."
+        }
+      ],
+      "max_revisions": 2,
+      "review_rounds_per_attempt": 1,
+      "base_commit": "resolved_at_dispatch",
+      "scope_change_requires_owner": true,
+      "routine_release_requires_owner": false,
+      "on_failure": "BLOCKED",
+      "weight": 1
+    },
+    {
+      "task_id": "P00-T02",
+      "order": 2,
+      "phase": "P00",
+      "title": "Isolated Hostinger target",
+      "objective": "Verify isolated hosting directory and authorized access.",
+      "depends_on": [
+        "P00-T01"
+      ],
+      "executor": "chatgpt",
+      "reviewer": null,
+      "publishable": false,
+      "allowed_paths": [
+        "evidence/P00-foundation.md"
+      ],
+      "expected_deliverables": [
+        "evidence/P00-foundation.md"
+      ],
+      "acceptance": [
+        {
+          "id": "AC1",
+          "evidence": "Owner-supplied SSH output confirms intended directory existed and was empty on creation."
+        },
+        {
+          "id": "AC2",
+          "evidence": "No credentials or account-specific filesystem paths in public evidence."
+        },
+        {
+          "id": "AC3",
+          "evidence": "Manager verifies documented evidence limitations; no deployment claimed."
+        }
+      ],
+      "max_revisions": 2,
+      "review_rounds_per_attempt": 0,
+      "base_commit": "resolved_at_dispatch",
+      "scope_change_requires_owner": true,
+      "routine_release_requires_owner": false,
+      "on_failure": "BLOCKED",
+      "weight": 1
+    },
+    {
+      "task_id": "P00-T03",
+      "order": 3,
+      "phase": "P00",
+      "title": "Bootstrap ledger and P01 handoff",
+      "objective": "Register bootstrap tasks and define bounded P01 contract.",
+      "depends_on": [
+        "P00-T02"
+      ],
+      "executor": "chatgpt",
+      "reviewer": null,
+      "publishable": false,
+      "allowed_paths": [
+        "governance/BOOTSTRAP_TASKS.json",
+        "contracts/bootstrap-task.schema.json",
+        "governance/P01_CONTRACT.md",
+        "evidence/P00-foundation.md",
+        "PROJECT_STATE.md"
+      ],
+      "expected_deliverables": [
+        "governance/BOOTSTRAP_TASKS.json",
+        "contracts/bootstrap-task.schema.json",
+        "governance/P01_CONTRACT.md"
+      ],
+      "acceptance": [
+        {
+          "id": "AC1",
+          "evidence": "Unique IDs, ordered dependencies, bounded scope and explicit evidence."
+        },
+        {
+          "id": "AC2",
+          "evidence": "Only one active review task; phase P01 locked until P00 accepted."
+        },
+        {
+          "id": "AC3",
+          "evidence": "Manager checks registry invariants, deliverable presence and bounded P01 contract."
+        }
+      ],
+      "max_revisions": 2,
+      "review_rounds_per_attempt": 0,
+      "base_commit": "resolved_at_dispatch",
+      "scope_change_requires_owner": true,
+      "routine_release_requires_owner": false,
+      "on_failure": "BLOCKED",
+      "weight": 1
+    },
+    {
+      "task_id": "P01-T01",
+      "order": 4,
+      "phase": "P01",
+      "title": "Complete finite registry and transition engine",
+      "objective": "Complete finite registry and transition engine",
+      "depends_on": [
+        "P00-T03"
+      ],
+      "executor": "chatgpt",
+      "reviewer": null,
+      "publishable": false,
+      "allowed_paths": [
+        "contracts/task.schema.json",
+        "contracts/review.schema.json",
+        "governance/TASKS.json",
+        "orchestrator/",
+        "tests/orchestrator/",
+        "evidence/P01-registry.md"
+      ],
+      "expected_deliverables": [
+        "contracts/task.schema.json",
+        "contracts/review.schema.json",
+        "governance/TASKS.json",
+        "orchestrator/task-machine.mjs",
+        "tests/orchestrator/task-machine.test.mjs",
+        "evidence/P01-registry.md"
+      ],
+      "acceptance": [
+        {
+          "id": "AC1",
+          "evidence": "30–50 consecutive stable tasks cover P00–P19; P00 evidence retained."
+        },
+        {
+          "id": "AC2",
+          "evidence": "Schema, scope, dependency, completion, pause, retry and stale-evidence rejection tests pass."
+        },
+        {
+          "id": "AC3",
+          "evidence": "Registry is versioned; progress denominator fixed and no successor is dispatchable before completion."
+        }
+      ],
+      "max_revisions": 2,
+      "review_rounds_per_attempt": 0,
+      "base_commit": "resolved_at_dispatch",
+      "scope_change_requires_owner": true,
+      "routine_release_requires_owner": false,
+      "on_failure": "BLOCKED",
+      "weight": 1
+    },
+    {
+      "task_id": "P02-T01",
+      "order": 5,
+      "phase": "P02",
+      "title": "Authenticated mobile Control Center foundation",
+      "objective": "Authenticated mobile Control Center foundation",
+      "depends_on": [
+        "P01-T01"
+      ],
+      "executor": "claude",
+      "reviewer": "gemini",
+      "publishable": false,
+      "allowed_paths": [
+        "control-center/",
+        "orchestrator/",
+        "tests/control-center/"
+      ],
+      "expected_deliverables": [
+        "Authenticated mobile Control Center foundation"
+      ],
+      "acceptance": [
+        {
+          "id": "AC1",
+          "evidence": "Owner-only authenticated server session, CSRF, rate limits and safe output verified."
+        },
+        {
+          "id": "AC2",
+          "evidence": "Mobile view shows all tasks in order, actual progress and a single current task; future tasks locked."
+        }
+      ],
+      "max_revisions": 2,
+      "review_rounds_per_attempt": 1,
+      "base_commit": "resolved_at_dispatch",
+      "scope_change_requires_owner": true,
+      "routine_release_requires_owner": false,
+      "on_failure": "BLOCKED",
+      "weight": 1
+    },
+    {
+      "task_id": "P02-T02",
+      "order": 6,
+      "phase": "P02",
+      "title": "Task dispatch, report ingestion and GitHub sync",
+      "objective": "Task dispatch, report ingestion and GitHub sync",
+      "depends_on": [
+        "P02-T01"
+      ],
+      "executor": "chatgpt",
+      "reviewer": null,
+      "publishable": false,
+      "allowed_paths": [
+        "control-center/",
+        "orchestrator/",
+        "contracts/",
+        "tests/control-center/"
+      ],
+      "expected_deliverables": [
+        "Task dispatch, report ingestion and GitHub sync"
+      ],
+      "acceptance": [
+        {
+          "id": "AC1",
+          "evidence": "Copy/open bounded task prompts from mobile; validate structured reports and SHA."
+        },
+        {
+          "id": "AC2",
+          "evidence": "Pause, unavailable GitHub, recovery and duplicate submissions do not dispatch new tasks."
+        }
+      ],
+      "max_revisions": 2,
+      "review_rounds_per_attempt": 0,
+      "base_commit": "resolved_at_dispatch",
+      "scope_change_requires_owner": true,
+      "routine_release_requires_owner": false,
+      "on_failure": "BLOCKED",
+      "weight": 1
+    },
+    {
+      "task_id": "P03-T01",
+      "order": 7,
+      "phase": "P03",
+      "title": "End-to-end multi-agent collaboration pilot",
+      "objective": "End-to-end multi-agent collaboration pilot",
+      "depends_on": [
+        "P02-T02"
+      ],
+      "executor": "chatgpt",
+      "reviewer": "gemini",
+      "publishable": false,
+      "allowed_paths": [
+        "control-center/",
+        "orchestrator/",
+        "evidence/",
+        "tests/"
+      ],
+      "expected_deliverables": [
+        "End-to-end multi-agent collaboration pilot"
+      ],
+      "acceptance": [
+        {
+          "id": "AC1",
+          "evidence": "Real owner-dispatched external session, sample PR, SHA-bound report and tests recorded."
+        },
+        {
+          "id": "AC2",
+          "evidence": "No fabricated integrations; task stops and limitations are documented."
+        }
+      ],
+      "max_revisions": 2,
+      "review_rounds_per_attempt": 1,
+      "base_commit": "resolved_at_dispatch",
+      "scope_change_requires_owner": true,
+      "routine_release_requires_owner": false,
+      "on_failure": "BLOCKED",
+      "weight": 1
+    },
+    {
+      "task_id": "P04-T01",
+      "order": 8,
+      "phase": "P04",
+      "title": "Protected CI and anti-saturation gate",
+      "objective": "Protected CI and anti-saturation gate",
+      "depends_on": [
+        "P03-T01"
+      ],
+      "executor": "claude",
+      "reviewer": "gemini",
+      "publishable": false,
+      "allowed_paths": [
+        ".github/workflows/",
+        "orchestrator/",
+        "validators/",
+        "tests/",
+        "deploy/"
+      ],
+      "expected_deliverables": [
+        "Protected CI and anti-saturation gate"
+      ],
+      "acceptance": [
+        {
+          "id": "AC1",
+          "evidence": "Scope diff, protected workflow rules, duplicate and stale reports, retry limits and lock behavior verified."
+        },
+        {
+          "id": "AC2",
+          "evidence": "Actual merge permissions, required checks and least-privilege boundary established."
+        }
+      ],
+      "max_revisions": 2,
+      "review_rounds_per_attempt": 1,
+      "base_commit": "resolved_at_dispatch",
+      "scope_change_requires_owner": true,
+      "routine_release_requires_owner": false,
+      "on_failure": "BLOCKED",
+      "weight": 1
+    },
+    {
+      "task_id": "P04-T02",
+      "order": 9,
+      "phase": "P04",
+      "title": "Isolated automated delivery and rollback pilot",
+      "objective": "Isolated automated delivery and rollback pilot",
+      "depends_on": [
+        "P04-T01"
+      ],
+      "executor": "chatgpt",
+      "reviewer": "gemini",
+      "publishable": true,
+      "allowed_paths": [
+        "deploy/",
+        "web/",
+        "tests/deploy/",
+        "evidence/",
+        ".github/workflows/"
+      ],
+      "expected_deliverables": [
+        "Isolated automated delivery and rollback pilot"
+      ],
+      "acceptance": [
+        {
+          "id": "AC1",
+          "evidence": "Build from merged SHA; verify exact target, safe artifact, HTTPS health and version."
+        },
+        {
+          "id": "AC2",
+          "evidence": "Test failed deployment and rollback without modifying neighboring sites."
+        }
+      ],
+      "max_revisions": 2,
+      "review_rounds_per_attempt": 1,
+      "base_commit": "resolved_at_dispatch",
+      "scope_change_requires_owner": true,
+      "routine_release_requires_owner": false,
+      "on_failure": "BLOCKED",
+      "weight": 1
+    },
+    {
+      "task_id": "P05-T01",
+      "order": 10,
+      "phase": "P05",
+      "title": "Reusable learning architecture and progress data",
+      "objective": "Reusable learning architecture and progress data",
+      "depends_on": [
+        "P04-T02"
+      ],
+      "executor": "claude",
+      "reviewer": "gemini",
+      "publishable": false,
+      "allowed_paths": [
+        "learning-core/",
+        "contracts/",
+        "tests/core/",
+        "curriculum/"
+      ],
+      "expected_deliverables": [
+        "Reusable learning architecture and progress data"
+      ],
+      "acceptance": [
+        {
+          "id": "AC1",
+          "evidence": "Course, objective, lesson, attempts, mastery and review models separate from course content."
+        },
+        {
+          "id": "AC2",
+          "evidence": "Versioning, minimal learner data and migration strategy defined; no unrelated products."
+        }
+      ],
+      "max_revisions": 2,
+      "review_rounds_per_attempt": 1,
+      "base_commit": "resolved_at_dispatch",
+      "scope_change_requires_owner": true,
+      "routine_release_requires_owner": false,
+      "on_failure": "BLOCKED",
+      "weight": 1
+    },
+    {
+      "task_id": "P06-T01",
+      "order": 11,
+      "phase": "P06",
+      "title": "CEFR curriculum overview Pre-A1 to C1",
+      "objective": "CEFR curriculum overview Pre-A1 to C1",
+      "depends_on": [
+        "P05-T01"
+      ],
+      "executor": "chatgpt",
+      "reviewer": "gemini",
+      "publishable": false,
+      "allowed_paths": [
+        "curriculum/",
+        "evidence/"
+      ],
+      "expected_deliverables": [
+        "CEFR curriculum overview Pre-A1 to C1"
+      ],
+      "acceptance": [
+        {
+          "id": "AC1",
+          "evidence": "Bounded authoritative CEFR references and observable level objectives documented."
+        },
+        {
+          "id": "AC2",
+          "evidence": "Prerequisites and four-skill coverage mapped without generating lessons."
+        }
+      ],
+      "max_revisions": 2,
+      "review_rounds_per_attempt": 1,
+      "base_commit": "resolved_at_dispatch",
+      "scope_change_requires_owner": true,
+      "routine_release_requires_owner": false,
+      "on_failure": "BLOCKED",
+      "weight": 1
+    },
+    {
+      "task_id": "P06-T02",
+      "order": 12,
+      "phase": "P06",
+      "title": "Detailed Pre-A1 scope and sequence",
+      "objective": "Detailed Pre-A1 scope and sequence",
+      "depends_on": [
+        "P06-T01"
+      ],
+      "executor": "chatgpt",
+      "reviewer": "gemini",
+      "publishable": false,
+      "allowed_paths": [
+        "curriculum/",
+        "courses/en/",
+        "evidence/"
+      ],
+      "expected_deliverables": [
+        "Detailed Pre-A1 scope and sequence"
+      ],
+      "acceptance": [
+        {
+          "id": "AC1",
+          "evidence": "Each early lesson has one main objective, prerequisites and planned cumulative reuse."
+        },
+        {
+          "id": "AC2",
+          "evidence": "First-level assessment blueprint and progression criteria align with overview."
+        }
+      ],
+      "max_revisions": 2,
+      "review_rounds_per_attempt": 1,
+      "base_commit": "resolved_at_dispatch",
+      "scope_change_requires_owner": true,
+      "routine_release_requires_owner": false,
+      "on_failure": "BLOCKED",
+      "weight": 1
+    },
+    {
+      "task_id": "P07-T01",
+      "order": 13,
+      "phase": "P07",
+      "title": "Lesson, prompt and assessment contracts",
+      "objective": "Lesson, prompt and assessment contracts",
+      "depends_on": [
+        "P06-T02"
+      ],
+      "executor": "claude",
+      "reviewer": "gemini",
+      "publishable": false,
+      "allowed_paths": [
+        "contracts/",
+        "curriculum/",
+        "validators/",
+        "tests/schema/"
+      ],
+      "expected_deliverables": [
+        "Lesson, prompt and assessment contracts"
+      ],
+      "acceptance": [
+        {
+          "id": "AC1",
+          "evidence": "Valid and invalid lesson, prompt and assessment fixtures behave correctly."
+        },
+        {
+          "id": "AC2",
+          "evidence": "Assessment evidence, open-skill limits and objective alignment are explicit."
+        }
+      ],
+      "max_revisions": 2,
+      "review_rounds_per_attempt": 1,
+      "base_commit": "resolved_at_dispatch",
+      "scope_change_requires_owner": true,
+      "routine_release_requires_owner": false,
+      "on_failure": "BLOCKED",
+      "weight": 1
+    },
+    {
+      "task_id": "P07-T02",
+      "order": 14,
+      "phase": "P07",
+      "title": "Cumulative repetition and content auditor",
+      "objective": "Cumulative repetition and content auditor",
+      "depends_on": [
+        "P07-T01"
+      ],
+      "executor": "chatgpt",
+      "reviewer": null,
+      "publishable": false,
+      "allowed_paths": [
+        "validators/",
+        "learning-core/",
+        "contracts/",
+        "tests/auditor/"
+      ],
+      "expected_deliverables": [
+        "Cumulative repetition and content auditor"
+      ],
+      "acceptance": [
+        {
+          "id": "AC1",
+          "evidence": "Missing prerequisites, duplicate/placeholder content and absent review targets detected."
+        },
+        {
+          "id": "AC2",
+          "evidence": "Auditor output distinguishes automated checks from human educational judgment."
+        }
+      ],
+      "max_revisions": 2,
+      "review_rounds_per_attempt": 0,
+      "base_commit": "resolved_at_dispatch",
+      "scope_change_requires_owner": true,
+      "routine_release_requires_owner": false,
+      "on_failure": "BLOCKED",
+      "weight": 1
+    },
+    {
+      "task_id": "P08-T01",
+      "order": 15,
+      "phase": "P08",
+      "title": "First complete real Pre-A1 lesson",
+      "objective": "First complete real Pre-A1 lesson",
+      "depends_on": [
+        "P07-T02"
+      ],
+      "executor": "chatgpt",
+      "reviewer": "gemini",
+      "publishable": false,
+      "allowed_paths": [
+        "courses/en/",
+        "curriculum/",
+        "evidence/"
+      ],
+      "expected_deliverables": [
+        "First complete real Pre-A1 lesson"
+      ],
+      "acceptance": [
+        {
+          "id": "AC1",
+          "evidence": "Substantial instruction, practice, mastery test, feedback and two bounded AI prompts delivered."
+        },
+        {
+          "id": "AC2",
+          "evidence": "Independent educational review and answer evidence pass; no placeholder."
+        }
+      ],
+      "max_revisions": 2,
+      "review_rounds_per_attempt": 1,
+      "base_commit": "resolved_at_dispatch",
+      "scope_change_requires_owner": true,
+      "routine_release_requires_owner": false,
+      "on_failure": "BLOCKED",
+      "weight": 1
+    },
+    {
+      "task_id": "P09-T01",
+      "order": 16,
+      "phase": "P09",
+      "title": "Book-like responsive lesson UI",
+      "objective": "Book-like responsive lesson UI",
+      "depends_on": [
+        "P08-T01"
+      ],
+      "executor": "claude",
+      "reviewer": null,
+      "publishable": true,
+      "allowed_paths": [
+        "web/",
+        "learning-core/",
+        "tests/ui/"
+      ],
+      "expected_deliverables": [
+        "Book-like responsive lesson UI"
+      ],
+      "acceptance": [
+        {
+          "id": "AC1",
+          "evidence": "First lesson usable on phone with accessible reading, RTL/LTR and minimal controls."
+        },
+        {
+          "id": "AC2",
+          "evidence": "Deploy isolated frontend; health/version evidence and owner visual feedback path available."
+        }
+      ],
+      "max_revisions": 2,
+      "review_rounds_per_attempt": 0,
+      "base_commit": "resolved_at_dispatch",
+      "scope_change_requires_owner": true,
+      "routine_release_requires_owner": false,
+      "on_failure": "BLOCKED",
+      "weight": 1
+    },
+    {
+      "task_id": "P10-T01",
+      "order": 17,
+      "phase": "P10",
+      "title": "Lesson renderer, scoring and mastery",
+      "objective": "Lesson renderer, scoring and mastery",
+      "depends_on": [
+        "P09-T01"
+      ],
+      "executor": "claude",
+      "reviewer": "gemini",
+      "publishable": false,
+      "allowed_paths": [
+        "learning-core/",
+        "web/",
+        "tests/core/"
+      ],
+      "expected_deliverables": [
+        "Lesson renderer, scoring and mastery"
+      ],
+      "acceptance": [
+        {
+          "id": "AC1",
+          "evidence": "Renderer and scoring cover supported assessment types; no false mastery from page completion."
+        },
+        {
+          "id": "AC2",
+          "evidence": "Retries, feedback and open-skill limitations tested."
+        }
+      ],
+      "max_revisions": 2,
+      "review_rounds_per_attempt": 1,
+      "base_commit": "resolved_at_dispatch",
+      "scope_change_requires_owner": true,
+      "routine_release_requires_owner": false,
+      "on_failure": "BLOCKED",
+      "weight": 1
+    },
+    {
+      "task_id": "P10-T02",
+      "order": 18,
+      "phase": "P10",
+      "title": "Local progress and review scheduling",
+      "objective": "Local progress and review scheduling",
+      "depends_on": [
+        "P10-T01"
+      ],
+      "executor": "claude",
+      "reviewer": null,
+      "publishable": true,
+      "allowed_paths": [
+        "learning-core/",
+        "web/",
+        "tests/core/"
+      ],
+      "expected_deliverables": [
+        "Local progress and review scheduling"
+      ],
+      "acceptance": [
+        {
+          "id": "AC1",
+          "evidence": "Progress persists across reload, version changes and repeated attempts."
+        },
+        {
+          "id": "AC2",
+          "evidence": "Review scheduling and error reuse tested end-to-end on deployed learner UI."
+        }
+      ],
+      "max_revisions": 2,
+      "review_rounds_per_attempt": 0,
+      "base_commit": "resolved_at_dispatch",
+      "scope_change_requires_owner": true,
+      "routine_release_requires_owner": false,
+      "on_failure": "BLOCKED",
+      "weight": 1
+    },
+    {
+      "task_id": "P11-T01",
+      "order": 19,
+      "phase": "P11",
+      "title": "Seven-lesson coordinated pilot",
+      "objective": "Seven-lesson coordinated pilot",
+      "depends_on": [
+        "P10-T02"
+      ],
+      "executor": "chatgpt",
+      "reviewer": "gemini",
+      "publishable": true,
+      "allowed_paths": [
+        "courses/en/",
+        "curriculum/",
+        "web/",
+        "evidence/"
+      ],
+      "expected_deliverables": [
+        "Seven-lesson coordinated pilot"
+      ],
+      "acceptance": [
+        {
+          "id": "AC1",
+          "evidence": "Seven genuine coordinated lessons, weekly review and meaningful assessments pass auditor and educational checks."
+        },
+        {
+          "id": "AC2",
+          "evidence": "All lessons render and deployed version passes health checks."
+        }
+      ],
+      "max_revisions": 2,
+      "review_rounds_per_attempt": 1,
+      "base_commit": "resolved_at_dispatch",
+      "scope_change_requires_owner": true,
+      "routine_release_requires_owner": false,
+      "on_failure": "BLOCKED",
+      "weight": 1
+    },
+    {
+      "task_id": "P12-T01",
+      "order": 20,
+      "phase": "P12",
+      "title": "Pilot learning validation and corrections",
+      "objective": "Pilot learning validation and corrections",
+      "depends_on": [
+        "P11-T01"
+      ],
+      "executor": "chatgpt",
+      "reviewer": "gemini",
+      "publishable": true,
+      "allowed_paths": [
+        "courses/en/",
+        "learning-core/",
+        "web/",
+        "curriculum/",
+        "evidence/"
+      ],
+      "expected_deliverables": [
+        "Pilot learning validation and corrections"
+      ],
+      "acceptance": [
+        {
+          "id": "AC1",
+          "evidence": "Real immediate and delayed learning evidence recorded without personal data."
+        },
+        {
+          "id": "AC2",
+          "evidence": "Necessary bounded corrections validated; quality gate before content expansion."
+        }
+      ],
+      "max_revisions": 2,
+      "review_rounds_per_attempt": 1,
+      "base_commit": "resolved_at_dispatch",
+      "scope_change_requires_owner": true,
+      "routine_release_requires_owner": false,
+      "on_failure": "BLOCKED",
+      "weight": 1
+    },
+    {
+      "task_id": "P13-T01",
+      "order": 21,
+      "phase": "P13",
+      "title": "Remaining Pre-A1 lessons in bounded batch",
+      "objective": "Remaining Pre-A1 lessons in bounded batch",
+      "depends_on": [
+        "P12-T01"
+      ],
+      "executor": "chatgpt",
+      "reviewer": "gemini",
+      "publishable": true,
+      "allowed_paths": [
+        "courses/en/",
+        "curriculum/",
+        "evidence/"
+      ],
+      "expected_deliverables": [
+        "Remaining Pre-A1 lessons in bounded batch"
+      ],
+      "acceptance": [
+        {
+          "id": "AC1",
+          "evidence": "Remaining mapped Pre-A1 objectives covered with substantial unique lessons and cumulative review."
+        },
+        {
+          "id": "AC2",
+          "evidence": "Batch passes auditor, representative educational review, renderer and delivery checks."
+        }
+      ],
+      "max_revisions": 2,
+      "review_rounds_per_attempt": 1,
+      "base_commit": "resolved_at_dispatch",
+      "scope_change_requires_owner": true,
+      "routine_release_requires_owner": false,
+      "on_failure": "BLOCKED",
+      "weight": 1
+    },
+    {
+      "task_id": "P13-T02",
+      "order": 22,
+      "phase": "P13",
+      "title": "Pre-A1 exit assessment and level completion",
+      "objective": "Pre-A1 exit assessment and level completion",
+      "depends_on": [
+        "P13-T01"
+      ],
+      "executor": "chatgpt",
+      "reviewer": "gemini",
+      "publishable": true,
+      "allowed_paths": [
+        "courses/en/",
+        "curriculum/",
+        "evidence/"
+      ],
+      "expected_deliverables": [
+        "Pre-A1 exit assessment and level completion"
+      ],
+      "acceptance": [
+        {
+          "id": "AC1",
+          "evidence": "Comprehensive Pre-A1 assessment, mastery evidence and remediation support verified."
+        },
+        {
+          "id": "AC2",
+          "evidence": "No missing objective or unvalidated lesson; record count and checkpoint status."
+        }
+      ],
+      "max_revisions": 2,
+      "review_rounds_per_attempt": 1,
+      "base_commit": "resolved_at_dispatch",
+      "scope_change_requires_owner": true,
+      "routine_release_requires_owner": false,
+      "on_failure": "BLOCKED",
+      "weight": 1
+    },
+    {
+      "task_id": "P14-T01",
+      "order": 23,
+      "phase": "P14",
+      "title": "A1 first bounded curriculum batch and 30-lesson checkpoint",
+      "objective": "A1 first bounded curriculum batch and 30-lesson checkpoint",
+      "depends_on": [
+        "P13-T02"
+      ],
+      "executor": "chatgpt",
+      "reviewer": "gemini",
+      "publishable": true,
+      "allowed_paths": [
+        "courses/en/",
+        "curriculum/",
+        "evidence/"
+      ],
+      "expected_deliverables": [
+        "A1 first bounded curriculum batch and 30-lesson checkpoint"
+      ],
+      "acceptance": [
+        {
+          "id": "AC1",
+          "evidence": "First mapped A1 batch builds on Pre-A1; verify cumulative 30-lesson checkpoint when reached."
+        },
+        {
+          "id": "AC2",
+          "evidence": "All included lessons meet standards and pass batch delivery gate."
+        }
+      ],
+      "max_revisions": 2,
+      "review_rounds_per_attempt": 1,
+      "base_commit": "resolved_at_dispatch",
+      "scope_change_requires_owner": true,
+      "routine_release_requires_owner": false,
+      "on_failure": "BLOCKED",
+      "weight": 1
+    },
+    {
+      "task_id": "P14-T02",
+      "order": 24,
+      "phase": "P14",
+      "title": "A1 remaining curriculum batches",
+      "objective": "A1 remaining curriculum batches",
+      "depends_on": [
+        "P14-T01"
+      ],
+      "executor": "chatgpt",
+      "reviewer": "gemini",
+      "publishable": true,
+      "allowed_paths": [
+        "courses/en/",
+        "curriculum/",
+        "evidence/"
+      ],
+      "expected_deliverables": [
+        "A1 remaining curriculum batches"
+      ],
+      "acceptance": [
+        {
+          "id": "AC1",
+          "evidence": "Remaining A1 objectives covered in finite sub-batches with separate evidence and reuse."
+        },
+        {
+          "id": "AC2",
+          "evidence": "No gaps or placeholders; all included lessons pass delivery checks."
+        }
+      ],
+      "max_revisions": 2,
+      "review_rounds_per_attempt": 1,
+      "base_commit": "resolved_at_dispatch",
+      "scope_change_requires_owner": true,
+      "routine_release_requires_owner": false,
+      "on_failure": "BLOCKED",
+      "weight": 1
+    },
+    {
+      "task_id": "P14-T03",
+      "order": 25,
+      "phase": "P14",
+      "title": "A1 exit assessment and progression",
+      "objective": "A1 exit assessment and progression",
+      "depends_on": [
+        "P14-T02"
+      ],
+      "executor": "chatgpt",
+      "reviewer": "gemini",
+      "publishable": true,
+      "allowed_paths": [
+        "courses/en/",
+        "curriculum/",
+        "evidence/"
+      ],
+      "expected_deliverables": [
+        "A1 exit assessment and progression"
+      ],
+      "acceptance": [
+        {
+          "id": "AC1",
+          "evidence": "A1 can-do outcomes, transfer tasks and remediation independently evaluated."
+        },
+        {
+          "id": "AC2",
+          "evidence": "Comprehensive level coverage and healthy release recorded."
+        }
+      ],
+      "max_revisions": 2,
+      "review_rounds_per_attempt": 1,
+      "base_commit": "resolved_at_dispatch",
+      "scope_change_requires_owner": true,
+      "routine_release_requires_owner": false,
+      "on_failure": "BLOCKED",
+      "weight": 1
+    },
+    {
+      "task_id": "P15-T01",
+      "order": 26,
+      "phase": "P15",
+      "title": "A2 first bounded curriculum batches",
+      "objective": "A2 first bounded curriculum batches",
+      "depends_on": [
+        "P14-T03"
+      ],
+      "executor": "chatgpt",
+      "reviewer": "gemini",
+      "publishable": true,
+      "allowed_paths": [
+        "courses/en/",
+        "curriculum/",
+        "evidence/"
+      ],
+      "expected_deliverables": [
+        "A2 first bounded curriculum batches"
+      ],
+      "acceptance": [
+        {
+          "id": "AC1",
+          "evidence": "First mapped A2 objectives taught through finite batches with A1 reuse."
+        },
+        {
+          "id": "AC2",
+          "evidence": "Auditor, educational quality sampling and delivery evidence pass."
+        }
+      ],
+      "max_revisions": 2,
+      "review_rounds_per_attempt": 1,
+      "base_commit": "resolved_at_dispatch",
+      "scope_change_requires_owner": true,
+      "routine_release_requires_owner": false,
+      "on_failure": "BLOCKED",
+      "weight": 1
+    },
+    {
+      "task_id": "P15-T02",
+      "order": 27,
+      "phase": "P15",
+      "title": "A2 remaining curriculum batches",
+      "objective": "A2 remaining curriculum batches",
+      "depends_on": [
+        "P15-T01"
+      ],
+      "executor": "chatgpt",
+      "reviewer": "gemini",
+      "publishable": true,
+      "allowed_paths": [
+        "courses/en/",
+        "curriculum/",
+        "evidence/"
+      ],
+      "expected_deliverables": [
+        "A2 remaining curriculum batches"
+      ],
+      "acceptance": [
+        {
+          "id": "AC1",
+          "evidence": "Remaining A2 objectives covered, including practical communication and prior-level reuse."
+        },
+        {
+          "id": "AC2",
+          "evidence": "Each sub-batch checked and published without placeholders."
+        }
+      ],
+      "max_revisions": 2,
+      "review_rounds_per_attempt": 1,
+      "base_commit": "resolved_at_dispatch",
+      "scope_change_requires_owner": true,
+      "routine_release_requires_owner": false,
+      "on_failure": "BLOCKED",
+      "weight": 1
+    },
+    {
+      "task_id": "P15-T03",
+      "order": 28,
+      "phase": "P15",
+      "title": "A2 exit assessment and progression",
+      "objective": "A2 exit assessment and progression",
+      "depends_on": [
+        "P15-T02"
+      ],
+      "executor": "chatgpt",
+      "reviewer": "gemini",
+      "publishable": true,
+      "allowed_paths": [
+        "courses/en/",
+        "curriculum/",
+        "evidence/"
+      ],
+      "expected_deliverables": [
+        "A2 exit assessment and progression"
+      ],
+      "acceptance": [
+        {
+          "id": "AC1",
+          "evidence": "A2 outcome coverage, assessment validity and remediation pass."
+        },
+        {
+          "id": "AC2",
+          "evidence": "Level completion and release health documented."
+        }
+      ],
+      "max_revisions": 2,
+      "review_rounds_per_attempt": 1,
+      "base_commit": "resolved_at_dispatch",
+      "scope_change_requires_owner": true,
+      "routine_release_requires_owner": false,
+      "on_failure": "BLOCKED",
+      "weight": 1
+    },
+    {
+      "task_id": "P16-T01",
+      "order": 29,
+      "phase": "P16",
+      "title": "B1 first bounded curriculum batches",
+      "objective": "B1 first bounded curriculum batches",
+      "depends_on": [
+        "P15-T03"
+      ],
+      "executor": "chatgpt",
+      "reviewer": "gemini",
+      "publishable": true,
+      "allowed_paths": [
+        "courses/en/",
+        "curriculum/",
+        "evidence/"
+      ],
+      "expected_deliverables": [
+        "B1 first bounded curriculum batches"
+      ],
+      "acceptance": [
+        {
+          "id": "AC1",
+          "evidence": "Mapped first B1 independent communication objectives taught and prior skills reused."
+        },
+        {
+          "id": "AC2",
+          "evidence": "Finite sub-batches independently sampled and delivery verified."
+        }
+      ],
+      "max_revisions": 2,
+      "review_rounds_per_attempt": 1,
+      "base_commit": "resolved_at_dispatch",
+      "scope_change_requires_owner": true,
+      "routine_release_requires_owner": false,
+      "on_failure": "BLOCKED",
+      "weight": 1
+    },
+    {
+      "task_id": "P16-T02",
+      "order": 30,
+      "phase": "P16",
+      "title": "B1 remaining curriculum batches",
+      "objective": "B1 remaining curriculum batches",
+      "depends_on": [
+        "P16-T01"
+      ],
+      "executor": "chatgpt",
+      "reviewer": "gemini",
+      "publishable": true,
+      "allowed_paths": [
+        "courses/en/",
+        "curriculum/",
+        "evidence/"
+      ],
+      "expected_deliverables": [
+        "B1 remaining curriculum batches"
+      ],
+      "acceptance": [
+        {
+          "id": "AC1",
+          "evidence": "Remaining B1 goals, four-skill practice and transferable use covered."
+        },
+        {
+          "id": "AC2",
+          "evidence": "All lesson batches validated; no unsupported mastery claims."
+        }
+      ],
+      "max_revisions": 2,
+      "review_rounds_per_attempt": 1,
+      "base_commit": "resolved_at_dispatch",
+      "scope_change_requires_owner": true,
+      "routine_release_requires_owner": false,
+      "on_failure": "BLOCKED",
+      "weight": 1
+    },
+    {
+      "task_id": "P16-T03",
+      "order": 31,
+      "phase": "P16",
+      "title": "B1 exit assessment and progression",
+      "objective": "B1 exit assessment and progression",
+      "depends_on": [
+        "P16-T02"
+      ],
+      "executor": "chatgpt",
+      "reviewer": "gemini",
+      "publishable": true,
+      "allowed_paths": [
+        "courses/en/",
+        "curriculum/",
+        "evidence/"
+      ],
+      "expected_deliverables": [
+        "B1 exit assessment and progression"
+      ],
+      "acceptance": [
+        {
+          "id": "AC1",
+          "evidence": "B1 level assessment, remediation and objective evidence pass."
+        },
+        {
+          "id": "AC2",
+          "evidence": "Healthy deployment verified."
+        }
+      ],
+      "max_revisions": 2,
+      "review_rounds_per_attempt": 1,
+      "base_commit": "resolved_at_dispatch",
+      "scope_change_requires_owner": true,
+      "routine_release_requires_owner": false,
+      "on_failure": "BLOCKED",
+      "weight": 1
+    },
+    {
+      "task_id": "P17-T01",
+      "order": 32,
+      "phase": "P17",
+      "title": "B2 first bounded curriculum batches",
+      "objective": "B2 first bounded curriculum batches",
+      "depends_on": [
+        "P16-T03"
+      ],
+      "executor": "chatgpt",
+      "reviewer": "gemini",
+      "publishable": true,
+      "allowed_paths": [
+        "courses/en/",
+        "curriculum/",
+        "evidence/"
+      ],
+      "expected_deliverables": [
+        "B2 first bounded curriculum batches"
+      ],
+      "acceptance": [
+        {
+          "id": "AC1",
+          "evidence": "First B2 complex language objectives and cumulative retrieval taught."
+        },
+        {
+          "id": "AC2",
+          "evidence": "Finite batches pass content and deployment gates."
+        }
+      ],
+      "max_revisions": 2,
+      "review_rounds_per_attempt": 1,
+      "base_commit": "resolved_at_dispatch",
+      "scope_change_requires_owner": true,
+      "routine_release_requires_owner": false,
+      "on_failure": "BLOCKED",
+      "weight": 1
+    },
+    {
+      "task_id": "P17-T02",
+      "order": 33,
+      "phase": "P17",
+      "title": "B2 remaining curriculum batches",
+      "objective": "B2 remaining curriculum batches",
+      "depends_on": [
+        "P17-T01"
+      ],
+      "executor": "chatgpt",
+      "reviewer": "gemini",
+      "publishable": true,
+      "allowed_paths": [
+        "courses/en/",
+        "curriculum/",
+        "evidence/"
+      ],
+      "expected_deliverables": [
+        "B2 remaining curriculum batches"
+      ],
+      "acceptance": [
+        {
+          "id": "AC1",
+          "evidence": "Remaining B2 targets and varied contexts covered in bounded sub-batches."
+        },
+        {
+          "id": "AC2",
+          "evidence": "Quality, authentic use and assessment alignment independently sampled."
+        }
+      ],
+      "max_revisions": 2,
+      "review_rounds_per_attempt": 1,
+      "base_commit": "resolved_at_dispatch",
+      "scope_change_requires_owner": true,
+      "routine_release_requires_owner": false,
+      "on_failure": "BLOCKED",
+      "weight": 1
+    },
+    {
+      "task_id": "P17-T03",
+      "order": 34,
+      "phase": "P17",
+      "title": "B2 exit assessment and progression",
+      "objective": "B2 exit assessment and progression",
+      "depends_on": [
+        "P17-T02"
+      ],
+      "executor": "chatgpt",
+      "reviewer": "gemini",
+      "publishable": true,
+      "allowed_paths": [
+        "courses/en/",
+        "curriculum/",
+        "evidence/"
+      ],
+      "expected_deliverables": [
+        "B2 exit assessment and progression"
+      ],
+      "acceptance": [
+        {
+          "id": "AC1",
+          "evidence": "B2 assessment evidence, transfer and remediation validated."
+        },
+        {
+          "id": "AC2",
+          "evidence": "Complete level objective coverage and healthy release documented."
+        }
+      ],
+      "max_revisions": 2,
+      "review_rounds_per_attempt": 1,
+      "base_commit": "resolved_at_dispatch",
+      "scope_change_requires_owner": true,
+      "routine_release_requires_owner": false,
+      "on_failure": "BLOCKED",
+      "weight": 1
+    },
+    {
+      "task_id": "P18-T01",
+      "order": 35,
+      "phase": "P18",
+      "title": "C1 first bounded curriculum batches",
+      "objective": "C1 first bounded curriculum batches",
+      "depends_on": [
+        "P17-T03"
+      ],
+      "executor": "chatgpt",
+      "reviewer": "gemini",
+      "publishable": true,
+      "allowed_paths": [
+        "courses/en/",
+        "curriculum/",
+        "evidence/"
+      ],
+      "expected_deliverables": [
+        "C1 first bounded curriculum batches"
+      ],
+      "acceptance": [
+        {
+          "id": "AC1",
+          "evidence": "First C1 objectives for precise flexible professional/academic language taught."
+        },
+        {
+          "id": "AC2",
+          "evidence": "Finite batches pass quality and delivery gates."
+        }
+      ],
+      "max_revisions": 2,
+      "review_rounds_per_attempt": 1,
+      "base_commit": "resolved_at_dispatch",
+      "scope_change_requires_owner": true,
+      "routine_release_requires_owner": false,
+      "on_failure": "BLOCKED",
+      "weight": 1
+    },
+    {
+      "task_id": "P18-T02",
+      "order": 36,
+      "phase": "P18",
+      "title": "C1 remaining curriculum batches",
+      "objective": "C1 remaining curriculum batches",
+      "depends_on": [
+        "P18-T01"
+      ],
+      "executor": "chatgpt",
+      "reviewer": "gemini",
+      "publishable": true,
+      "allowed_paths": [
+        "courses/en/",
+        "curriculum/",
+        "evidence/"
+      ],
+      "expected_deliverables": [
+        "C1 remaining curriculum batches"
+      ],
+      "acceptance": [
+        {
+          "id": "AC1",
+          "evidence": "Remaining C1 targets, nuanced usage and cumulative skills covered."
+        },
+        {
+          "id": "AC2",
+          "evidence": "Independent educational sampling and verified batch deployment."
+        }
+      ],
+      "max_revisions": 2,
+      "review_rounds_per_attempt": 1,
+      "base_commit": "resolved_at_dispatch",
+      "scope_change_requires_owner": true,
+      "routine_release_requires_owner": false,
+      "on_failure": "BLOCKED",
+      "weight": 1
+    },
+    {
+      "task_id": "P18-T03",
+      "order": 37,
+      "phase": "P18",
+      "title": "C1 exit assessment and course completion",
+      "objective": "C1 exit assessment and course completion",
+      "depends_on": [
+        "P18-T02"
+      ],
+      "executor": "chatgpt",
+      "reviewer": "gemini",
+      "publishable": true,
+      "allowed_paths": [
+        "courses/en/",
+        "curriculum/",
+        "evidence/"
+      ],
+      "expected_deliverables": [
+        "C1 exit assessment and course completion"
+      ],
+      "acceptance": [
+        {
+          "id": "AC1",
+          "evidence": "C1 level assessment validity, all can-do targets and remediation verified."
+        },
+        {
+          "id": "AC2",
+          "evidence": "Course content coverage complete; no claim of official certification."
+        }
+      ],
+      "max_revisions": 2,
+      "review_rounds_per_attempt": 1,
+      "base_commit": "resolved_at_dispatch",
+      "scope_change_requires_owner": true,
+      "routine_release_requires_owner": false,
+      "on_failure": "BLOCKED",
+      "weight": 1
+    },
+    {
+      "task_id": "P19-T01",
+      "order": 38,
+      "phase": "P19",
+      "title": "Final release readiness and STOP",
+      "objective": "Final release readiness and STOP",
+      "depends_on": [
+        "P18-T03"
+      ],
+      "executor": "chatgpt",
+      "reviewer": "gemini",
+      "publishable": true,
+      "allowed_paths": [
+        "web/",
+        "learning-core/",
+        "control-center/",
+        "deploy/",
+        "tests/",
+        "validators/",
+        "evidence/",
+        "README.md",
+        "PROJECT_STATE.md"
+      ],
+      "expected_deliverables": [
+        "Final release readiness and STOP"
+      ],
+      "acceptance": [
+        {
+          "id": "AC1",
+          "evidence": "Integration, security, accessibility/mobile, performance, curriculum, backup/restore and rollback gates pass."
+        },
+        {
+          "id": "AC2",
+          "evidence": "Final production health, release SHA, operating docs, complete baseline evidence and STOP verified."
+        }
+      ],
+      "max_revisions": 2,
+      "review_rounds_per_attempt": 1,
+      "base_commit": "resolved_at_dispatch",
+      "scope_change_requires_owner": true,
+      "routine_release_requires_owner": false,
+      "on_failure": "BLOCKED",
+      "weight": 1
+    }
+  ]
+}
