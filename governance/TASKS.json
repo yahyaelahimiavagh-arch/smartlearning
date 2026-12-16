@@ -14,7 +14,7 @@
       "order": 1,
       "phase": "P00",
       "title": "Foundation repository and governance",
-      "objective": "Foundation repository and governance",
+      "objective": "Verify repository and foundation documents.",
       "depends_on": [],
       "executor": "chatgpt",
       "reviewer": "gemini",
@@ -24,20 +24,27 @@
         "AGENTS.md",
         "PROJECT_CONSTITUTION.md",
         "DECISIONS.md",
-        "governance/",
-        "evidence/"
+        "governance/GLOBAL_PROJECT_GOVERNANCE.md"
       ],
       "expected_deliverables": [
-        "Foundation repository and governance"
+        "MASTER_PLAN.md",
+        "AGENTS.md",
+        "PROJECT_CONSTITUTION.md",
+        "DECISIONS.md",
+        "governance/GLOBAL_PROJECT_GOVERNANCE.md"
       ],
       "acceptance": [
         {
           "id": "AC1",
-          "evidence": "Canonical governance is present in Git and owner-approved visibility is recorded."
+          "evidence": "Repository access verified; public visibility matches owner override."
         },
         {
           "id": "AC2",
-          "evidence": "Reviewed file blobs and accepted P00 evidence match."
+          "evidence": "Master plan v1.0 preserved; instructions and shared governance consistent."
+        },
+        {
+          "id": "AC3",
+          "evidence": "Independent review of actual committed files."
         }
       ],
       "max_revisions": 2,
@@ -53,7 +60,7 @@
       "order": 2,
       "phase": "P00",
       "title": "Isolated Hostinger target",
-      "objective": "Isolated Hostinger target",
+      "objective": "Verify isolated hosting directory and authorized access.",
       "depends_on": [
         "P00-T01"
       ],
@@ -61,20 +68,23 @@
       "reviewer": null,
       "publishable": false,
       "allowed_paths": [
-        "evidence/",
-        "PROJECT_STATE.md"
+        "evidence/P00-foundation.md"
       ],
       "expected_deliverables": [
-        "Isolated Hostinger target"
+        "evidence/P00-foundation.md"
       ],
       "acceptance": [
         {
           "id": "AC1",
-          "evidence": "Owner-supplied SSH evidence identifies a dedicated non-symlink directory without exposing credentials."
+          "evidence": "Owner-supplied SSH output confirms intended directory existed and was empty on creation."
         },
         {
           "id": "AC2",
-          "evidence": "No other site changes; direct SSH and deployment limitations are recorded."
+          "evidence": "No credentials or account-specific filesystem paths in public evidence."
+        },
+        {
+          "id": "AC3",
+          "evidence": "Manager verifies documented evidence limitations; no deployment claimed."
         }
       ],
       "max_revisions": 2,
@@ -90,7 +100,7 @@
       "order": 3,
       "phase": "P00",
       "title": "Bootstrap ledger and P01 handoff",
-      "objective": "Bootstrap ledger and P01 handoff",
+      "objective": "Register bootstrap tasks and define bounded P01 contract.",
       "depends_on": [
         "P00-T02"
       ],
@@ -98,22 +108,29 @@
       "reviewer": null,
       "publishable": false,
       "allowed_paths": [
-        "governance/",
-        "contracts/",
-        "evidence/",
+        "governance/BOOTSTRAP_TASKS.json",
+        "contracts/bootstrap-task.schema.json",
+        "governance/P01_CONTRACT.md",
+        "evidence/P00-foundation.md",
         "PROJECT_STATE.md"
       ],
       "expected_deliverables": [
-        "Bootstrap ledger and P01 handoff"
+        "governance/BOOTSTRAP_TASKS.json",
+        "contracts/bootstrap-task.schema.json",
+        "governance/P01_CONTRACT.md"
       ],
       "acceptance": [
         {
           "id": "AC1",
-          "evidence": "Bootstrap IDs, dependencies, scope and single active task checked."
+          "evidence": "Unique IDs, ordered dependencies, bounded scope and explicit evidence."
         },
         {
           "id": "AC2",
-          "evidence": "P01 contract and P00 evidence recorded."
+          "evidence": "Only one active review task; phase P01 locked until P00 accepted."
+        },
+        {
+          "id": "AC3",
+          "evidence": "Manager checks registry invariants, deliverable presence and bounded P01 contract."
         }
       ],
       "max_revisions": 2,
@@ -137,15 +154,20 @@
       "reviewer": null,
       "publishable": false,
       "allowed_paths": [
-        "governance/TASKS.json",
         "contracts/task.schema.json",
+        "contracts/review.schema.json",
+        "governance/TASKS.json",
         "orchestrator/",
-        "tests/registry/",
-        "evidence/P01-registry.md",
-        "PROJECT_STATE.md"
+        "tests/orchestrator/",
+        "evidence/P01-registry.md"
       ],
       "expected_deliverables": [
-        "Complete finite registry and transition engine"
+        "contracts/task.schema.json",
+        "contracts/review.schema.json",
+        "governance/TASKS.json",
+        "orchestrator/task-machine.mjs",
+        "tests/orchestrator/task-machine.test.mjs",
+        "evidence/P01-registry.md"
       ],
       "acceptance": [
         {
