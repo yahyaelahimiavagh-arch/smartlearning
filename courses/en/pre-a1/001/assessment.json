@@ -320,8 +320,8 @@
       "objective_id": "EN-PREA1-LETTERS-1",
       "objective_version": 1,
       "type": "short_answer",
-      "instruction": "شکل کوچک حرف اول را تایپ کن.",
-      "stimulus": "G  B  D",
+      "instruction": "شکل کوچک حرف وسط را تایپ کن.",
+      "stimulus": "B  G  D",
       "choices": [],
       "answer": [
         "g"
