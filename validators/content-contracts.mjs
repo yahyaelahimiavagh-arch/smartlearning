@@ -79,9 +79,10 @@ export function validateSession(s,l,plan,taughtIds,now){
  return true;
 }
 export function validateAIReport(raw,s,l,plan,taughtIds,now,consumed){
- validateSession(s,l,plan,taughtIds,now);
+ validateLesson(l,plan);validateSession(s,l,plan,taughtIds,now);
  if(!(consumed instanceof Set)||consumed.has(s.session_id))fail("Duplicate or missing consumption ledger");
- if(typeof raw!=="string"||new TextEncoder().encode(raw).length>8192)fail("Report byte limit");
+ if(typeof raw!=="string"||raw.length>8192)fail("Report byte limit");
+ let bytes=0;for(const char of raw){const cp=char.codePointAt(0);bytes+=cp<128?1:cp<2048?2:cp<65536?3:4;}if(bytes>8192)fail("Report byte limit");
  const r=JSON.parse(raw);exact(r,[...base,"session_id","practice_mode","practice_completed","observations"]);identity(r,l);
  if(r.session_id!==s.session_id||r.practice_mode!==s.practice_mode)fail("Session mismatch");bool(r.practice_completed);
  list(r.observations,1,7);uniq(r.observations.map(x=>x.objective_id));let total=0;
