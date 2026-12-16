@@ -23,10 +23,11 @@ export function validateRegistry(r){
 export function initialState(r,accepted=[]){
  validateRegistry(r);
  if(!Array.isArray(accepted)||accepted.some((a,i)=>a.task_id!==r.tasks[i]?.task_id||typeof a.evidence!=="string"||!a.evidence.trim()))throw Error("historical evidence");
- return {version:r.version,revision:0,index:accepted.length,status:accepted.length===r.tasks.length?"STOPPED":"READY",attempt:0,head:null,base:null,merge:null,pausedFrom:null,completed:accepted.map(a=>({...a})),events:{}};
+ return {version:r.version,baseline:JSON.stringify(r),revision:0,index:accepted.length,status:accepted.length===r.tasks.length?"STOPPED":"READY",attempt:0,head:null,base:null,merge:null,pausedFrom:null,completed:accepted.map(a=>({...a})),events:{}};
 }
 
 export function progress(r,s){
+ if(s.baseline!==JSON.stringify(r))throw Error('baseline changed');
  const total=r.baseline_count,completed=s.completed.length;
  return {completed,total,percentage:completed===total?100:Math.min(99.99,Math.floor(10000*completed/total)/100),current:s.index<total?r.tasks[s.index].task_id:null};
 }
@@ -52,6 +53,7 @@ export function validateChangedPaths(task,paths){
 
 export function transition(r,s,e){
  const fail=m=>{throw Error(m)},sha=x=>typeof x==="string"&&/^[a-f0-9]{40}$/.test(x),evidence=x=>typeof x==="string"&&x.trim().length>0;
+ if(s.baseline!==JSON.stringify(r))fail("baseline changed");
  if(!e||typeof e.id!=="string"||!/^[A-Za-z0-9_-]{1,128}$/.test(e.id)||["__proto__","constructor","prototype"].includes(e.id))fail("event id");
  if(Object.prototype.hasOwnProperty.call(s.events,e.id)){if(s.events[e.id]!==JSON.stringify(e))fail("event id collision");return s}
  if(e.expected_revision!==s.revision)fail("stale revision");
