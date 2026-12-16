@@ -55,7 +55,7 @@ export function operatorAction(s,action,payload={}){
  switch(action){
  case "dispatch":
   status("READY");stage("READY","REVISION_READY");req(op.attempt<3,"Retry exhausted");
-  Object.assign(op,{attempt:op.attempt+1,stage:"DISPATCHED",base:s.sha,head:null,pr:null,reportDigest:null,reviewDigest:null,pausedFrom:null});
+  Object.assign(op,{attempt:op.attempt+1,stage:"DISPATCHED",base:s.sha,head:null,pr:null,reportDigest:null,reviewDigest:null,verdict:null,reviewVerdict:null,pausedFrom:null});
   state.status="IN_PROGRESS";prompt=operatorPrompt(task,op,"execution");break;
  case "recover":
   status("IN_PROGRESS");stage("DISPATCHED","REVIEW_REQUESTED");
