@@ -1,0 +1,48 @@
+name: SmartLearning Quality Gate
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened, ready_for_review]
+  push:
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: smartlearning-quality-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+jobs:
+  quality:
+    name: quality
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout pinned source
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+      - name: Check runtime
+        run: node -e 'if(Number(process.versions.node.split(".")[0])<18)process.exit(1)'
+      - name: Validate active task and PR scope
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if git cat-file -e "$BASE_SHA:validators/run-pr-gate.mjs" 2>/dev/null; then
+            gate_dir="$(mktemp -d)"
+            git archive "$BASE_SHA" validators/pr-gate.mjs validators/run-pr-gate.mjs orchestrator/operator.mjs orchestrator/task-machine.mjs | tar -x -C "$gate_dir"
+            node "$gate_dir/validators/run-pr-gate.mjs"
+          else
+            # Bootstrap only: this first workflow has no trusted base copy.
+            git show "$BASE_SHA:PROJECT_STATE.md" | grep -F '"current":"P04-T01","status":"IN_PROGRESS"'
+            node validators/run-pr-gate.mjs
+          fi
+      - name: Run regression and collaboration tests
+        run: |
+          node tests/registry/task-machine.test.mjs
+          node tests/control-center/operator.test.mjs
+          node tests/collaboration/pilot.test.mjs
+          node tests/quality/gate.test.mjs
