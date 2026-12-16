@@ -1,5 +1,6 @@
 name: SmartLearning Quality Gate
 on:
+  workflow_dispatch:
   pull_request:
     branches: [main]
     types: [opened, synchronize, reopened, ready_for_review]
@@ -46,3 +47,47 @@ jobs:
           node tests/control-center/operator.test.mjs
           node tests/collaboration/pilot.test.mjs
           node tests/quality/gate.test.mjs
+          if [[ -f tests/deploy/host-pilot.test.sh ]]; then bash tests/deploy/host-pilot.test.sh; fi
+  deploy-pilot:
+    name: deploy-pilot
+    needs: quality
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && vars.SMARTLEARNING_DEPLOY_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    concurrency:
+      group: smartlearning-hostinger-pilot
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+          ref: ${{ github.sha }}
+      - name: Deploy only approved pilot artifact
+        shell: bash
+        env:
+          SSH_HOST: ${{ secrets.SMARTLEARNING_SSH_HOST }}
+          SSH_PORT: ${{ secrets.SMARTLEARNING_SSH_PORT }}
+          SSH_USER: ${{ secrets.SMARTLEARNING_SSH_USER }}
+          SSH_KEY: ${{ secrets.SMARTLEARNING_SSH_KEY }}
+          SSH_KNOWN_HOSTS: ${{ secrets.SMARTLEARNING_SSH_KNOWN_HOSTS }}
+          BEFORE: ${{ github.event.before }}
+        run: |
+          set -euo pipefail
+          if [[ "$GITHUB_EVENT_NAME" == push && "$BEFORE" =~ ^[a-f0-9]{40}$ ]] && git cat-file -e "$BEFORE^{commit}" 2>/dev/null && git diff --quiet "$BEFORE" "$GITHUB_SHA" -- web/delivery-pilot/; then
+            echo "No pilot artifact change; skip deployment."
+            exit 0
+          fi
+          git fetch --no-tags origin main
+          [[ "$(git rev-parse FETCH_HEAD)" == "$GITHUB_SHA" ]] || { echo "Superseded release; no deployment"; exit 0; }
+          [[ "$SSH_HOST" =~ ^[a-zA-Z0-9.-]+$ && "$SSH_USER" =~ ^[a-zA-Z0-9_-]+$ && "$SSH_PORT" =~ ^[0-9]{1,5}$ ]]
+          [[ -n "$SSH_KEY" && -n "$SSH_KNOWN_HOSTS" ]]
+          hash=$(sed "s/__SMARTLEARNING_SHA__/$GITHUB_SHA/g" web/delivery-pilot/index.html | sha256sum | cut -d ' ' -f1)
+          umask 077
+          tmp=$(mktemp -d)
+          trap 'rm -rf -- "$tmp"' EXIT
+          printf '%s\n' "$SSH_KEY" > "$tmp/key"
+          printf '%s\n' "$SSH_KNOWN_HOSTS" > "$tmp/known_hosts"
+          ssh -F /dev/null -o BatchMode=yes -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile="$tmp/known_hosts" -o ConnectTimeout=15 -i "$tmp/key" -p "$SSH_PORT" -- "$SSH_USER@$SSH_HOST" "deploy $GITHUB_SHA $hash"
