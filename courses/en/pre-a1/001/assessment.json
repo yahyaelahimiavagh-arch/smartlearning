@@ -1,0 +1,339 @@
+{
+  "schema_version": 1,
+  "course_id": "en",
+  "lesson_id": "EN-PREA1-001",
+  "content_version": 1,
+  "assessment_version": 1,
+  "pass_percent": 85,
+  "essential_percent": 85,
+  "items": [
+    {
+      "item_id": "A01",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل کوچک حرف اول را انتخاب کن.",
+      "stimulus": "D  G  A",
+      "choices": [
+        "a",
+        "g",
+        "d"
+      ],
+      "answer": [
+        "d"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل بزرگ و کوچک این حرف D و d هستند. به شکل خود حرف دقت کن، نه موقعیت آن.",
+      "error_codes": [
+        "letter_case"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A02",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل بزرگ حرف دوم را انتخاب کن.",
+      "stimulus": "e  c  b",
+      "choices": [
+        "C",
+        "B",
+        "E"
+      ],
+      "answer": [
+        "C"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل بزرگ و کوچک این حرف C و c هستند. به شکل خود حرف دقت کن، نه موقعیت آن.",
+      "error_codes": [
+        "letter_case"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A03",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل کوچک حرف وسط را انتخاب کن.",
+      "stimulus": "F  B  G",
+      "choices": [
+        "g",
+        "f",
+        "b"
+      ],
+      "answer": [
+        "b"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل بزرگ و کوچک این حرف B و b هستند. به شکل خود حرف دقت کن، نه موقعیت آن.",
+      "error_codes": [
+        "letter_case"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A04",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل بزرگ حرف آخر را انتخاب کن.",
+      "stimulus": "c  a  f",
+      "choices": [
+        "F",
+        "C",
+        "A"
+      ],
+      "answer": [
+        "F"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل بزرگ و کوچک این حرف F و f هستند. به شکل خود حرف دقت کن، نه موقعیت آن.",
+      "error_codes": [
+        "letter_case"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A05",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل کوچک حرف اول را انتخاب کن.",
+      "stimulus": "G  E  D",
+      "choices": [
+        "d",
+        "g",
+        "e"
+      ],
+      "answer": [
+        "g"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل بزرگ و کوچک این حرف G و g هستند. به شکل خود حرف دقت کن، نه موقعیت آن.",
+      "error_codes": [
+        "letter_case"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A06",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل بزرگ حرف وسط را انتخاب کن.",
+      "stimulus": "d  b  e",
+      "choices": [
+        "B",
+        "E",
+        "D"
+      ],
+      "answer": [
+        "B"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل بزرگ و کوچک این حرف B و b هستند. به شکل خود حرف دقت کن، نه موقعیت آن.",
+      "error_codes": [
+        "letter_confusion"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A07",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل کوچک حرف اول را انتخاب کن.",
+      "stimulus": "A  F  C",
+      "choices": [
+        "c",
+        "a",
+        "f"
+      ],
+      "answer": [
+        "a"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل بزرگ و کوچک این حرف A و a هستند. به شکل خود حرف دقت کن، نه موقعیت آن.",
+      "error_codes": [
+        "letter_case"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A08",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل بزرگ حرف آخر را انتخاب کن.",
+      "stimulus": "g  f  d",
+      "choices": [
+        "G",
+        "F",
+        "D"
+      ],
+      "answer": [
+        "D"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل بزرگ و کوچک این حرف D و d هستند. به شکل خود حرف دقت کن، نه موقعیت آن.",
+      "error_codes": [
+        "letter_confusion"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A09",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل کوچک حرف آخر را انتخاب کن.",
+      "stimulus": "B  C  E",
+      "choices": [
+        "e",
+        "b",
+        "c"
+      ],
+      "answer": [
+        "e"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل بزرگ و کوچک این حرف E و e هستند. به شکل خود حرف دقت کن، نه موقعیت آن.",
+      "error_codes": [
+        "letter_case"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A10",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل بزرگ حرف آخر را انتخاب کن.",
+      "stimulus": "a  d  g",
+      "choices": [
+        "G",
+        "A",
+        "D"
+      ],
+      "answer": [
+        "G"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل بزرگ و کوچک این حرف G و g هستند. به شکل خود حرف دقت کن، نه موقعیت آن.",
+      "error_codes": [
+        "letter_case"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A11",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل کوچک حرف اول را انتخاب کن.",
+      "stimulus": "F  G  B",
+      "choices": [
+        "f",
+        "b",
+        "g"
+      ],
+      "answer": [
+        "f"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل بزرگ و کوچک این حرف F و f هستند. به شکل خود حرف دقت کن، نه موقعیت آن.",
+      "error_codes": [
+        "letter_confusion"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A12",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل کوچک حرف وسط را انتخاب کن.",
+      "stimulus": "D  C  A",
+      "choices": [
+        "c",
+        "d",
+        "a"
+      ],
+      "answer": [
+        "c"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل بزرگ و کوچک این حرف C و c هستند. به شکل خود حرف دقت کن، نه موقعیت آن.",
+      "error_codes": [
+        "letter_confusion"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A13",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "short_answer",
+      "instruction": "شکل بزرگ حرف وسط را تایپ کن.",
+      "stimulus": "f  e  a",
+      "choices": [],
+      "answer": [
+        "E"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل بزرگ و کوچک این حرف E و e هستند. به شکل خود حرف دقت کن، نه موقعیت آن.",
+      "error_codes": [
+        "letter_case"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A14",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "short_answer",
+      "instruction": "شکل کوچک حرف اول را تایپ کن.",
+      "stimulus": "G  B  D",
+      "choices": [],
+      "answer": [
+        "g"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل بزرگ و کوچک این حرف G و g هستند. به شکل خود حرف دقت کن، نه موقعیت آن.",
+      "error_codes": [
+        "letter_confusion"
+      ],
+      "role": "primary",
+      "media_ref": null
+    }
+  ]
+}
