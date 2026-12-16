@@ -1,0 +1,780 @@
+{
+  "schema_version": 1,
+  "map_version": 1,
+  "course_id": "en",
+  "level": "Pre-A1",
+  "plan_version": "1.1",
+  "decision": "D008",
+  "kind": "scope_and_sequence_not_lessons",
+  "objectives": [
+    {
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "version": 1,
+      "level": "Pre-A1",
+      "kind": "reading",
+      "parent_outcome_id": "EN-OV-PRE-A1-R",
+      "can_do": "Recognize and distinguish upper/lowercase A–G in new visual arrangements.",
+      "first_lesson_id": "EN-PREA1-001",
+      "prerequisites": [],
+      "error_codes": [
+        "letter_case",
+        "letter_confusion"
+      ],
+      "assessment_evidence": "Match or identify unseen arrangements of taught letters."
+    },
+    {
+      "objective_id": "EN-PREA1-LETTERS-2",
+      "version": 1,
+      "level": "Pre-A1",
+      "kind": "reading",
+      "parent_outcome_id": "EN-OV-PRE-A1-R",
+      "can_do": "Recognize and distinguish upper/lowercase H–N.",
+      "first_lesson_id": "EN-PREA1-002",
+      "prerequisites": [],
+      "error_codes": [
+        "letter_case",
+        "letter_confusion"
+      ],
+      "assessment_evidence": "Identify H–N mixed with A–G distractors."
+    },
+    {
+      "objective_id": "EN-PREA1-LETTERS-3",
+      "version": 1,
+      "level": "Pre-A1",
+      "kind": "reading",
+      "parent_outcome_id": "EN-OV-PRE-A1-R",
+      "can_do": "Recognize and distinguish upper/lowercase O–U.",
+      "first_lesson_id": "EN-PREA1-003",
+      "prerequisites": [],
+      "error_codes": [
+        "letter_case",
+        "letter_confusion"
+      ],
+      "assessment_evidence": "Match upper and lowercase O–U in a new order."
+    },
+    {
+      "objective_id": "EN-PREA1-LETTERS-4",
+      "version": 1,
+      "level": "Pre-A1",
+      "kind": "reading",
+      "parent_outcome_id": "EN-OV-PRE-A1-R",
+      "can_do": "Recognize V–Z and locate any taught letter in a mixed alphabet.",
+      "first_lesson_id": "EN-PREA1-004",
+      "prerequisites": [],
+      "error_codes": [
+        "letter_case",
+        "letter_confusion"
+      ],
+      "assessment_evidence": "Identify V–Z and sample previously taught letters."
+    },
+    {
+      "objective_id": "EN-PREA1-LETTER-SOUND",
+      "version": 1,
+      "level": "Pre-A1",
+      "kind": "listening",
+      "parent_outcome_id": "EN-OV-PRE-A1-L",
+      "can_do": "Match a small explicitly taught set of spoken letter names to printed letters.",
+      "first_lesson_id": "EN-PREA1-005",
+      "prerequisites": [
+        "EN-PREA1-LETTERS-1",
+        "EN-PREA1-LETTERS-2",
+        "EN-PREA1-LETTERS-3",
+        "EN-PREA1-LETTERS-4"
+      ],
+      "error_codes": [
+        "sound_letter_match",
+        "sound_confusion"
+      ],
+      "assessment_evidence": "Match new recordings of the selected letter names; no claim of complete phonics."
+    },
+    {
+      "objective_id": "EN-PREA1-GREETING-L",
+      "version": 1,
+      "level": "Pre-A1",
+      "kind": "listening",
+      "parent_outcome_id": "EN-OV-PRE-A1-L",
+      "can_do": "Recognize hello, hi and goodbye in short slow exchanges.",
+      "first_lesson_id": "EN-PREA1-006",
+      "prerequisites": [],
+      "error_codes": [
+        "meaning_recall",
+        "sound_confusion"
+      ],
+      "assessment_evidence": "Identify greeting or farewell from fresh short audio."
+    },
+    {
+      "objective_id": "EN-PREA1-REVIEW-1",
+      "version": 1,
+      "level": "Pre-A1",
+      "kind": "review",
+      "parent_outcome_id": "EN-OV-PRE-A1-R",
+      "can_do": "Retrieve taught letter identities and greeting meanings without hints.",
+      "first_lesson_id": "EN-PREA1-007",
+      "prerequisites": [
+        "EN-PREA1-LETTERS-4",
+        "EN-PREA1-LETTER-SOUND",
+        "EN-PREA1-GREETING-L"
+      ],
+      "error_codes": [
+        "letter_confusion",
+        "meaning_recall",
+        "sound_letter_match"
+      ],
+      "assessment_evidence": "Independent mixed visual/audio retrieval; revisit weak objectives."
+    },
+    {
+      "objective_id": "EN-PREA1-GREETING-SI",
+      "version": 1,
+      "level": "Pre-A1",
+      "kind": "speaking",
+      "parent_outcome_id": "EN-OV-PRE-A1-SI",
+      "can_do": "Respond appropriately to a greeting or farewell in a supported exchange.",
+      "first_lesson_id": "EN-PREA1-008",
+      "prerequisites": [
+        "EN-PREA1-GREETING-L"
+      ],
+      "error_codes": [
+        "response_selection",
+        "pronunciation_intelligibility"
+      ],
+      "assessment_evidence": "Supported new greeting exchange; rubric or needs_evaluation."
+    },
+    {
+      "objective_id": "EN-PREA1-NAME-L",
+      "version": 1,
+      "level": "Pre-A1",
+      "kind": "listening",
+      "parent_outcome_id": "EN-OV-PRE-A1-L",
+      "can_do": "Recognize a request for a name and identify the name in a very short reply.",
+      "first_lesson_id": "EN-PREA1-009",
+      "prerequisites": [
+        "EN-PREA1-GREETING-L"
+      ],
+      "error_codes": [
+        "meaning_recall",
+        "detail_recognition"
+      ],
+      "assessment_evidence": "Match a new spoken name exchange to supplied names."
+    },
+    {
+      "objective_id": "EN-PREA1-NAME-SP",
+      "version": 1,
+      "level": "Pre-A1",
+      "kind": "speaking",
+      "parent_outcome_id": "EN-OV-PRE-A1-SP",
+      "can_do": "Give a name using the fixed phrase My name is ….",
+      "first_lesson_id": "EN-PREA1-010",
+      "prerequisites": [
+        "EN-PREA1-NAME-L"
+      ],
+      "error_codes": [
+        "phrase_recall",
+        "pronunciation_intelligibility"
+      ],
+      "assessment_evidence": "Say a fictional or chosen name from a cue; no required personal disclosure."
+    },
+    {
+      "objective_id": "EN-PREA1-NAME-SPELL",
+      "version": 1,
+      "level": "Pre-A1",
+      "kind": "speaking",
+      "parent_outcome_id": "EN-OV-PRE-A1-SI",
+      "can_do": "Spell a short familiar name in response to a supported request.",
+      "first_lesson_id": "EN-PREA1-011",
+      "prerequisites": [
+        "EN-PREA1-LETTERS-4",
+        "EN-PREA1-LETTER-SOUND",
+        "EN-PREA1-NAME-SP"
+      ],
+      "error_codes": [
+        "letter_order",
+        "sound_letter_match",
+        "pronunciation_intelligibility"
+      ],
+      "assessment_evidence": "Spell a taught sample name; unassessed letter names must not appear in the scored task."
+    },
+    {
+      "objective_id": "EN-PREA1-NUMBERS-1",
+      "version": 1,
+      "level": "Pre-A1",
+      "kind": "vocabulary",
+      "parent_outcome_id": "EN-OV-PRE-A1-L",
+      "can_do": "Recognize the words for zero through five in speech and match them to digits.",
+      "first_lesson_id": "EN-PREA1-012",
+      "prerequisites": [],
+      "error_codes": [
+        "number_recall",
+        "sound_confusion"
+      ],
+      "assessment_evidence": "Match unseen order of spoken 0–5 to digits."
+    },
+    {
+      "objective_id": "EN-PREA1-NUMBERS-2",
+      "version": 1,
+      "level": "Pre-A1",
+      "kind": "vocabulary",
+      "parent_outcome_id": "EN-OV-PRE-A1-L",
+      "can_do": "Recognize six through ten in speech and match them to digits.",
+      "first_lesson_id": "EN-PREA1-013",
+      "prerequisites": [
+        "EN-PREA1-NUMBERS-1"
+      ],
+      "error_codes": [
+        "number_recall",
+        "sound_confusion"
+      ],
+      "assessment_evidence": "Match new recordings of 6–10 and limited earlier numbers."
+    },
+    {
+      "objective_id": "EN-PREA1-REVIEW-2",
+      "version": 1,
+      "level": "Pre-A1",
+      "kind": "review",
+      "parent_outcome_id": "EN-OV-PRE-A1-SI",
+      "can_do": "Retrieve greetings, name phrases and taught number meanings in familiar supported contexts.",
+      "first_lesson_id": "EN-PREA1-014",
+      "prerequisites": [
+        "EN-PREA1-GREETING-SI",
+        "EN-PREA1-NAME-SP",
+        "EN-PREA1-NUMBERS-2"
+      ],
+      "error_codes": [
+        "phrase_recall",
+        "number_recall",
+        "response_selection"
+      ],
+      "assessment_evidence": "Mixed retrieval with separate spoken evidence; no automatic open-skill pass."
+    },
+    {
+      "objective_id": "EN-PREA1-LABELS",
+      "version": 1,
+      "level": "Pre-A1",
+      "kind": "reading",
+      "parent_outcome_id": "EN-OV-PRE-A1-R",
+      "can_do": "Recognize a small set of familiar public labels and symbols.",
+      "first_lesson_id": "EN-PREA1-015",
+      "prerequisites": [
+        "EN-PREA1-LETTERS-4"
+      ],
+      "error_codes": [
+        "meaning_recall",
+        "letter_confusion"
+      ],
+      "assessment_evidence": "Match new examples of taught signs to meanings, with visual support."
+    },
+    {
+      "objective_id": "EN-PREA1-ORIGIN-L",
+      "version": 1,
+      "level": "Pre-A1",
+      "kind": "listening",
+      "parent_outcome_id": "EN-OV-PRE-A1-L",
+      "can_do": "Recognize a question about origin and a short fixed reply with a taught place name.",
+      "first_lesson_id": "EN-PREA1-016",
+      "prerequisites": [
+        "EN-PREA1-NAME-L"
+      ],
+      "error_codes": [
+        "meaning_recall",
+        "detail_recognition"
+      ],
+      "assessment_evidence": "Identify the place in fresh slow recordings."
+    },
+    {
+      "objective_id": "EN-PREA1-ORIGIN-SP",
+      "version": 1,
+      "level": "Pre-A1",
+      "kind": "speaking",
+      "parent_outcome_id": "EN-OV-PRE-A1-SP",
+      "can_do": "Give an origin using the fixed phrase I'm from ….",
+      "first_lesson_id": "EN-PREA1-017",
+      "prerequisites": [
+        "EN-PREA1-ORIGIN-L"
+      ],
+      "error_codes": [
+        "phrase_recall",
+        "pronunciation_intelligibility"
+      ],
+      "assessment_evidence": "Produce a supported reply using a fictional or chosen place."
+    },
+    {
+      "objective_id": "EN-PREA1-FORM-R",
+      "version": 1,
+      "level": "Pre-A1",
+      "kind": "reading",
+      "parent_outcome_id": "EN-OV-PRE-A1-R",
+      "can_do": "Identify the name and country fields of a simple form.",
+      "first_lesson_id": "EN-PREA1-018",
+      "prerequisites": [
+        "EN-PREA1-NAME-SP",
+        "EN-PREA1-LABELS",
+        "EN-PREA1-ORIGIN-SP"
+      ],
+      "error_codes": [
+        "meaning_recall",
+        "field_confusion"
+      ],
+      "assessment_evidence": "Locate the correct fields on a new minimal form."
+    },
+    {
+      "objective_id": "EN-PREA1-FORM-W",
+      "version": 1,
+      "level": "Pre-A1",
+      "kind": "writing",
+      "parent_outcome_id": "EN-OV-PRE-A1-W",
+      "can_do": "Fill in familiar name and country fields using a fictional cue.",
+      "first_lesson_id": "EN-PREA1-019",
+      "prerequisites": [
+        "EN-PREA1-FORM-R"
+      ],
+      "error_codes": [
+        "field_confusion",
+        "letter_order",
+        "spelling"
+      ],
+      "assessment_evidence": "Complete a new two-field form; separate copying from independent retrieval."
+    },
+    {
+      "objective_id": "EN-PREA1-REVIEW-EXIT",
+      "version": 1,
+      "level": "Pre-A1",
+      "kind": "assessment",
+      "parent_outcome_id": "EN-OV-PRE-A1-W",
+      "can_do": "Demonstrate the taught Pre-A1 profile in independent or validly evaluated tasks.",
+      "first_lesson_id": "EN-PREA1-020",
+      "prerequisites": [
+        "EN-PREA1-REVIEW-1",
+        "EN-PREA1-REVIEW-2",
+        "EN-PREA1-FORM-W"
+      ],
+      "error_codes": [
+        "meaning_recall",
+        "phrase_recall",
+        "number_recall",
+        "field_confusion",
+        "pronunciation_intelligibility"
+      ],
+      "assessment_evidence": "Multi-track exit checkpoint with per-objective evidence and delayed follow-up."
+    }
+  ],
+  "lessons": [
+    {
+      "lesson_id": "EN-PREA1-001",
+      "sequence": 1,
+      "focus": "reading",
+      "primary_objective_id": "EN-PREA1-LETTERS-1",
+      "prerequisites": [],
+      "planned_reuses": [],
+      "introduces": [
+        "A–G letter names and shapes"
+      ],
+      "assessment_kind": "independent_receptive_task",
+      "content_status": "planned"
+    },
+    {
+      "lesson_id": "EN-PREA1-002",
+      "sequence": 2,
+      "focus": "reading",
+      "primary_objective_id": "EN-PREA1-LETTERS-2",
+      "prerequisites": [],
+      "planned_reuses": [
+        "EN-PREA1-LETTERS-1"
+      ],
+      "introduces": [
+        "H–N letter names and shapes"
+      ],
+      "assessment_kind": "independent_receptive_task",
+      "content_status": "planned"
+    },
+    {
+      "lesson_id": "EN-PREA1-003",
+      "sequence": 3,
+      "focus": "reading",
+      "primary_objective_id": "EN-PREA1-LETTERS-3",
+      "prerequisites": [],
+      "planned_reuses": [
+        "EN-PREA1-LETTERS-1",
+        "EN-PREA1-LETTERS-2"
+      ],
+      "introduces": [
+        "O–U letter names and shapes"
+      ],
+      "assessment_kind": "independent_receptive_task",
+      "content_status": "planned"
+    },
+    {
+      "lesson_id": "EN-PREA1-004",
+      "sequence": 4,
+      "focus": "reading",
+      "primary_objective_id": "EN-PREA1-LETTERS-4",
+      "prerequisites": [],
+      "planned_reuses": [
+        "EN-PREA1-LETTERS-1",
+        "EN-PREA1-LETTERS-2",
+        "EN-PREA1-LETTERS-3"
+      ],
+      "introduces": [
+        "V–Z letter names and shapes"
+      ],
+      "assessment_kind": "independent_receptive_task",
+      "content_status": "planned"
+    },
+    {
+      "lesson_id": "EN-PREA1-005",
+      "sequence": 5,
+      "focus": "listening",
+      "primary_objective_id": "EN-PREA1-LETTER-SOUND",
+      "prerequisites": [
+        "EN-PREA1-LETTERS-1",
+        "EN-PREA1-LETTERS-2",
+        "EN-PREA1-LETTERS-3",
+        "EN-PREA1-LETTERS-4"
+      ],
+      "planned_reuses": [
+        "EN-PREA1-LETTERS-1",
+        "EN-PREA1-LETTERS-4"
+      ],
+      "introduces": [
+        "spoken letter names A, E, I, O, U, B, D, P"
+      ],
+      "assessment_kind": "independent_receptive_task",
+      "content_status": "planned"
+    },
+    {
+      "lesson_id": "EN-PREA1-006",
+      "sequence": 6,
+      "focus": "listening",
+      "primary_objective_id": "EN-PREA1-GREETING-L",
+      "prerequisites": [],
+      "planned_reuses": [
+        "EN-PREA1-LETTER-SOUND"
+      ],
+      "introduces": [
+        "hello",
+        "hi",
+        "goodbye"
+      ],
+      "assessment_kind": "independent_receptive_task",
+      "content_status": "planned"
+    },
+    {
+      "lesson_id": "EN-PREA1-007",
+      "sequence": 7,
+      "focus": "review",
+      "primary_objective_id": "EN-PREA1-REVIEW-1",
+      "prerequisites": [
+        "EN-PREA1-LETTERS-4",
+        "EN-PREA1-LETTER-SOUND",
+        "EN-PREA1-GREETING-L"
+      ],
+      "planned_reuses": [
+        "EN-PREA1-LETTERS-1",
+        "EN-PREA1-LETTERS-2",
+        "EN-PREA1-LETTERS-3",
+        "EN-PREA1-LETTERS-4",
+        "EN-PREA1-LETTER-SOUND",
+        "EN-PREA1-GREETING-L"
+      ],
+      "introduces": [],
+      "assessment_kind": "mixed_track_evidence",
+      "content_status": "planned"
+    },
+    {
+      "lesson_id": "EN-PREA1-008",
+      "sequence": 8,
+      "focus": "speaking",
+      "primary_objective_id": "EN-PREA1-GREETING-SI",
+      "prerequisites": [
+        "EN-PREA1-GREETING-L"
+      ],
+      "planned_reuses": [
+        "EN-PREA1-LETTER-SOUND",
+        "EN-PREA1-GREETING-L"
+      ],
+      "introduces": [
+        "Hello!",
+        "Hi!",
+        "Goodbye!"
+      ],
+      "assessment_kind": "rubric_or_needs_evaluation",
+      "content_status": "planned"
+    },
+    {
+      "lesson_id": "EN-PREA1-009",
+      "sequence": 9,
+      "focus": "listening",
+      "primary_objective_id": "EN-PREA1-NAME-L",
+      "prerequisites": [
+        "EN-PREA1-GREETING-L"
+      ],
+      "planned_reuses": [
+        "EN-PREA1-GREETING-L",
+        "EN-PREA1-GREETING-SI"
+      ],
+      "introduces": [
+        "What's your name?",
+        "My name is …"
+      ],
+      "assessment_kind": "independent_receptive_task",
+      "content_status": "planned"
+    },
+    {
+      "lesson_id": "EN-PREA1-010",
+      "sequence": 10,
+      "focus": "speaking",
+      "primary_objective_id": "EN-PREA1-NAME-SP",
+      "prerequisites": [
+        "EN-PREA1-NAME-L"
+      ],
+      "planned_reuses": [
+        "EN-PREA1-GREETING-SI",
+        "EN-PREA1-NAME-L"
+      ],
+      "introduces": [
+        "My name is …"
+      ],
+      "assessment_kind": "rubric_or_needs_evaluation",
+      "content_status": "planned"
+    },
+    {
+      "lesson_id": "EN-PREA1-011",
+      "sequence": 11,
+      "focus": "speaking",
+      "primary_objective_id": "EN-PREA1-NAME-SPELL",
+      "prerequisites": [
+        "EN-PREA1-LETTERS-4",
+        "EN-PREA1-LETTER-SOUND",
+        "EN-PREA1-NAME-SP"
+      ],
+      "planned_reuses": [
+        "EN-PREA1-LETTERS-1",
+        "EN-PREA1-LETTERS-4",
+        "EN-PREA1-LETTER-SOUND",
+        "EN-PREA1-NAME-L",
+        "EN-PREA1-NAME-SP"
+      ],
+      "introduces": [
+        "How do you spell it?",
+        "selected familiar letter names; teach remaining names needed before testing"
+      ],
+      "assessment_kind": "rubric_or_needs_evaluation",
+      "content_status": "planned"
+    },
+    {
+      "lesson_id": "EN-PREA1-012",
+      "sequence": 12,
+      "focus": "vocabulary",
+      "primary_objective_id": "EN-PREA1-NUMBERS-1",
+      "prerequisites": [],
+      "planned_reuses": [
+        "EN-PREA1-GREETING-L",
+        "EN-PREA1-NAME-L"
+      ],
+      "introduces": [
+        "zero",
+        "one",
+        "two",
+        "three",
+        "four",
+        "five"
+      ],
+      "assessment_kind": "independent_receptive_task",
+      "content_status": "planned"
+    },
+    {
+      "lesson_id": "EN-PREA1-013",
+      "sequence": 13,
+      "focus": "vocabulary",
+      "primary_objective_id": "EN-PREA1-NUMBERS-2",
+      "prerequisites": [
+        "EN-PREA1-NUMBERS-1"
+      ],
+      "planned_reuses": [
+        "EN-PREA1-NUMBERS-1"
+      ],
+      "introduces": [
+        "six",
+        "seven",
+        "eight",
+        "nine",
+        "ten"
+      ],
+      "assessment_kind": "independent_receptive_task",
+      "content_status": "planned"
+    },
+    {
+      "lesson_id": "EN-PREA1-014",
+      "sequence": 14,
+      "focus": "review",
+      "primary_objective_id": "EN-PREA1-REVIEW-2",
+      "prerequisites": [
+        "EN-PREA1-GREETING-SI",
+        "EN-PREA1-NAME-SP",
+        "EN-PREA1-NUMBERS-2"
+      ],
+      "planned_reuses": [
+        "EN-PREA1-GREETING-L",
+        "EN-PREA1-GREETING-SI",
+        "EN-PREA1-NAME-L",
+        "EN-PREA1-NAME-SP",
+        "EN-PREA1-NAME-SPELL",
+        "EN-PREA1-NUMBERS-1",
+        "EN-PREA1-NUMBERS-2"
+      ],
+      "introduces": [],
+      "assessment_kind": "mixed_track_evidence",
+      "content_status": "planned"
+    },
+    {
+      "lesson_id": "EN-PREA1-015",
+      "sequence": 15,
+      "focus": "reading",
+      "primary_objective_id": "EN-PREA1-LABELS",
+      "prerequisites": [
+        "EN-PREA1-LETTERS-4"
+      ],
+      "planned_reuses": [
+        "EN-PREA1-LETTERS-1",
+        "EN-PREA1-LETTERS-3",
+        "EN-PREA1-LETTERS-4"
+      ],
+      "introduces": [
+        "WC",
+        "exit",
+        "stop",
+        "open"
+      ],
+      "assessment_kind": "independent_receptive_task",
+      "content_status": "planned"
+    },
+    {
+      "lesson_id": "EN-PREA1-016",
+      "sequence": 16,
+      "focus": "listening",
+      "primary_objective_id": "EN-PREA1-ORIGIN-L",
+      "prerequisites": [
+        "EN-PREA1-NAME-L"
+      ],
+      "planned_reuses": [
+        "EN-PREA1-GREETING-L",
+        "EN-PREA1-NAME-L",
+        "EN-PREA1-NAME-SP"
+      ],
+      "introduces": [
+        "Where are you from?",
+        "I'm from …",
+        "two or three fictional/taught place names"
+      ],
+      "assessment_kind": "independent_receptive_task",
+      "content_status": "planned"
+    },
+    {
+      "lesson_id": "EN-PREA1-017",
+      "sequence": 17,
+      "focus": "speaking",
+      "primary_objective_id": "EN-PREA1-ORIGIN-SP",
+      "prerequisites": [
+        "EN-PREA1-ORIGIN-L"
+      ],
+      "planned_reuses": [
+        "EN-PREA1-GREETING-SI",
+        "EN-PREA1-NAME-SP",
+        "EN-PREA1-ORIGIN-L"
+      ],
+      "introduces": [
+        "I'm from …"
+      ],
+      "assessment_kind": "rubric_or_needs_evaluation",
+      "content_status": "planned"
+    },
+    {
+      "lesson_id": "EN-PREA1-018",
+      "sequence": 18,
+      "focus": "reading",
+      "primary_objective_id": "EN-PREA1-FORM-R",
+      "prerequisites": [
+        "EN-PREA1-NAME-SP",
+        "EN-PREA1-LABELS",
+        "EN-PREA1-ORIGIN-SP"
+      ],
+      "planned_reuses": [
+        "EN-PREA1-NAME-L",
+        "EN-PREA1-NAME-SP",
+        "EN-PREA1-LABELS",
+        "EN-PREA1-ORIGIN-L",
+        "EN-PREA1-ORIGIN-SP"
+      ],
+      "introduces": [
+        "Name",
+        "Country"
+      ],
+      "assessment_kind": "independent_receptive_task",
+      "content_status": "planned"
+    },
+    {
+      "lesson_id": "EN-PREA1-019",
+      "sequence": 19,
+      "focus": "writing",
+      "primary_objective_id": "EN-PREA1-FORM-W",
+      "prerequisites": [
+        "EN-PREA1-FORM-R"
+      ],
+      "planned_reuses": [
+        "EN-PREA1-LETTERS-4",
+        "EN-PREA1-NAME-SP",
+        "EN-PREA1-ORIGIN-SP",
+        "EN-PREA1-FORM-R"
+      ],
+      "introduces": [
+        "name and country in the corresponding fields"
+      ],
+      "assessment_kind": "rubric_or_needs_evaluation",
+      "content_status": "planned"
+    },
+    {
+      "lesson_id": "EN-PREA1-020",
+      "sequence": 20,
+      "focus": "assessment",
+      "primary_objective_id": "EN-PREA1-REVIEW-EXIT",
+      "prerequisites": [
+        "EN-PREA1-REVIEW-1",
+        "EN-PREA1-REVIEW-2",
+        "EN-PREA1-FORM-W"
+      ],
+      "planned_reuses": [
+        "EN-PREA1-LETTER-SOUND",
+        "EN-PREA1-GREETING-L",
+        "EN-PREA1-GREETING-SI",
+        "EN-PREA1-NAME-L",
+        "EN-PREA1-NAME-SP",
+        "EN-PREA1-NAME-SPELL",
+        "EN-PREA1-NUMBERS-1",
+        "EN-PREA1-NUMBERS-2",
+        "EN-PREA1-LABELS",
+        "EN-PREA1-ORIGIN-L",
+        "EN-PREA1-ORIGIN-SP",
+        "EN-PREA1-FORM-R",
+        "EN-PREA1-FORM-W"
+      ],
+      "introduces": [],
+      "assessment_kind": "mixed_track_evidence",
+      "content_status": "planned"
+    }
+  ],
+  "review_policy": {
+    "initial_intervals_days": [
+      1,
+      3,
+      7,
+      14,
+      30
+    ],
+    "max_weak_targets": 3,
+    "max_prior_targets": 3,
+    "max_report_targets": 7,
+    "primary_objective_count": 1,
+    "only_previously_taught": true,
+    "ai_can_grant_mastery": false,
+    "adaptive_budget_chars": 1200,
+    "report_budget_bytes": 8192
+  }
+}
