@@ -42,7 +42,7 @@ jobs:
           fi
       - name: Run regression and collaboration tests
         run: |
-          node tests/registry/task-machine.test.mjs
+          node tests/orchestrator/task-machine.test.mjs
           node tests/control-center/operator.test.mjs
           node tests/collaboration/pilot.test.mjs
           node tests/quality/gate.test.mjs
