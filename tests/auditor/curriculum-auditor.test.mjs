@@ -1,0 +1,53 @@
+import * as api from "../../validators/curriculum-auditor.mjs";
+import {readFileSync} from "node:fs";
+const plan=JSON.parse(readFileSync(new URL("../../curriculum/en/pre-a1.sequence.v1.json",import.meta.url),"utf8"));
+function auditTests(api,plan){
+ const {auditMap,auditBundles}=api,copy=x=>JSON.parse(JSON.stringify(x));let n=0;
+ const ok=(c,m)=>{if(!c)throw Error(m);n++};
+ const edit=(x,f)=>{const y=copy(x);f(y);return y};
+ const has=(r,c)=>r.issues.some(x=>x.code===c);
+ const result=auditMap(plan);ok(result.valid,"actual map structurally valid");ok(has(result,"EXIT_COVERAGE_GAP"),"actual exit gap exposed");
+ const letters=plan.objectives.slice(0,4).map(o=>o.objective_id);ok(letters.every(id=>result.issues.find(x=>x.code==="EXIT_COVERAGE_GAP").detail.includes(id)),"four omitted letters exposed");
+ const repaired=edit(plan,p=>p.lessons.at(-1).planned_reuses.push(...letters));ok(!has(auditMap(repaired),"EXIT_COVERAGE_GAP"),"corrected map fixture");
+ ok(has(auditMap(edit(plan,p=>p.lessons[4].prerequisites.pop())),"MISSING_PREREQUISITE"),"missing prerequisite");
+ ok(has(auditMap(edit(plan,p=>p.lessons[0].planned_reuses=[p.objectives[1].objective_id])),"UNTAUGHT_REFERENCE"),"future target");
+ ok(has(auditMap(edit(plan,p=>p.objectives[0].prerequisites=[p.objectives[1].objective_id])),"UNTAUGHT_REFERENCE"),"cycle");
+ ok(has(auditMap(edit(plan,p=>p.objectives.push(copy(p.objectives[0])))),"DUPLICATE_OBJECTIVE"),"duplicate objective");
+ ok(has(auditMap(edit(plan,p=>p.lessons[6].planned_reuses=[])),"EMPTY_CHECKPOINT"),"empty checkpoint");
+ ok(has(auditMap(edit(plan,p=>p.lessons[1].sequence=99)),"INVALID_LESSON_MAP"),"sequence gap");
+ ok(has(auditMap(null),"INVALID_MAP"),"invalid map");
+ function bundle(index){
+  const pl=plan.lessons[index],o=plan.objectives.find(x=>x.objective_id===pl.primary_objective_id);
+  const ident={schema_version:1,course_id:plan.course_id,lesson_id:pl.lesson_id,content_version:1};
+  const lesson={...ident,level:plan.level,sequence:pl.sequence,focus:pl.focus,title:"Fixture lesson "+(index+1),primary_objective_id:o.objective_id,prerequisites:pl.prerequisites,reuses:pl.planned_reuses,assessment_version:1,estimated_minutes:30,content_ref:"content.json",practice_ref:"practice.json",assessment_ref:"assessment.json",ai_prompt_ref:"prompts.json"};
+  const question=(obj,id,stimulus,role)=>({item_id:id,objective_id:obj.objective_id,objective_version:obj.version,type:"choice",instruction:"Choose the matching option.",stimulus,choices:["A","B"],answer:["A"],rubric:[],weight:1,feedback:"Look carefully at the shapes.",error_codes:[obj.error_codes[0]],role,media_ref:null});
+  const practice={...ident,items:[question(o,"P1","Practice arrangement "+index,"primary")]};
+  const assessment={...ident,assessment_version:1,pass_percent:85,essential_percent:85,items:[question(o,"A1","Assessment arrangement "+index,"primary"),...pl.planned_reuses.map((id,j)=>question(plan.objectives.find(x=>x.objective_id===id),"R"+j,"Retrieval arrangement "+index+"-"+j,"review"))]};
+  const content={...ident,sections:[{kind:"explanation",lang:"fa",text:"A sufficiently long synthetic explanation for unique lesson "+index+" and its target."},{kind:"example",lang:"en",text:"Example arrangement "+index}]};
+  const prompts={...ident,...Object.fromEntries(["practice","summary"].map(mode=>[mode,{mode,instruction:"Ask one question at a time and wait for the response.",primary_objective_id:o.objective_id,adaptive_slot:"{{ADAPTIVE_REINFORCEMENT}}",report_required:true}]))};
+  return {lesson,content,practice,assessment,prompts};
+ }
+ const b0=bundle(0),b1=bundle(1);
+ let a=auditBundles(plan,[b0,b1]);ok(a.structural_pass&&a.checked===2,"valid partial batch");ok(!a.release_ready&&a.notes.length===2,"educational judgment still required");ok(has(a,"EXIT_COVERAGE_GAP"),"later blocker visible during early pilot");
+ ok(has(auditBundles(plan,[b0],{requireComplete:true}),"MISSING_PLANNED_LESSON"),"complete audit missing lessons");
+ ok(!auditBundles(plan,[b0],{requireComplete:true}).structural_pass,"full release blocked");
+ ok(has(auditBundles(plan,[]),"EMPTY_BATCH"),"empty batch");
+ ok(has(auditBundles(plan,[b0,b0]),"DUPLICATE_BUNDLE"),"duplicate bundle");
+ ok(has(auditBundles(plan,[edit(b0,x=>delete x.prompts)]),"MISSING_BUNDLE_PART"),"missing prompts");
+ ok(has(auditBundles(plan,[edit(b0,x=>x.lesson.content_ref="../unsafe.json")]),"LESSON_CONTRACT"),"unsafe metadata");
+ ok(has(auditBundles(plan,[edit(b0,x=>x.content.sections[0].text="Lorem ipsum")]),"PLACEHOLDER_CONTENT"),"placeholder explanation");
+ ok(has(auditBundles(plan,[edit(b0,x=>x.prompts.practice.instruction="TODO")]),"PLACEHOLDER_CONTENT"),"placeholder prompt");
+ ok(has(auditBundles(plan,[edit(b0,x=>x.content.sections[0].text="Short")]),"THIN_EXPLANATION"),"thin warning");
+ ok(has(auditBundles(plan,[b0,edit(b1,x=>x.content.sections[0].text=b0.content.sections[0].text)]),"DUPLICATE_EXPLANATION"),"duplicated explanation");
+ ok(has(auditBundles(plan,[edit(b1,x=>x.assessment.items=x.assessment.items.filter(q=>q.role==="primary"))]),"ABSENT_REVIEW_TARGET"),"missing review");
+ ok(has(auditBundles(plan,[edit(b0,x=>x.assessment.items.push({...x.assessment.items[0],item_id:"A2"}))]),"DUPLICATE_STIMULUS"),"repeated stimulus");
+ ok(has(auditBundles(plan,[edit(b0,x=>x.assessment.items.push({...x.assessment.items[0],item_id:"A2",answer:["B"]}))]),"CONFLICTING_KEY"),"contradictory key");
+ ok(has(auditBundles(plan,[edit(b0,x=>x.assessment.items[0].stimulus=x.practice.items[0].stimulus)]),"ASSESSMENT_CONTRACT"),"practice leakage");
+ ok(has(auditBundles(plan,[bundle(4)]),"MISSING_LISTENING_AUDIO"),"listening audio");
+ ok(has(auditBundles(plan,[bundle(7)]),"OPEN_SKILL_EVIDENCE_GAP"),"speaking evidence");
+ ok(has(auditBundles(plan,[bundle(18)]),"OPEN_SKILL_EVIDENCE_GAP"),"writing evidence");
+ ok(has(auditBundles(plan,[edit(bundle(6),x=>x.assessment.items.pop())]),"CHECKPOINT_COVERAGE_GAP"),"partial checkpoint");
+ ok(!auditBundles(plan,[bundle(19)]).structural_pass,"exit blocker enforced");
+ return n;
+}
+console.log(auditTests(api,plan)+" curriculum auditor assertions passed");
