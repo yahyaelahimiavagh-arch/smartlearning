@@ -82,7 +82,7 @@
         "EN-PREA1-LETTERS-4"
       ],
       "error_codes": [
-        "sound_letter_match",
+        "letter_name_match",
         "sound_confusion"
       ],
       "assessment_evidence": "Match new recordings of the selected letter names; no claim of complete phonics."
@@ -118,9 +118,14 @@
       "error_codes": [
         "letter_confusion",
         "meaning_recall",
-        "sound_letter_match"
+        "letter_name_match"
       ],
-      "assessment_evidence": "Independent mixed visual/audio retrieval; revisit weak objectives."
+      "assessment_evidence": "Independent mixed visual/audio retrieval; revisit weak objectives.",
+      "checkpoint": true,
+      "parent_outcome_ids": [
+        "EN-OV-PRE-A1-R",
+        "EN-OV-PRE-A1-L"
+      ]
     },
     {
       "objective_id": "EN-PREA1-GREETING-SI",
@@ -179,7 +184,7 @@
       "level": "Pre-A1",
       "kind": "speaking",
       "parent_outcome_id": "EN-OV-PRE-A1-SI",
-      "can_do": "Spell a short familiar name in response to a supported request.",
+      "can_do": "Spell a short name composed of previously taught spoken letter names in response to a supported request.",
       "first_lesson_id": "EN-PREA1-011",
       "prerequisites": [
         "EN-PREA1-LETTERS-4",
@@ -188,10 +193,10 @@
       ],
       "error_codes": [
         "letter_order",
-        "sound_letter_match",
+        "letter_name_match",
         "pronunciation_intelligibility"
       ],
-      "assessment_evidence": "Spell a taught sample name; unassessed letter names must not appear in the scored task."
+      "assessment_evidence": "Spell a new arrangement of the eight spoken letter names introduced in lesson 5; other letter names are outside the scored scope."
     },
     {
       "objective_id": "EN-PREA1-NUMBERS-1",
@@ -243,7 +248,13 @@
         "number_recall",
         "response_selection"
       ],
-      "assessment_evidence": "Mixed retrieval with separate spoken evidence; no automatic open-skill pass."
+      "assessment_evidence": "Mixed retrieval with separate spoken evidence; no automatic open-skill pass.",
+      "checkpoint": true,
+      "parent_outcome_ids": [
+        "EN-OV-PRE-A1-L",
+        "EN-OV-PRE-A1-SI",
+        "EN-OV-PRE-A1-SP"
+      ]
     },
     {
       "objective_id": "EN-PREA1-LABELS",
@@ -353,7 +364,15 @@
         "field_confusion",
         "pronunciation_intelligibility"
       ],
-      "assessment_evidence": "Multi-track exit checkpoint with per-objective evidence and delayed follow-up."
+      "assessment_evidence": "Multi-track exit checkpoint with per-objective evidence and delayed follow-up.",
+      "checkpoint": true,
+      "parent_outcome_ids": [
+        "EN-OV-PRE-A1-L",
+        "EN-OV-PRE-A1-R",
+        "EN-OV-PRE-A1-SI",
+        "EN-OV-PRE-A1-SP",
+        "EN-OV-PRE-A1-W"
+      ]
     }
   ],
   "lessons": [
@@ -553,8 +572,7 @@
         "EN-PREA1-NAME-SP"
       ],
       "introduces": [
-        "How do you spell it?",
-        "selected familiar letter names; teach remaining names needed before testing"
+        "How do you spell it?"
       ],
       "assessment_kind": "rubric_or_needs_evaluation",
       "content_status": "planned"
