@@ -31,6 +31,25 @@ export function progress(r,s){
  return {completed,total,percentage:completed===total?100:Math.min(99.99,Math.floor(10000*completed/total)/100),current:s.index<total?r.tasks[s.index].task_id:null};
 }
 
+export function validateReview(task,attempt,head,report){
+ const fail=m=>{throw Error(m)};
+ if(!report||typeof report!=="object"||Array.isArray(report))fail("review object");
+ const keys=["task_id","attempt","reviewed_sha","reviewer","verdict","criteria","blocking_findings","nonblocking_findings","out_of_scope_suggestions"];
+ if(Object.keys(report).length!==keys.length||keys.some(k=>!Object.prototype.hasOwnProperty.call(report,k)))fail("review shape");
+ if(!task.reviewer||report.task_id!==task.task_id||report.attempt!==attempt||report.reviewed_sha!==head||!/^[a-f0-9]{40}$/.test(head)||report.reviewer!==task.reviewer)fail("stale or incorrect review");
+ if(!["pass","fail","blocked"].includes(report.verdict)||!Array.isArray(report.criteria)||report.criteria.length!==task.acceptance.length)fail("review criteria");
+ const ids=new Set();for(const c of report.criteria){if(!c||Object.keys(c).length!==3||!task.acceptance.some(a=>a.id===c.id)||ids.has(c.id)||!["pass","fail","unverified"].includes(c.status)||typeof c.evidence!=="string"||!c.evidence.trim())fail("invalid criterion");ids.add(c.id)}
+ for(const k of ["blocking_findings","nonblocking_findings","out_of_scope_suggestions"]){if(!Array.isArray(report[k])||report[k].some(x=>typeof x!=="string"||!x.trim()))fail("review findings")}
+ if(report.verdict==="pass"&&(report.blocking_findings.length||report.criteria.some(c=>c.status!=="pass")))fail("unverified pass");
+ return true;
+}
+
+export function validateChangedPaths(task,paths){
+ if(!Array.isArray(paths)||!paths.length)throw Error("empty diff");
+ for(const p of paths){if(typeof p!=="string"||!p||p.startsWith("/")||p.includes("\\")||p.split("/").some(x=>!x||x==="."||x==="..")||!task.allowed_paths.some(a=>a.endsWith("/")?p.startsWith(a):p===a))throw Error("out-of-scope path")}
+ return true;
+}
+
 export function transition(r,s,e){
  const fail=m=>{throw Error(m)},sha=x=>typeof x==="string"&&/^[a-f0-9]{40}$/.test(x),evidence=x=>typeof x==="string"&&x.trim().length>0;
  if(!e||typeof e.id!=="string"||!/^[A-Za-z0-9_-]{1,128}$/.test(e.id)||["__proto__","constructor","prototype"].includes(e.id))fail("event id");
@@ -48,17 +67,17 @@ export function transition(r,s,e){
  case "pause": status("READY","DISPATCHED","SUBMITTED","VALIDATING","REVIEW_READY","REVIEW_SUBMITTED","REVISION_READY","ACCEPTED","MERGED","DEPLOYING","DEPLOYED");n.pausedFrom=s.status;n.status="PAUSED";break;
  case "resume":status("PAUSED");n.status=s.pausedFrom;n.pausedFrom=null;break;
  case "block":require(evidence(e.evidence),"block reason");n.status="BLOCKED";break;
- case "dispatch":status("READY","REVISION_READY");require(s.attempt<1+t.max_revisions&&sha(e.base),"attempt/base");n.attempt++;n.base=e.base;n.head=null;n.merge=null;n.status="DISPATCHED";break;
+ case "dispatch":status("READY","REVISION_READY");require(s.attempt<1+t.max_revisions&&sha(e.base),"attempt/base");n.attempt++;n.base=e.base;n.head=null;n.merge=null;n.reviewVerdict=null;n.status="DISPATCHED";break;
  case "submit":status("DISPATCHED");require(sha(e.head)&&evidence(e.evidence),"submission");n.head=e.head;n.status="SUBMITTED";break;
  case "validate":status("SUBMITTED");head();n.status="VALIDATING";break;
  case "validation_pass":status("VALIDATING");head();verified();n.status=t.reviewer?"REVIEW_READY":"ACCEPTED";break;
- case "review_submit":status("REVIEW_READY");head();require(e.reviewer===t.reviewer&&evidence(e.evidence),"review identity/evidence");n.status="REVIEW_SUBMITTED";break;
- case "review_pass":status("REVIEW_SUBMITTED");head();verified();require(e.reviewer===t.reviewer,"reviewer");n.status="ACCEPTED";break;
+ case "review_submit":status("REVIEW_READY");head();require(e.reviewer===t.reviewer&&evidence(e.evidence),"review identity/evidence");validateReview(t,s.attempt,s.head,e.report);n.reviewVerdict=e.report.verdict;n.status="REVIEW_SUBMITTED";break;
+ case "review_pass":status("REVIEW_SUBMITTED");head();verified();require(e.reviewer===t.reviewer&&s.reviewVerdict==="pass","reviewer/verdict");n.status="ACCEPTED";break;
  case "revise":status("VALIDATING","REVIEW_SUBMITTED");head();require(evidence(e.evidence),"failure evidence");n.status=s.attempt<1+t.max_revisions?"REVISION_READY":"BLOCKED";break;
  case "merge":status("ACCEPTED");head();verified();require(sha(e.merge),"merge SHA");n.merge=e.merge;n.status="MERGED";break;
  case "deploy":status("MERGED");require(t.publishable&&e.merge===s.merge,"deployment not allowed");n.status="DEPLOYING";break;
  case "deployment_pass":status("DEPLOYING");verified();require(e.merge===s.merge&&e.healthy===true,"deployment health");n.status="DEPLOYED";break;
- case "complete":status(t.publishable?"DEPLOYED":"MERGED");verified();require(e.merge===s.merge,"completion SHA");n.completed.push({task_id:t.task_id,evidence:e.evidence,merge:s.merge});n.index++;n.status=n.index===r.tasks.length?"STOPPED":"READY";n.attempt=0;n.head=null;n.base=null;n.merge=null;break;
+ case "complete":status(t.publishable?"DEPLOYED":"MERGED");verified();require(e.merge===s.merge,"completion SHA");n.completed.push({task_id:t.task_id,evidence:e.evidence,merge:s.merge});n.index++;n.status=n.index===r.tasks.length?"STOPPED":"READY";n.attempt=0;n.head=null;n.base=null;n.merge=null;n.reviewVerdict=null;break;
  default: fail("unknown event");
  }
  return n;
