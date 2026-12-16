@@ -10,7 +10,8 @@ Updated: 2026-12-16
 - P02-T02 — Operator workflow: COMPLETED, PR #4 merged at 85af07797d057a95f5b5fa0b22f8662acfb18672. Bounded task prompts, pause/resume, same-attempt recovery, structured report validation and owner-authenticated CLI adapter implemented. 34 core and 11 mocked adapter assertions passed. Real CLI/device authentication, external model session and end-to-end collaboration are P03 verification items, not claimed here.
 - Overall baseline progress: 6/38 completed = 15.78% (truncated to 2 decimals). Only P03-T01 (global task 7) is IN_PROGRESS; successors LOCKED.
 - Hosting: isolated directory confirmed by owner-supplied SSH evidence and public roadmap observed by the owner. No direct manager SSH or HTTP verification. Automated CI, persistent state transactions/locking and deployment/rollback gates are not yet implemented or tested.
-- Next: P03-T01 — bounded real collaboration pilot: sample PR, owner-dispatched independent external review, SHA-bound report, evidence and STOP. Keep operational tools separate from the public portfolio page.
+- P03-T01 attempt 1: actual dispatch recorded; sample PR #5 is open at head 7de48af9a355d41aec3dfd62a27b4de955a47296. Manager checked the two-file scope and dispatch ancestor; 13 pinned-state lifecycle assertions passed in V8 with synthetic review fixtures. Awaiting real owner-dispatched Gemini report. No final execution verdict or independent review has been recorded; operator stays DISPATCHED pending real evidence. No automatic merge or successor dispatch.
+- Next: obtain the independent report for PR #5 at its exact head, validate evidence and SHA, then evaluate acceptance. No public roadmap changes or deployment.
 - Evidence: evidence/P00-foundation.md, evidence/reviews/P00-T01-attempt-1.json, evidence/P01-registry.md, PR #1.
 
 Never commit credentials, private data or internal hosting account paths to this public repository.
