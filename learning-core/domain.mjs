@@ -68,7 +68,7 @@ export function validateProgress(p,catalog){
   record(m,["course_id","objective_id","objective_version","status","evidence_attempt_id","updated_at"],"mastery");id(m.objective_id);ver(m.objective_version);date(m.updated_at);choice(m.status,["not_assessed","needs_review","assessed_pass","reassessment_required"]);
   const o=objectives.get(m.objective_id);if(m.course_id!==course.course_id||!o||m.objective_version>o.version)fail("Unknown mastery objective");
   if(m.evidence_attempt_id!==null){id(m.evidence_attempt_id);const a=attempts.get(m.evidence_attempt_id);if(!a||a.completed_at>m.updated_at||!a.results.some(r=>r.objective_id===m.objective_id&&r.objective_version===m.objective_version))fail("Invalid mastery evidence");}
-  if(m.status==="assessed_pass"){const a=attempts.get(m.evidence_attempt_id);if(!a||!["deterministic","human"].includes(a.source)||a.kind==="practice"||!a.results.some(r=>r.objective_id===m.objective_id&&r.objective_version===m.objective_version&&r.outcome==="scored"))fail("No scored mastery evidence");}
+  if(m.status==="assessed_pass"){const a=attempts.get(m.evidence_attempt_id);if(!a||!["deterministic","human"].includes(a.source)||a.kind==="practice"||!a.results.some(r=>r.objective_id===m.objective_id&&r.objective_version===m.objective_version&&r.outcome==="scored"&&r.score>=85))fail("No qualifying scored mastery evidence");}
  }
  for(const r of p.reviews){
   record(r,["course_id","objective_id","objective_version","due_at","last_attempt_id","interval_days"],"review");id(r.objective_id);ver(r.objective_version);date(r.due_at);
