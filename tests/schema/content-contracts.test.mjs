@@ -61,6 +61,20 @@ function contractTests(api,plan){
  reject(()=>validateAIReport("x".repeat(8193),s,l,plan,taught,now,new Set()),"ASCII byte cap");
  reject(()=>validateAIReport("آ".repeat(5000),s,l,plan,taught,now,new Set()),"UTF8 byte cap");
  reject(()=>validateAIReport("{broken",s,l,plan,taught,now,new Set()),"malformed JSON");
+ // A later mapped lesson has enough earlier targets to exercise each independent cap.
+ const late=plan.lessons[9],lo=plan.objectives.find(x=>x.objective_id===late.primary_objective_id);
+ const ll={...l,lesson_id:late.lesson_id,sequence:late.sequence,focus:late.focus,primary_objective_id:late.primary_objective_id,prerequisites:late.prerequisites,reuses:late.planned_reuses};
+ const earlier=plan.objectives.slice(0,9).filter(x=>!x.checkpoint);
+ const target=(x,role)=>({objective_id:x.objective_id,objective_version:x.version,role});
+ const ls={...s,lesson_id:ll.lesson_id,targets:[target(lo,"primary"),...earlier.slice(0,3).map(x=>target(x,"weak")),...earlier.slice(3,6).map(x=>target(x,"prior"))]};
+ const lt=earlier.map(x=>x.objective_id);
+ ok(validateSession(ls,ll,plan,lt,now),"maximum 3+3 targets accepted");
+ reject(()=>validateSession(edit(ls,x=>x.targets[4].role="weak"),ll,plan,lt,now),"four weak targets");
+ reject(()=>validateSession(edit(ls,x=>x.targets[1].role="prior"),ll,plan,lt,now),"four prior targets");
+ reject(()=>validateSession(edit(ls,x=>x.targets.push(target(earlier[6],"prior"))),ll,plan,lt,now),"eight total targets");
+ reject(()=>validateSession(edit(ls,x=>x.targets[0].role="prior"),ll,plan,lt,now),"missing primary");
+ const noPersonal=edit(s,x=>{x.targets=x.targets.slice(0,1);x.adaptive_text=""});
+ ok(validateSession(noPersonal,l,plan,[],now),"personalization opt-out");
  return n;
 }
 console.log(contractTests(api,plan)+" content contract assertions passed");
