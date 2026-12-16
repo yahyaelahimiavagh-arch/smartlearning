@@ -67,7 +67,10 @@
             "const": "chatgpt"
           },
           "reviewer": {
-            "const": "gemini"
+            "enum": [
+              "gemini",
+              "none"
+            ]
           },
           "objective": {
             "type": "string",
@@ -111,7 +114,10 @@
             "const": 2
           },
           "review_rounds_per_attempt": {
-            "const": 1
+            "enum": [
+              0,
+              1
+            ]
           },
           "publishable": {
             "const": false
