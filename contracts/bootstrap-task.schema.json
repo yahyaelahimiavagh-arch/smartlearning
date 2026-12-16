@@ -1,0 +1,140 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "P00 bootstrap registry",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "plan_version",
+    "phase",
+    "active_task",
+    "phase_gate",
+    "tasks"
+  ],
+  "properties": {
+    "plan_version": {
+      "const": "1.0"
+    },
+    "phase": {
+      "const": "P00"
+    },
+    "active_task": {
+      "enum": [
+        "P00-T01",
+        "P00-T02",
+        "P00-T03",
+        null
+      ]
+    },
+    "phase_gate": {
+      "enum": [
+        "PENDING_INDEPENDENT_REVIEW",
+        "ACCEPTED",
+        "BLOCKED"
+      ]
+    },
+    "tasks": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "phase",
+          "executor",
+          "reviewer",
+          "objective",
+          "depends_on",
+          "allowed_paths",
+          "expected_deliverables",
+          "acceptance",
+          "max_revisions",
+          "review_rounds_per_attempt",
+          "publishable",
+          "status",
+          "deliverables_prepared"
+        ],
+        "properties": {
+          "id": {
+            "pattern": "^P00-T0[1-3]$",
+            "type": "string"
+          },
+          "phase": {
+            "const": "P00"
+          },
+          "executor": {
+            "const": "chatgpt"
+          },
+          "reviewer": {
+            "const": "gemini"
+          },
+          "objective": {
+            "type": "string",
+            "minLength": 1
+          },
+          "depends_on": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "pattern": "^P00-T0[1-3]$"
+            }
+          },
+          "allowed_paths": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "expected_deliverables": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "acceptance": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "max_revisions": {
+            "const": 2
+          },
+          "review_rounds_per_attempt": {
+            "const": 1
+          },
+          "publishable": {
+            "const": false
+          },
+          "status": {
+            "enum": [
+              "LOCKED",
+              "READY",
+              "REVIEW_READY",
+              "REVIEW_SUBMITTED",
+              "ACCEPTED",
+              "MERGED",
+              "COMPLETED",
+              "REVISION_READY",
+              "BLOCKED",
+              "PAUSED"
+            ]
+          },
+          "deliverables_prepared": {
+            "type": "boolean"
+          }
+        }
+      }
+    }
+  }
+}
