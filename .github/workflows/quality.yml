@@ -48,8 +48,10 @@ jobs:
           node tests/collaboration/pilot.test.mjs
           node tests/quality/gate.test.mjs
           if [[ -f tests/deploy/host-pilot.test.sh ]]; then bash tests/deploy/host-pilot.test.sh; fi
+          if [[ -f tests/deploy/forced-command.test.sh ]]; then bash tests/deploy/forced-command.test.sh; fi
   deploy-pilot:
     name: deploy-pilot
+    environment: smartlearning-pilot
     needs: quality
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && vars.SMARTLEARNING_DEPLOY_ENABLED == 'true'
     runs-on: ubuntu-latest
