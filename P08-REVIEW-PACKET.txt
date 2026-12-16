@@ -1,0 +1,1477 @@
+SMARTLEARNING P08-T01 — OFFLINE INDEPENDENT REVIEW PACKET
+Reviewed source commit: 115bfd7f6b2d0de67ff05ef98bf934a5af800676
+PR #14. Attempt 1. Exact source file contents from the pinned commit; packet itself is a transport copy and not the reviewed commit.
+Read all 9 sections. The manager evidence is not a substitute for independent verification. Check the answer keys yourself. No external fetch or ZIP extraction is required.
+
+===== BEGIN courses/en/pre-a1/001/lesson.json | Git blob da1ef8d3e52b8008085e5969adec16afd53177ce =====
+{
+  "schema_version": 1,
+  "course_id": "en",
+  "lesson_id": "EN-PREA1-001",
+  "content_version": 1,
+  "level": "Pre-A1",
+  "sequence": 1,
+  "focus": "reading",
+  "title": "First letters — A to G",
+  "primary_objective_id": "EN-PREA1-LETTERS-1",
+  "prerequisites": [],
+  "reuses": [],
+  "assessment_version": 1,
+  "estimated_minutes": 25,
+  "content_ref": "content.json",
+  "practice_ref": "practice.json",
+  "assessment_ref": "assessment.json",
+  "ai_prompt_ref": "prompts.json"
+}
+
+===== END courses/en/pre-a1/001/lesson.json =====
+
+===== BEGIN courses/en/pre-a1/001/content.json | Git blob 496d9af435f6afe1692b9c15a3bfee2ad2618225 =====
+{
+  "schema_version": 1,
+  "course_id": "en",
+  "lesson_id": "EN-PREA1-001",
+  "content_version": 1,
+  "sections": [
+    {
+      "kind": "instruction",
+      "lang": "fa",
+      "text": "هدف امروز: بتوانی هفت حرف اول انگلیسی را در شکل بزرگ و کوچک، حتی وقتی ترتیبشان عوض می‌شود، تشخیص بدهی. لازم نیست کلمه‌ای حفظ کنی یا تلفظ درست همه حروف را بلد باشی. امروز فقط شناخت شکل حروف را تمرین می‌کنیم."
+    },
+    {
+      "kind": "explanation",
+      "lang": "fa",
+      "text": "انگلیسی از چپ به راست نوشته می‌شود. هر حرف معمولاً دو شکل دارد: شکل بزرگ (uppercase) و شکل کوچک (lowercase). این دو شکل هویت یکسانی دارند؛ مثلاً A و a هر دو همان حرف اول هستند. بزرگی و کوچکی به معنای دو حرف متفاوت نیست."
+    },
+    {
+      "kind": "example",
+      "lang": "en",
+      "text": "A a    B b    C c    D d    E e    F f    G g"
+    },
+    {
+      "kind": "explanation",
+      "lang": "fa",
+      "text": "ابتدا سه حرف A، B و C را نگاه کن. A بزرگ معمولاً دو خط مورب و یک خط افقی دارد. a کوچک در فونت‌های چاپی شکل گرد همراه با بخش عمودی دارد؛ گاهی هم به شکل ساده‌تر دیده می‌شود. B بزرگ دو برجستگی در سمت راست دارد؛ b کوچک ساقه بلند و بخش گرد در سمت راست. C و c شبیه قوس باز به سمت راست هستند. شکل دقیق حروف با فونت تغییر می‌کند؛ نمونه‌های صفحه را ملاک تمرین قرار بده."
+    },
+    {
+      "kind": "example",
+      "lang": "en",
+      "text": "A a    C c    B b"
+    },
+    {
+      "kind": "instruction",
+      "lang": "fa",
+      "text": "با انگشت روی سه جفت بالا حرکت کن. ابتدا شکل بزرگ را ببین و شکل کوچک آن را پیدا کن. سپس یک لحظه نگاهت را بردار و همین کار را از حافظه تکرار کن."
+    },
+    {
+      "kind": "explanation",
+      "lang": "fa",
+      "text": "حالا D و E را اضافه کن. D بزرگ یک ساقه صاف در چپ و یک بخش خمیده در راست دارد. d کوچک ساقه بلندش در راست و قسمت گرد در چپ است. E بزرگ معمولاً سه خط افقی دارد. e کوچک یک حلقه یا قوس با دهانه باز دارد. E و e از نظر شکل متفاوت به نظر می‌رسند، اما یک حرف هستند."
+    },
+    {
+      "kind": "example",
+      "lang": "en",
+      "text": "D d    E e    A a    D d"
+    },
+    {
+      "kind": "common_error",
+      "lang": "fa",
+      "text": "b و d را با هم اشتباه نگیر: در شکل چاپی معمول، بخش گرد b سمت راست ساقه و بخش گرد d سمت چپ ساقه است. ابتدا ساقه را پیدا کن، سپس جهت بخش گرد را بررسی کن."
+    },
+    {
+      "kind": "example",
+      "lang": "en",
+      "text": "b   d   b   d"
+    },
+    {
+      "kind": "explanation",
+      "lang": "fa",
+      "text": "دو حرف آخر امروز F و G هستند. F بزرگ شبیه E است اما خط افقی پایین را ندارد. f کوچک معمولاً ساقه‌ای با قوس و خط عرضی دارد. G بزرگ شبیه C است که یک بخش اضافه در سمت راست دارد. g کوچک در فونت‌های مختلف می‌تواند یک یا دو حلقه داشته باشد. لازم نیست شکل همه فونت‌ها را امروز تشخیص بدهی."
+    },
+    {
+      "kind": "example",
+      "lang": "en",
+      "text": "F f    G g    E e    C c"
+    },
+    {
+      "kind": "common_error",
+      "lang": "fa",
+      "text": "به تفاوت E و F و همچنین C و G دقت کن. در شکل‌های چاپی معمول، خط پایین E در F نیست؛ G نسبت به C نشانه اضافه‌ای در سمت راست دارد. از حفظ کردن موقعیت حرف در جدول خودداری کن؛ خود شکل حرف را به خاطر بسپار."
+    },
+    {
+      "kind": "explanation",
+      "lang": "fa",
+      "text": "نام رایج این حروف در انگلیسی، به صورت تقریبی فارسی، چنین است: A اِی، B بی، C سی، D دی، E ای، F اِف، G جی. این آوانویسی فقط کمک آموزشی است؛ نام حرف با صدای آن در کلمات همیشه یکی نیست. امروز تلفظ یا خواندن کلمه آزمون نمی‌شود."
+    },
+    {
+      "kind": "instruction",
+      "lang": "fa",
+      "text": "اکنون جدول اول را بپوشان. در ردیف زیر، سعی کن هر شکل بزرگ را به شکل کوچک هم‌نامش وصل کنی. سپس تمرین‌ها را به ترتیب انجام بده. اگر اشتباه کردی، توضیح کوتاه را بخوان و دوباره از حافظه جواب بده."
+    },
+    {
+      "kind": "example",
+      "lang": "en",
+      "text": "D   A   G   B   F   C   E\nf   c   b   e   g   a   d"
+    },
+    {
+      "kind": "instruction",
+      "lang": "fa",
+      "text": "پیش از آزمون، نمونه‌ها و جدول را کنار بگذار و بدون کمک جواب بده. ردیف حروف انگلیسی را از چپ به راست بخوان؛ منظور از حرف اول، حرف سمت چپ است. برای قبولی پیشنهادی در این آزمون ۱۴ سؤالی، حداقل ۱۲ پاسخ درست لازم است (بیش از ۸۵ درصد). موفقیت امروز فقط نشان‌دهنده شناخت همین هفت حرف در آزمون فوری است، نه تسلط ماندگار بر کل الفبا یا سطح زبان. اگر نتیجه کافی نبود، جفت‌های اشتباه را دوباره تمرین کن."
+    }
+  ]
+}
+
+===== END courses/en/pre-a1/001/content.json =====
+
+===== BEGIN courses/en/pre-a1/001/practice.json | Git blob 2aaf84190928df82d3c884dc6740cf59100f8bf6 =====
+{
+  "schema_version": 1,
+  "course_id": "en",
+  "lesson_id": "EN-PREA1-001",
+  "content_version": 1,
+  "items": [
+    {
+      "item_id": "P01",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل کوچک حرف نمایش‌داده‌شده را انتخاب کن.",
+      "stimulus": "A",
+      "choices": [
+        "b",
+        "a",
+        "c"
+      ],
+      "answer": [
+        "a"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل بزرگ و کوچک این حرف A و a هستند. به شکل خود حرف دقت کن، نه موقعیت آن.",
+      "error_codes": [
+        "letter_case"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "P02",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل بزرگ این حرف را انتخاب کن.",
+      "stimulus": "b",
+      "choices": [
+        "D",
+        "C",
+        "B"
+      ],
+      "answer": [
+        "B"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل بزرگ و کوچک این حرف B و b هستند. به شکل خود حرف دقت کن، نه موقعیت آن.",
+      "error_codes": [
+        "letter_case"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "P03",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل کوچک را پیدا کن.",
+      "stimulus": "C",
+      "choices": [
+        "a",
+        "d",
+        "c"
+      ],
+      "answer": [
+        "c"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل بزرگ و کوچک این حرف C و c هستند. به شکل خود حرف دقت کن، نه موقعیت آن.",
+      "error_codes": [
+        "letter_case"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "P04",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل بزرگ هم‌نام را پیدا کن.",
+      "stimulus": "d",
+      "choices": [
+        "B",
+        "D",
+        "E"
+      ],
+      "answer": [
+        "D"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل بزرگ و کوچک این حرف D و d هستند. به شکل خود حرف دقت کن، نه موقعیت آن.",
+      "error_codes": [
+        "letter_confusion"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "P05",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل کوچک را انتخاب کن.",
+      "stimulus": "E",
+      "choices": [
+        "e",
+        "f",
+        "g"
+      ],
+      "answer": [
+        "e"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل بزرگ و کوچک این حرف E و e هستند. به شکل خود حرف دقت کن، نه موقعیت آن.",
+      "error_codes": [
+        "letter_case"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "P06",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل بزرگ را انتخاب کن.",
+      "stimulus": "f",
+      "choices": [
+        "E",
+        "G",
+        "F"
+      ],
+      "answer": [
+        "F"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل بزرگ و کوچک این حرف F و f هستند. به شکل خود حرف دقت کن، نه موقعیت آن.",
+      "error_codes": [
+        "letter_case"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "P07",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل کوچک هم‌نام را پیدا کن.",
+      "stimulus": "G",
+      "choices": [
+        "c",
+        "g",
+        "d"
+      ],
+      "answer": [
+        "g"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل بزرگ و کوچک این حرف G و g هستند. به شکل خود حرف دقت کن، نه موقعیت آن.",
+      "error_codes": [
+        "letter_confusion"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "P08",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "در ردیف بالا، حرف کوچک هم‌نام D کدام است؟",
+      "stimulus": "b  a  d",
+      "choices": [
+        "b",
+        "a",
+        "d"
+      ],
+      "answer": [
+        "d"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل بزرگ و کوچک این حرف D و d هستند. به شکل خود حرف دقت کن، نه موقعیت آن.",
+      "error_codes": [
+        "letter_confusion"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "P09",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "در ردیف بالا، کدام حرف بزرگ هم‌نام f است؟",
+      "stimulus": "E  F  C",
+      "choices": [
+        "E",
+        "F",
+        "C"
+      ],
+      "answer": [
+        "F"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل بزرگ و کوچک این حرف F و f هستند. به شکل خود حرف دقت کن، نه موقعیت آن.",
+      "error_codes": [
+        "letter_confusion"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "P10",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "کدام حرف کوچک هم‌نام C است؟",
+      "stimulus": "g  e  c",
+      "choices": [
+        "g",
+        "e",
+        "c"
+      ],
+      "answer": [
+        "c"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل بزرگ و کوچک این حرف C و c هستند. به شکل خود حرف دقت کن، نه موقعیت آن.",
+      "error_codes": [
+        "letter_confusion"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "P11",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "short_answer",
+      "instruction": "شکل بزرگ حرف اول ردیف را تایپ کن.",
+      "stimulus": "a  g  f  d",
+      "choices": [],
+      "answer": [
+        "A"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "پاسخ A است؛ حرف اول a بود.",
+      "error_codes": [
+        "letter_case"
+      ],
+      "role": "primary",
+      "media_ref": null
+    }
+  ]
+}
+
+===== END courses/en/pre-a1/001/practice.json =====
+
+===== BEGIN courses/en/pre-a1/001/assessment.json | Git blob e9036c8a40b4bff6e92b54de7806704919da8ff4 =====
+{
+  "schema_version": 1,
+  "course_id": "en",
+  "lesson_id": "EN-PREA1-001",
+  "content_version": 1,
+  "assessment_version": 1,
+  "pass_percent": 85,
+  "essential_percent": 85,
+  "items": [
+    {
+      "item_id": "A01",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل کوچک حرف اول را انتخاب کن.",
+      "stimulus": "D  G  A",
+      "choices": [
+        "a",
+        "g",
+        "d"
+      ],
+      "answer": [
+        "d"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل بزرگ و کوچک این حرف D و d هستند. به شکل خود حرف دقت کن، نه موقعیت آن.",
+      "error_codes": [
+        "letter_case"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A02",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل بزرگ حرف دوم را انتخاب کن.",
+      "stimulus": "e  c  b",
+      "choices": [
+        "C",
+        "B",
+        "E"
+      ],
+      "answer": [
+        "C"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل بزرگ و کوچک این حرف C و c هستند. به شکل خود حرف دقت کن، نه موقعیت آن.",
+      "error_codes": [
+        "letter_case"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A03",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل کوچک حرف وسط را انتخاب کن.",
+      "stimulus": "F  B  G",
+      "choices": [
+        "g",
+        "f",
+        "b"
+      ],
+      "answer": [
+        "b"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل بزرگ و کوچک این حرف B و b هستند. به شکل خود حرف دقت کن، نه موقعیت آن.",
+      "error_codes": [
+        "letter_case"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A04",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل بزرگ حرف آخر را انتخاب کن.",
+      "stimulus": "c  a  f",
+      "choices": [
+        "F",
+        "C",
+        "A"
+      ],
+      "answer": [
+        "F"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل بزرگ و کوچک این حرف F و f هستند. به شکل خود حرف دقت کن، نه موقعیت آن.",
+      "error_codes": [
+        "letter_case"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A05",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل کوچک حرف اول را انتخاب کن.",
+      "stimulus": "G  E  D",
+      "choices": [
+        "d",
+        "g",
+        "e"
+      ],
+      "answer": [
+        "g"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل بزرگ و کوچک این حرف G و g هستند. به شکل خود حرف دقت کن، نه موقعیت آن.",
+      "error_codes": [
+        "letter_case"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A06",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل بزرگ حرف وسط را انتخاب کن.",
+      "stimulus": "d  b  e",
+      "choices": [
+        "B",
+        "E",
+        "D"
+      ],
+      "answer": [
+        "B"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل بزرگ و کوچک این حرف B و b هستند. به شکل خود حرف دقت کن، نه موقعیت آن.",
+      "error_codes": [
+        "letter_confusion"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A07",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل کوچک حرف اول را انتخاب کن.",
+      "stimulus": "A  F  C",
+      "choices": [
+        "c",
+        "a",
+        "f"
+      ],
+      "answer": [
+        "a"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل بزرگ و کوچک این حرف A و a هستند. به شکل خود حرف دقت کن، نه موقعیت آن.",
+      "error_codes": [
+        "letter_case"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A08",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل بزرگ حرف آخر را انتخاب کن.",
+      "stimulus": "g  f  d",
+      "choices": [
+        "G",
+        "F",
+        "D"
+      ],
+      "answer": [
+        "D"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل بزرگ و کوچک این حرف D و d هستند. به شکل خود حرف دقت کن، نه موقعیت آن.",
+      "error_codes": [
+        "letter_confusion"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A09",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل کوچک حرف آخر را انتخاب کن.",
+      "stimulus": "B  C  E",
+      "choices": [
+        "e",
+        "b",
+        "c"
+      ],
+      "answer": [
+        "e"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل بزرگ و کوچک این حرف E و e هستند. به شکل خود حرف دقت کن، نه موقعیت آن.",
+      "error_codes": [
+        "letter_case"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A10",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل بزرگ حرف آخر را انتخاب کن.",
+      "stimulus": "a  d  g",
+      "choices": [
+        "G",
+        "A",
+        "D"
+      ],
+      "answer": [
+        "G"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل بزرگ و کوچک این حرف G و g هستند. به شکل خود حرف دقت کن، نه موقعیت آن.",
+      "error_codes": [
+        "letter_case"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A11",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل کوچک حرف اول را انتخاب کن.",
+      "stimulus": "F  G  B",
+      "choices": [
+        "f",
+        "b",
+        "g"
+      ],
+      "answer": [
+        "f"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل بزرگ و کوچک این حرف F و f هستند. به شکل خود حرف دقت کن، نه موقعیت آن.",
+      "error_codes": [
+        "letter_confusion"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A12",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل کوچک حرف وسط را انتخاب کن.",
+      "stimulus": "D  C  A",
+      "choices": [
+        "c",
+        "d",
+        "a"
+      ],
+      "answer": [
+        "c"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل بزرگ و کوچک این حرف C و c هستند. به شکل خود حرف دقت کن، نه موقعیت آن.",
+      "error_codes": [
+        "letter_confusion"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A13",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "short_answer",
+      "instruction": "شکل بزرگ حرف وسط را تایپ کن.",
+      "stimulus": "f  e  a",
+      "choices": [],
+      "answer": [
+        "E"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل بزرگ و کوچک این حرف E و e هستند. به شکل خود حرف دقت کن، نه موقعیت آن.",
+      "error_codes": [
+        "letter_case"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A14",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "short_answer",
+      "instruction": "شکل کوچک حرف وسط را تایپ کن.",
+      "stimulus": "B  G  D",
+      "choices": [],
+      "answer": [
+        "g"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل بزرگ و کوچک این حرف G و g هستند. به شکل خود حرف دقت کن، نه موقعیت آن.",
+      "error_codes": [
+        "letter_confusion"
+      ],
+      "role": "primary",
+      "media_ref": null
+    }
+  ]
+}
+
+===== END courses/en/pre-a1/001/assessment.json =====
+
+===== BEGIN courses/en/pre-a1/001/prompts.json | Git blob 95a8a92f93fc4f52b2aa9e4e9b37d015f0453212 =====
+{
+  "schema_version": 1,
+  "course_id": "en",
+  "lesson_id": "EN-PREA1-001",
+  "content_version": 1,
+  "practice": {
+    "mode": "practice",
+    "instruction": "You are a patient English tutor for a Persian-speaking absolute beginner. Today has exactly one reading objective: identify upper/lowercase A–G in new visual arrangements. Use Persian explanations and simple isolated Latin letters, not vocabulary, phonics, grammar, personal information or pronunciation assessment. Ask one question at a time and wait for the reply. Never show the answer before the learner tries. Mark independent correct, independent incorrect, or assisted exactly once per opportunity. Correct gently after the response. Use the session snapshot supplied by SmartLearning, only its objective IDs/versions and allowed error codes letter_case and letter_confusion. On day 1 there are no older taught targets; keep adaptive reinforcement empty. Do not invent observations or scores, and do not claim mastery. When the learner finishes or stops, output a single JSON report with schema_version, course_id, lesson_id, content_version, session_id, practice_mode, practice_completed, observations; each observation contains objective_id, objective_version, independent_correct, independent_incorrect, assisted, error_codes, recommended_review. Copy identity from the supplied session; never invent a session ID. Use only observed opportunities, no more than 100 total, no more than 7 distinct targets, no personal data or additional keys. If no trusted session or no observed opportunity exists, say a report cannot be imported rather than fabricate it. Report is optional practice evidence, not an exam. Practise 8–12 new letter arrangements, progressing from pairs to mixed rows. Alternate case recognition and distinguish b/d, E/F, C/G. If the learner struggles, provide a hint and count the response as assisted.",
+    "primary_objective_id": "EN-PREA1-LETTERS-1",
+    "adaptive_slot": "{{ADAPTIVE_REINFORCEMENT}}",
+    "report_required": true
+  },
+  "summary": {
+    "mode": "summary",
+    "instruction": "You are a patient English tutor for a Persian-speaking absolute beginner. Today has exactly one reading objective: identify upper/lowercase A–G in new visual arrangements. Use Persian explanations and simple isolated Latin letters, not vocabulary, phonics, grammar, personal information or pronunciation assessment. Ask one question at a time and wait for the reply. Never show the answer before the learner tries. Mark independent correct, independent incorrect, or assisted exactly once per opportunity. Correct gently after the response. Use the session snapshot supplied by SmartLearning, only its objective IDs/versions and allowed error codes letter_case and letter_confusion. On day 1 there are no older taught targets; keep adaptive reinforcement empty. Do not invent observations or scores, and do not claim mastery. When the learner finishes or stops, output a single JSON report with schema_version, course_id, lesson_id, content_version, session_id, practice_mode, practice_completed, observations; each observation contains objective_id, objective_version, independent_correct, independent_incorrect, assisted, error_codes, recommended_review. Copy identity from the supplied session; never invent a session ID. Use only observed opportunities, no more than 100 total, no more than 7 distinct targets, no personal data or additional keys. If no trusted session or no observed opportunity exists, say a report cannot be imported rather than fabricate it. Report is optional practice evidence, not an exam. Run 5–7 retrieval questions using new arrangements rather than repeating the practice examples. Focus on independently identifying letters, then briefly explain any observed confusion. Do not run a new lesson or reuse the site's actual assessment items.",
+    "primary_objective_id": "EN-PREA1-LETTERS-1",
+    "adaptive_slot": "{{ADAPTIVE_REINFORCEMENT}}",
+    "report_required": true
+  }
+}
+
+===== END courses/en/pre-a1/001/prompts.json =====
+
+===== BEGIN MASTER_PLAN.md | Git blob 3f120aff74f875d9975d9acaa21ddb39c36bd7a3 =====
+# SmartLearning — Master Plan v1.1
+
+**نسخه:** 1.1 — سند پایه v1.0 + اصلاحیه مصوب D008 (2026-12-17) | **تاریخ تدوین:** 2026-12-16
+
+**مالک و تصمیم‌گیرنده محصول:** Yahya Elahi Miavagh  
+**مدیر پروژه و معمار:** ChatGPT  
+**مجری توسعه:** ChatGPT/Codex و Claude  
+**محقق و بازبین مستقل:** Gemini  
+**مرجع مشترک:** GitHub  
+**محیط انتشار:** Hostinger، در مسیر مستقل `/smartlearning/`  
+**اولین محصول:** SmartLearning EN
+
+> One day. One focus. Real mastery.
+>
+> سادگی در ظاهر، عمق در آموزش، سخت‌گیری در کیفیت و محدودیت در توسعه.
+
+این سند تمام تصمیم‌های گفت‌وگوی طراحی را یکپارچه می‌کند. «قطعی» به معنای تصمیم صریح مالک یا اصل تثبیت‌شده در گفتگو است؛ «پیشنهادی» به معنای مقدار اولیه قابل تنظیم با شواهد؛ «نیازمند اعتبارسنجی» به معنای چیزی است که هنوز در محیط واقعی آزمایش نشده است. این سند خودِ پیاده‌سازی نیست و هیچ ریپازیتوری، پوشه، اتصال یا انتشار را انجام‌شده اعلام نمی‌کند.
+
+---
+
+## 1. چشم‌انداز، هویت و محدوده
+
+### 1.1. هدف
+SmartLearning یک سیستم مستقل برای یادگیری ساختاریافته است: کاربر به‌صورت روزانه یک درس متمرکز را مطالعه می‌کند، تمرین انجام می‌دهد، با هوش مصنوعی انتخابی خود آموخته‌ها را به کار می‌گیرد، آزمون می‌دهد و در زمان مناسب دوباره آن مطالب را بازیابی می‌کند. هدف، یادگیری قابل‌سنجش و ماندگار است، نه افزایش تعداد صفحات خوانده‌شده، زمان حضور در سایت یا امتیازهای بازی.
+
+محصول باید مانند یک کتاب درسی دیجیتال خوب و یک معلم خصوصی عمل کند؛ نه یک چت‌بات دیگر، نه یک داشبورد شلوغ و نه یک موتور تولید بی‌پایان محتوای AI.
+
+### 1.2. ساختار برند
+| نام | وضعیت | کاربرد |
+|---|---|---|
+| SmartLearning | قطعی | برند مادر و پروژه اصلی |
+| SmartLearning EN | قطعی | اولین دوره، انگلیسی از صفر تا C1 |
+| SmartLearning Core | نام معماری پیشنهادی | موتور مشترک درس، آزمون، مرور و پیشرفت |
+| SmartLearning Control Center | نام معماری پیشنهادی | پنل خصوصی مدیریت توسعه و هماهنگی مدل‌ها |
+| SmartLearning Personal | آینده، خارج از محدوده فعلی | یادگیری منابع و درس‌های شخصی |
+| SmartLearning Aviation و سایر دوره‌ها | آینده، خارج از محدوده فعلی | هوانوردی، دانشگاه، برنامه‌نویسی و موضوعات دیگر |
+
+هسته از ابتدا وابسته به انگلیسی طراحی نشود، اما نسخه اول فقط یک دوره انگلیسی دارد. هیچ موتور چنددوره‌ای پیچیده، پنل تولید دوره برای عموم یا محصول دوم پیش از تکمیل محدوده فعلی ساخته نشود.
+
+### 1.3. موارد خارج از محدوده نسخه اولیه
+اپلیکیشن Native/Flutter، ربات تلگرام، اشتراک پولی، خرید دامنه یا VPS، چت‌بات اختصاصی، API پولی مدل‌ها، شبکه اجتماعی، جدول رقابت، سکه و الماس، شخصیت‌های کارتونی، انیمیشن‌های تزئینی، مارکت‌پلیس، تولید خودکار نامحدود درس، انتشار دوره‌های دیگر و گواهی رسمی زبان. این موارد فقط در Backlog ثبت می‌شوند و خودبه‌خود وارد توسعه نمی‌شوند.
+
+### 1.4. مراجع الهام، نه منبع قابل کپی
+مراجع مطرح‌شده در گفتگو: Test-English و USA Learns برای درس‌های ساختاریافته؛ British Council و CEFR برای اهداف آموزشی؛ LinguaBOOST و Talkalong برای تمرین AI؛ AI Language Tutor و Sotto برای مرور و سنجش تسلط؛ همچنین Busuu، Duolingo، Loora، Futoriq و English.Guru برای مقایسه رویکردها. ویژگی‌های دقیق، وضعیت فعلی و مجوز هر مرجع باید فقط در وظیفه تحقیق محدود بررسی شوند. این فهرست تأیید دسترسی، مجوز یا ادعای یکتایی محصول نیست. هیچ محتوای دارای حق نشر یا کد شخص ثالث بدون مجوز سازگار وارد پروژه نشود.
+
+---
+
+## 2. قانون اساسی پروژه — غیرقابل دور زدن توسط AI
+
+1. هر روز یک هدف آموزشی اصلی؛ مطالب قبلی فقط برای کاربرد و مرور طبیعی تکرار می‌شوند.
+2. UI ساده، خوانا، خطی و Mobile-first است؛ افزودن قابلیت نباید سادگی تأییدشده را از بین ببرد.
+3. Master Plan و محدوده هر وظیفه ثابت و نسخه‌دار هستند. فقط مالک می‌تواند تغییر محدوده، هدف یا قانون اساسی را تأیید کند.
+4. تنها یک وظیفه توسعه فعال در هر زمان. زیرمرحله اجرا و بازبینی همان وظیفه، وظیفه جدید محسوب نمی‌شود.
+5. هیچ تحقیق زمان‌بندی‌شده، تحقیق آزاد یا چرخه خودفرمان‌دهی وجود ندارد. بدون وظیفه مصوب، سیستم بیکار است.
+6. هیچ مدل اجازه تولید وظیفه جدید، بازکردن مرحله قفل‌شده، افزایش خودکار محدوده یا اجرای مجدد کار پذیرفته‌شده را ندارد.
+7. پیشرفت از شواهد و معیارهای پذیرش محاسبه می‌شود، نه ادعای مدل، تعداد commit، تعداد گزارش یا شماره نسخه.
+8. نویسنده خروجی، تنها بازبین و تأییدکننده آن نیست. آزمون خودکار مکمل بازبینی مستقل است، نه جایگزین اعتبار آموزشی یا امنیتی.
+9. برای انتشار معمولِ داخل محدوده SmartLearning، مالک از قبل Merge و Deploy خودکار را مجاز کرده است. درخواست تأیید دستی انتشار، Merge یا رفع اشکال معمول ممنوع است.
+10. مجوز انتشار خودکار شامل گسترش محدوده، خرید سرویس، حذف داده کاربر، تغییر مخرب غیرقابل‌بازگشت، تغییر سایر سایت‌ها یا افزایش دسترسی امنیتی نیست.
+11. GitHub مرجع حقیقت پروژه است؛ حافظه گفتگوهای AI، پیام‌های گذشته و ادعاهای مدل جایگزین آن نیستند.
+12. هیچ راز، کلید، توکن، اطلاعات شخصی کاربر یا اعتبارنامه‌ای در کد، prompt، Issue، گزارش، فایل عمومی یا لاگ قرار نگیرد.
+13. هر فاز باید خروجی قابل استفاده داشته باشد. ساخت ابزار مدیریت پروژه نباید خودش به پروژه بی‌پایان بدل شود.
+14. بعد از پایان آخرین وظیفه مصوب، STOP. هیچ «بهبود خودکار» یا تحقیق دیگری آغاز نشود.
+
+**تفکیک حیاتی:** کاربر کنترل آغاز مرحله‌های AI و تغییر دامنه را دارد؛ نه اینکه مجبور شود PRها را Merge کند یا هر انتشار را تأیید کند. اجرای فنی و انتشار در محدوده، پس از عبور از کنترل‌های کیفیت خودکار است.
+
+---
+
+## 3. معماری آموزشی SmartLearning EN
+
+### 3.1. مسیر یادگیری و CEFR
+مسیر از Pre-A1 (صفر مطلق) آغاز و در C1 پایان می‌یابد. CEFR چارچوب اهداف ارتباطی است، نه برنامه درسی ثابت یا تضمین تسلط براساس تعداد روزها. برای هر سطح اهداف قابل مشاهده (Can-do statements)، پیش‌نیاز، معیار آزمون و شواهد چهار مهارت تدوین شود.
+
+| سطح | هدف کلی | تعداد روز آموزشی اولیه (پیشنهادی) |
+|---|---|---:|
+| Pre-A1 | شناخت حروف و صداها، واژه‌ها و عبارات بسیار پایه | 20 |
+| A1 | ارتباط ساده و نیازهای اولیه روزمره | 60 |
+| A2 | وظایف روزمره و ارتباط در موقعیت‌های آشنا | 75 |
+| B1 | بیان تجربه، نظر و ارتباط مستقل در موضوعات آشنا | 100 |
+| B2 | درک و تولید متن و مکالمه پیچیده‌تر | 120 |
+| C1 | کاربرد انعطاف‌پذیر، دقیق، حرفه‌ای و دانشگاهی | 130 |
+| مجموع | برآورد اولیه، نه تعهد یا معیار رسمی | 505 |
+
+تعداد روزها و ساعات واقعی در وظیفه طراحی برنامه درسی تعیین و نسخه‌دار می‌شود. برآورد قبلی حدود 700–800 ساعت یادگیری هدایت‌شده برای C1 صرفاً مبنای برنامه‌ریزی است و باید با مرجع معتبر در همان وظیفه تأیید شود. درس روزانه می‌تواند بیشتر از یک جلسه تمرین نیاز داشته باشد. اتمام 505 صفحه به معنی C1 نیست.
+
+### 3.2. یک روز، یک هدف
+هر درس یک focus اصلی دارد: Grammar، Vocabulary، Speaking، Listening، Reading، Writing، Pronunciation یا Review/Assessment. انتخاب موضوعات براساس پیش‌نیاز و نیاز واقعی است، نه الزام به گردش مکانیکی همه مهارت‌ها در هر هفته. واژگان، گرامر و تلفظ جدید هم‌زمان به‌عنوان چند هدف مستقل به درس تحمیل نمی‌شوند. استفاده از واژه‌ها و گرامر قبلی در هر درس مجاز و ضروری است. چند واژه کمکی جدید در صورت ضرورت با معنی کوتاه توضیح داده می‌شوند، اما هدف جدید پنهان ایجاد نمی‌کنند.
+
+نمونه 14 روز A1 (نمونه آموزشی، نه فهرست مصوب):
+
+| روز | هدف اصلی |
+|---:|---|
+| 1 | ضمایر فاعلی I, you, he, she و ادامه آنها |
+| 2 | فعل to be در جمله مثبت |
+| 3 | معرفی خود و دیگران با مفاهیم قبلی |
+| 4 | منفی کردن جمله با to be |
+| 5 | پرسش با to be |
+| 6 | مکالمه آشنایی با افراد |
+| 7 | مرور و آزمون هفته |
+| 8 | اعداد و بیان سن |
+| 9 | کشورها و ملیت‌ها با کاربرد دوباره to be |
+| 10 | صفات ملکی my, your, his, her و ادامه آنها |
+| 11 | واژگان خانواده |
+| 12 | توصیف افراد با زبان قبلی |
+| 13 | مکالمه درباره خانواده |
+| 14 | مرور و آزمون جامع |
+
+### 3.3. برنامه درسی پیش از تولید انبوه
+پیش از انتشار محتوای گسترده، یک Curriculum Map برای همه سطوح و نقشه جزئی سطح فعال تولید شود:
+- Grammar Map: مفهوم، پیش‌نیاز، اولین معرفی، کاربرد، زمان مرور.
+- Vocabulary Map: واژه/عبارت، معنی در بافت، کاربرد، تلفظ، سطح و تکرار هدفمند؛ شناسه مستقل برای معنی‌های مختلف در صورت نیاز.
+- Skill Map: اهداف شنیدن، خواندن، صحبت و نوشتن، همراه با تعامل و تلفظ.
+- Lesson Map: ترتیب روزها، هدف هر روز، ارتباط با واحد و سطح، معیار قابل سنجش.
+- Assessment Map: ارتباط هر سؤال با هدف و مهارت و پوشش آزمون‌های جامع.
+- Repetition Map: برنامه معرفی، بازیابی، کاربرد دوباره و آزمون تأخیری.
+
+نقشه سطح‌های آینده ابتدا در حد اهداف و ترتیب کلان باشد؛ جزئیات در زمان رسیدن به آن فاز تکمیل شوند. از برنامه‌ریزی صوری یا پرکردن صدها فایل خالی پرهیز شود.
+
+### 3.4. زبان آموزش و لهجه
+رابط و زبان توضیح مستقل از محتوای انگلیسی تعریف شود. اولین پایلوت با فارسی به‌عنوان زبان توضیح پیشنهاد می‌شود؛ پشتیبانی از زبان‌های دیگر در آینده به‌دلیل معماری قابل گسترش است، ولی ترجمه کامل هم‌زمان چند زبان در MVP ضروری نیست. انگلیسی به‌تدریج سهم بیشتری از توضیح را بگیرد. نسبت‌های تقریبی اولیه: Pre-A1 ده درصد، A1 سی، A2 پنجاه، B1 هفتاد و پنج، B2 نود و C1 تقریباً تمام توضیح انگلیسی. این نسبت‌ها شاخص سخت‌گیرانه خودکار نیستند؛ وضوح توضیح و نیاز زبان‌آموز اولویت دارد. ترجمه ضروری قابل دسترس بماند.
+
+British English به‌عنوان لهجه/استاندارد اولیه پیشنهادی با پذیرش پاسخ‌های استاندارد American English مگر اینکه هدف درس دقیقاً تفاوت لهجه باشد. انتخاب لهجه یا صوت در مرحله مرتبط و فقط در صورت دسترسی قابل اطمینان پیاده شود. IPA و صوت برای درس‌های نیازمند تلفظ؛ نه یک بخش اجباری در هر درس.
+
+### 3.5. مدت، سرعت و تعیین سطح
+یک روز یعنی یک گام پیشنهادی، نه تاریخ قفل‌کننده. کاربر بتواند مکث کند، دوباره بخواند یا روز بعد ادامه دهد؛ عدم فعالیت باعث از دست رفتن پیشرفت نشود. تعیین سطح در نسخه تکمیل‌شده مسیر، ورود به سطح مناسب و تشخیص ضعف سطوح قبلی را فراهم کند. تعیین سطح کوتاه فقط تخمین اولیه است و نباید جای آزمون معتبر چهار مهارت را بگیرد. در پایلوت شروع از Pre-A1 و انتخاب دستی نقطه شروع کافی است؛ قابلیت تعیین سطح کامل در فاز مشخص انجام می‌شود.
+
+---
+
+## 4. استاندارد درس و تجربه کاربر
+
+### 4.1. ساختار ثابت اما انعطاف‌پذیر
+هر درس یک صفحه خطی و مستقل با یک عنوان و یک هدف روشن است. اجزای محتوایی باید براساس نوع درس انتخاب شوند، نه اینکه در همه درس‌ها کارت‌های Vocabulary، Grammar، Speaking و Listening اجباری نمایش داده شوند.
+
+ترتیب پیشنهادی واحد صفحه:
+1. سطح، شماره درس/روز، نوع درس، زمان تقریبی و نوار پیشرفت کوچک و واقعی.
+2. عنوان و هدف امروز به زبان ساده: در انتها چه کاری می‌توانم انجام دهم؟
+3. توضیح مفصل و قابل فهم موضوع اصلی، مثال‌های کافی، موارد کاربرد و اشتباهات رایج مرتبط.
+4. تمرین‌های هدایت‌شده تدریجی با بازخورد، در همان جریان متن.
+5. تمرین با AI در بخش پایینی صفحه: پرامپت مرتبط با هدف روز و مرور قبلی.
+6. آزمون نهایی جدا از تمرین، بدون راهنمایی یا نمایش جواب در حین تلاش.
+7. نتیجه، توضیح خطاها، مرور هدفمند و پرامپت جمع‌بندی در انتهای صفحه؛ دکمه‌های ارائه‌دهنده AI در پایین یا همان بخش پایانی مشترک، بدون تکرار بی‌دلیل کنترل‌ها.
+8. ادامه درس بعد در صورت احراز شرایط، یا مرور/تلاش مجدد.
+
+چیدمان دقیق دکمه‌های تمرین و جمع‌بندی در نمونه یک درس تعیین شود؛ هر دو پرامپت لازم‌اند اما UI نباید شلوغ شود. آزمون روزانه مستقل از گزارش مدل خارجی باقی می‌ماند.
+
+### 4.2. تفاوت نوع درس‌ها
+| نوع | محتوای اصلی | شواهد یادگیری مناسب |
+|---|---|---|
+| Grammar | قاعده، کاربرد، مثال و خطا | تکمیل، اصلاح، تبدیل و تولید جمله جدید |
+| Vocabulary | معنی، بافت و کاربرد واژه/عبارت | بازیابی معنی و واژه، جمله و کاربرد در بافت جدید |
+| Speaking | موقعیت، نمونه مکالمه و کاربرد زبان قبلی | پاسخ صوتی/مکالمه و rubric؛ در نبود ارزیابی معتبر به‌صورت تمرین ثبت شود |
+| Listening | فایل صوتی قابل دسترسی و دستور روشن | درک جزئیات و مفهوم بدون نمایش متن پیش از پاسخ |
+| Reading | متن متناسب با سطح و هدف | درک مطلب، استنباط متناسب با سطح و پاسخ مستقل |
+| Writing | نمونه، هدف و معیار نگارش | تولید متن جدید و بازبینی با rubric |
+| Pronunciation | صدا، مثال و الگو | تمرین شنیدن/تولید؛ سنجش محدودیت ابزار شفاف باشد |
+| Review | مطالب قبلی، بدون الزام به مفهوم جدید | بازیابی بدون راهنما، کاربرد ترکیبی و آزمون تأخیری |
+
+### 4.3. قوانین UI قطعی
+- طراحی کتاب‌محور، تک‌ستونه، Mobile-first، بدون داشبورد آموزشی شلوغ؛ خوانایی متن بر تزئین مقدم است.
+- تایپوگرافی واضح، فضای خالی کافی، رنگ محدود، پس‌زمینه ساده، نوار پیشرفت کم‌حجم و عنوان سطح/درس.
+- پشتیبانی صحیح RTL برای فارسی و LTR برای متن انگلیسی، مثال‌ها و فیلدهای انگلیسی؛ فونت و اندازه مناسب موبایل.
+- حداقل دکمه‌ها: بازگشت، ادامه/آزمون و ابزارهای AI در پایین؛ نمایش منوی کوچک فقط در صورت نیاز.
+- طراحی واکنش‌گرا، دسترسی صفحه‌کلید، برچسب‌های مناسب، کنتراست، عدم اتکا به رنگ برای وضعیت، عدم اسکرول افقی ناخواسته.
+- هیچ سکه، الماس، badge رقابتی، انیمیشن غیرضروری، نمودار شلوغ یا بخش جداگانه اجباری برای همه مهارت‌ها.
+- UI تأییدشده با screenshot baseline و آزمون رگرسیون محافظت شود؛ اصلاح در محدوده مجاز، بازطراحی اساسی نیازمند تصمیم مالک است.
+
+### 4.4. صفحات محصول آموزشی
+1. درس امروز / ادامه از آخرین نقطه (صفحه اصلی پیش‌فرض).
+2. فهرست دوره‌ها و درس‌ها (در MVP فقط EN، سطح‌ها و ترتیب).
+3. مرور (موارد فراموش‌شده و اشتباهات).
+4. پروفایل/تنظیمات ضروری (سطح، پیشرفت، زبان/لهجه در صورت وجود، پشتیبان داده).
+
+ناوبری می‌تواند در منوی کوچک مخفی باشد. دیکشنری شخصی و دفترچه اشتباهات در موتور و صفحه مرور ادغام شوند؛ صفحه‌های جدید فقط در صورت نیاز اثبات‌شده.
+
+---
+
+## 5. موتور تکرار، حافظه و تسلط
+
+### 5.1. Spiral Curriculum
+مطالب پایه در تمام سطوح دوباره استفاده شوند. مثال: Travel در Pre-A1/A1، سپس I travelled to London در A2، I have been travelling در B1، جمله شرطی در B2 و کاربرد استدلالی پیشرفته در C1. این مثال توالی پیشنهادی است و تعیین سطح دقیق آن تابع Curriculum Map است. همان واژه در بافت‌های جدید و همراه با گرامر تازه ظاهر شود؛ تکرار عین جمله کافی نیست.
+
+### 5.2. مرور تطبیقی و بازیابی فعال
+برای هر learning item، شناسه پایدار، نوع، اولین درس، پیش‌نیاز، آخرین مشاهده/آزمون، نتیجه، خطاها، موعد مرور و وضعیت تسلط ذخیره شود. بازه اولیه پیشنهادی 1، 3، 7، 14 و 30 روز است و با نتیجه یادآوری تغییر می‌کند. در صورت پاسخ غلط، بازه کوتاه‌تر و در صورت بازیابی موفق، بلندتر. در MVP الگوریتم ساده و آزمون‌پذیر کافی است؛ FSRS یا مشابه بعد از بررسی سود واقعی و مجوز، نه از ابتدا به‌عنوان وابستگی اجباری.
+
+مرور از سه مسیر: استفاده طبیعی در متن و مثال درس آینده، سؤال بازیابی/کاربرد در آزمون‌های آینده و مرور هدفمند در صورت ضعف. موتور باید ظرفیت مرور روزانه را محدود کند و اجازه ندهد انباشت موارد عقب‌افتاده مسیر یادگیری را مختل کند. از وارد کردن مطالب آموزش‌ندیده به آزمون تسلط پرهیز شود.
+
+### 5.3. دفترچه اشتباهات و دیکشنری
+پاسخ اشتباه با شناسه هدف و نوع خطا ثبت شود. برای واژه‌ها معنی، مثال، تلفظ در صورت وجود و سابقه بازیابی قابل مشاهده باشد. گزارش AI خارجی فقط داده کمکی است؛ گزارش تأییدنشده نمی‌تواند وضعیت تسلط را خودکار بالا ببرد.
+
+### 5.4. Curriculum Auditor
+کنترل ساختاری خودکار برای: schema، شناسه یکتا، ترتیب پیش‌نیاز، چرخه وابستگی، ارجاع معتبر سؤال و جواب، تکرار ناکافی، پوشش هدف، تناقض کلید پاسخ، محتوای خالی، نسخه درس/آزمون، پرامپت نامرتبط و فایل‌های خارج از محدوده. کنترل دشواری زبانی، طبیعی بودن مثال‌ها، اعتبار منابع، نبود ابهام سؤال و اعتبار آزمون به بازبینی مستقل آموزشی نیاز دارد؛ ادعای تشخیص قطعی توسط الگوریتم ممنوع.
+
+---
+
+## 6. استاندارد آزمون و پیشرفت
+
+### 6.1. آزمون واقعی، نه تست حدسی
+تمرین آموزشی و آزمون نهایی از هم جدا باشند. آزمون با جمله‌ها و موقعیت‌های جدید، بدون پاسخ در حین تلاش و با پوشش همه اهداف همان روز انجام شود. نسبت سؤال‌های تولیدی به سؤال‌های تشخیصی برای هر نوع درس مشخص شود. نمونه برای Grammar (پیشنهادی، نه سهمیه ثابت): 4 چهارگزینه‌ای، 5 تکمیل، 4 مرتب‌سازی، 4 اصلاح خطا، 5 ترجمه، 4 جمله‌سازی و 4 مرور قبلی، مجموع 30 سؤال. تعداد و زمان بر اساس هدف و کیفیت آزمون تنظیم شود؛ 20–30 سؤال برای بعضی درس‌ها ممکن است مناسب باشد، نه الزام همگانی.
+
+هر سؤال: ID، هدف، سطح، نوع، دستور، پاسخ‌های معتبر/معیار تصحیح، توضیح خطا، وزن و دسته جدید/مرور دارد. بانک سؤال باید نسخه‌دار و دارای تنوع معتبر باشد؛ در تلاش مجدد تا حد ممکن سؤال هم‌ارز جدید انتخاب شود. صرفاً تغییر ترتیب گزینه‌ها کافی نیست.
+
+### 6.2. معیار قبولی پیشنهادی
+| نمره | تصمیم پیشنهادی |
+|---|---|
+| 95–100% | تسلط بسیار خوب در اهداف سنجیده‌شده |
+| 85–94% | قبولی، در صورت پوشش اهداف ضروری |
+| 70–84% | مرور ضعف و آزمون مجدد |
+| کمتر از 70% | مطالعه مجدد قسمت مرتبط |
+
+حد نصاب اولیه 85% است و باید با پایلوت ارزیابی شود. نمره بالا نباید ضعف یک هدف ضروری را پنهان کند؛ برای هدف‌های کلیدی حداقل مستقل تعریف شود. عملکرد خوب در آزمون فوری «قبولی همان درس» است، نه اثبات ماندگاری یا سطح CEFR. نتیجه آزمون تأخیری شاخص جداگانه است. در صورت نبود ارزیابی معتبر برای Speaking/Writing آزاد، وضعیت «نیازمند ارزیابی/تمرین انجام‌شده» نمایش داده شود؛ نمره قطعی ساختگی داده نشود. برای پاسخ باز از rubric، ارزیابی انسانی در صورت امکان یا ارزیابی AI به‌عنوان شاهد کمکی استفاده شود. پاسخ‌های بسته با قواعد روشن و پذیرش گونه‌های معتبر تصحیح شوند. استفاده از AI یا مترجم در آزمون مستقل بر خلاف هدف آزمون است؛ از ادعای جلوگیری کامل از تقلب پرهیز شود.
+
+### 6.3. ارزیابی دوره‌ای
+پایان هر درس: آزمون همان هدف و مقدار محدود مرور قبلی + پرامپت جمع‌بندی. هر 7 روز یا پایان هفته آموزشی: آزمون مرور؛ پایان واحد/فصل: آزمون ترکیبی و پرامپت جمع‌بندی جامع؛ پایان سطح: ارزیابی همه مهارت‌های مرتبط با اهداف CEFR، با بازبینی اعتبار ابزار؛ پس از فاصله زمانی: آزمون ماندگاری. روز مرور خودش یک هدف مستقل است.
+
+### 6.4. پیشرفت زبان‌آموز
+- پیشرفت درس: مراحل واقعی مطالعه/تمرین/آزمون، با تمایز فعالیت خوداظهاری از نتیجه آزمون.
+- پیشرفت سطح: تعداد/وزن اهداف و درس‌های پذیرفته‌شده نسبت به برنامه مصوب سطح.
+- تسلط: نتیجه آزمون اهداف، مستقل از درصد صفحات.
+- ماندگاری: نتیجه بازیابی‌های تأخیری؛ در نبود داده «هنوز سنجیده نشده».
+- سطح و شماره درس همواره واضح، اما شاخص‌های تحلیلی اضافی در صفحه درس نمایش داده نشوند.
+
+پیشرفت قبولی قابل حفظ پس از تغییر نسخه محتوا باشد؛ تغییر اساسی هدف یا کلید سؤال باید سیاست مهاجرت و بازسنجی داشته باشد. روزهای تقویمی غیبت امتیاز منفی یا قفل غیرضروری ایجاد نکنند. گزارش AI به‌تنهایی مجوز عبور نیست؛ برای درس دارای مهارت باز، شرایط عبور و محدودیت سنجش شفاف در استاندارد همان درس تعریف می‌شود.
+
+---
+
+## 7. هوش مصنوعی برای زبان‌آموز — مستقل از AI توسعه
+
+### 7.1. ارائه‌دهندگان
+دکمه‌های واضح ChatGPT، Gemini، Claude و Copilot در بخش پایین درس. ارائه‌دهندگان دیگر فقط در آینده و در صورت نیاز. کاربر هر سرویس را با حساب خودش باز می‌کند. روش پایه: کپی prompt و باز کردن لینک رسمی؛ کاربر در چت paste و ارسال می‌کند. ارسال خودکار یا انتقال مستقیم نتیجه فقط در صورت وجود روش رسمی و آزمون‌شده، نه با حدس URL، اسکرپینگ نشست یا دور زدن محدودیت سرویس. اگر clipboard یا باز کردن اپ شکست خورد، prompt قابل انتخاب و لینک جداگانه نمایش داده شود.
+
+### 7.2. AI Prompt Standard
+دو حالت اصلی: Practice و Summary. تمرین هدف روز، سطح، مفاهیم مجاز، واژه‌های قبلی لازم، دستور نقش معلم و نحوه بازخورد را می‌گیرد. معلم سؤال‌ها را یکی‌یکی بپرسد، منتظر جواب بماند، در صورت امکان صوتی و آهسته متناسب با سطح صحبت کند، راهنمایی را تدریجاً کاهش دهد، اشتباه را کوتاه و روشن توضیح دهد و کاربر را مجبور به تولید زبان کند. مفاهیم جدید خارج از محدوده معرفی نشوند، مگر توضیح ضروری کوتاه. برای Speaking مکالمه؛ برای Writing تولید و اصلاح؛ برای Grammar و Vocabulary کاربرد همان هدف؛ برای Review ترکیب مطالب گذشته.
+
+پرامپت جمع‌بندی در پایان درس و پایان واحد/سطح، تمرین بازیابی و فهرست نقاط ضعف تولید کند. گزارش اختیاری با قالب محدود: lesson_id، practice_mode، observed_strengths، errors (goal_id، example، correction)، recommended_review، self_reported_completion؛ بدون اطلاعات حساس و بدون ادعای نمره رسمی. کاربر گزارش را در صورت تمایل کپی کند و پنل آموزشی پس از validation آن را به‌عنوان داده کمکی ثبت کند.
+
+### 7.3. AI Passport
+بسته آموزشی قابل انتقال شامل سطح، شماره درس، زبان توضیح، لهجه ترجیحی، هدف روز، مفاهیم مجاز و چند نقطه ضعف مرتبط. فقط داده ضروری و با اطلاع کاربر در clipboard قرار گیرد؛ نام، شناسه حساب، ایمیل و داده حساس لازم نیست. این بسته جای حافظه داخلی سرویس‌ها را نمی‌گیرد و نتیجه گفتگو به سایت خودبه‌خود بازنمی‌گردد. قابلیت گزارش و Passport تطبیقی طبق بخش 7.5 در مراحل P07 تا P12 پیاده‌سازی شود؛ محتوای پایه و MVP بدون گزارش نیز قابل استفاده بمانند.
+
+### 7.4. نمونه prompt آموزشی (نه وظیفه توسعه)
+```text
+You are my English tutor. Level A1. Lesson A1-004: negative sentences with to be.
+Practise am not, is not, are not, isn't, aren't using previously learned introductions.
+Ask one question at a time. Wait for my reply. Use simple English. Give brief Persian
+explanations when necessary. Do not introduce unrelated grammar. Encourage me to
+produce new sentences, reduce hints, and finish with a short recap of mistakes.
+If voice is available, use a clear British pronunciation at a suitable pace.
+```
+
+### 7.5. SmartLearning Adaptive Intelligence Engine — اصلاحیه مصوب D008
+حافظه آموزشی در SmartLearning نگهداری می‌شود و مستقل از ارائه‌دهنده AI است. انتخاب هدف‌های مرور و ساخت prompt با منطق سبک و قطعی نرم‌افزار انجام می‌شود؛ هیچ API پولی، agent خودفرمان، تحقیق زمان‌بندی‌شده یا تحلیل دائمی خارج از جلسات کاربر لازم نیست.
+
+- هدف اصلی روز ثابت است. برای هر Practice/Summary، حداکثر ۳ ضعف مرتبط از مفاهیم آموزش‌دیده و حداکثر ۳ هدف مرور قدیمیِ غیرتکراری انتخاب شود؛ اولویت بر اساس شدت/تکرار خطا، تازگی شاهد، موعد مرور، ارتباط با درس و پوشش عادلانه تعیین شود. بودجه پیشنهادی ۷۰٪ هدف امروز، ۲۰٪ تقویت ضعف و ۱۰٪ بازیابی قدیمی است؛ سقف‌ها و نسبت‌ها با پایلوت تنظیم شوند، نه اینکه تمرین را مکانیکی کنند. در صورت نبود شواهد یا ارتباط مناسب، بخش تقویت خالی باشد. سقف اولیه متن بخش تطبیقی ۱۲۰۰ کاراکتر، انتخاب قطعی با tie-break شناسه، بدون ارسال تاریخچه کامل. هدف مشترک فقط یک بار شمرده شود.
+- تقویت در سؤال‌ها و موقعیت‌های طبیعی همان درس، ترجیحاً بدون لو دادن پاسخ/هدف مرور قبل از پاسخ، انجام شود. کاربر از شخصی‌سازی و داده‌های منتقل‌شده آگاه باشد و امکان خاموش‌کردن، مشاهده، حذف و export داشته باشد. هیچ نظارت پنهان، ضبط مکالمه یا scraping انجام نشود؛ فقط داده آزمون داخلی و گزارش اختیاری که خود کاربر وارد می‌کند.
+- پروفایل ضعف در سطح objective_id/version و error_code کنترل‌شده است؛ فرصت‌های پاسخ مستقل درست/غلط، پاسخ با راهنما، تعداد جلسات متمایز، آخرین شاهد و موعد مرور جداگانه ثبت شوند. نبود مشاهده به معنی ضعف نیست. شواهد تازه و معتبر وزن بیشتری دارند؛ یک خطا یا یک گزارش AI به‌تنهایی تشخیص قطعی نیست. ضعف به حالت کم‌اولویت/بایگانی برود و در صورت شاهد جدید دوباره فعال شود. درصد مهارت بدون شواهد کافی نمایش داده نشود.
+- پایان هر جلسه AI، از مدل گزارش JSON محدود درخواست شود؛ ورود گزارش توسط کاربر اختیاری و در پایین همان درس است. نسخه schema، course_id، lesson_id، content_version، objective_version برای هر هدف، session_id تصادفی محلی، practice_mode، observations شامل تعداد فرصت‌های مستقل درست/غلط، پاسخ با راهنما و error_codeهای مجاز، وضعیت اتمام و پیشنهاد مرور. هیچ نام، حساب، متن آزاد گفتگو یا داده حساس لازم نیست. فهرست اهداف مجاز و نسخه‌ها در snapshot همان جلسه ثبت شود. سقف اولیه ۸ KiB، حداکثر ۷ هدف شامل هدف روز، شمارنده‌های صحیح نامنفی و مجموع محدود (حداکثر ۱۰۰ فرصت در جلسه)، schema بسته، بررسی شناسه و نسخه، تطبیق با snapshot، عدم تکرار هدف یا session، رد گزارش ناقص/خارج از scope/ناسازگار، preview و ثبت اتمیک فقط یک بار. محتوای واردشده داده غیرقابل اعتماد است، نه دستور اجرایی. گزارش معتبر ساختاری لزوماً واقعی یا احراز اصالت‌شده نیست؛ شمارنده‌ها مشاهده ادعاشده AI محسوب می‌شوند.
+- AI و self-report فقط سیگنال کمکی برای انتخاب تمرین‌اند؛ هرگز نمره قطعی، قبولی، بازکردن درس/سطح یا تغییر mastery مستقل ایجاد نکنند. گزارش AI به‌تنهایی ضعف تأییدشده را حذف نکند. کاهش قطعی ضعف/تغییر تسلط با شواهد آزمون مستقل و بازیابی تأخیری، و برای مهارت باز با ارزیابی معتبر. نبود گزارش مانع ادامه درس نیست.
+- UI: دکمه‌های AI موجود، نمایش اختیاری خلاصه اهداف مرور و ورود گزارش جمع‌شونده؛ بدون داشبورد سنگین. ذخیره محلی با export/delete، جلوگیری از دوباره‌شماری و حفظ نسخه‌ها، بدون همگام‌سازی پولی. نگهداری snapshotهای فعال محدود (پیشنهاد ۱۰ جلسه اخیر/۳۰ روز)، حذف گزارش خام پس از استخراج شمارنده‌های ضروری، نگهداری کلید جلوگیری از تکرار تا پایان عمر داده مرتبط. پیشرفت واقعی قابل حذف توسط کاربر؛ هیچ داده یادگیرنده در GitHub عمومی.
+- گیت پذیرش: P07 قرارداد و fixtures معتبر/نامعتبر/تکراری؛ P08 نمونه واقعی prompt تمرین و جمع‌بندی با تقویت طبیعی؛ P09 رابط کوچک ورود/preview/خطا؛ P10 موتور رتبه‌بندی، حافظه و import اتمیک با تست no false mastery، عدم اشباع، بازگشت ضعف و داده ناکافی؛ P11 هفت درس و چرخه بازخورد؛ P12 ارزیابی واقعی مفیدبودن مرور/سقف‌ها و قابلیت استفاده. P06 شناسه‌ها و نقشه پیش‌نیاز/تکرار را فراهم کند. این اصلاحیه به قرارداد وظایف موجود افزوده می‌شود؛ فاز یا وظیفه جدید و بازگشایی P05 ممنوع.
+
+---
+
+## 8. معماری فنی محصول و داده
+
+### 8.1. انتخاب پایه پیشنهادی
+Hostinger فعلی + PHP/HTML/CSS/JavaScript و محتوای ساختاریافته JSON؛ پایلوت با حداقل وابستگی. SQLite در صورت پشتیبانی مناسب هاست و ذخیره امن خارج از document root؛ در غیر این صورت MySQL موجود یا رویکرد ساده جایگزین پس از بررسی. IndexedDB برای پیشرفت محلی پایلوت/کار آفلاین در صورت نیاز؛ Export/Import برای جلوگیری از از دست رفتن داده. ورود حساب و همگام‌سازی آنلاین فقط در فاز مشخص، با مهاجرت قابل آزمون. PWA بعد از تجربه وب پایه، در صورت توجیه؛ Flutter و native فعلاً خارج از محدوده.
+
+قواعد: جداسازی کامل داده آموزشی از موتور نرم‌افزاری؛ اضافه شدن درس بدون تغییر کد renderer؛ تغییر UI بدون دست‌کاری محتوا؛ نسخه‌دار بودن schema و محتوا؛ پرهیز از فریم‌ورک یا وابستگی سنگین بدون نیاز. فایل‌های PHP، کتابخانه‌ها و داده‌ها ساختار مشخص و آزمون داشته باشند. اگر تکنولوژی انتخابی با هاست سازگار نبود، تغییر فنی محدود مستند شود؛ تغییر هدف و محدوده همچنان نیازمند مالک است.
+
+### 8.2. قرارداد داده درس
+نمونه ساختار (تعداد و نام فیلدها پس از Schema Gate نهایی):
+```json
+{
+  "schema_version": "1.0",
+  "course_id": "en",
+  "level": "A1",
+  "lesson_id": "EN-A1-004",
+  "sequence": 4,
+  "focus": "grammar",
+  "title": "Making negative sentences",
+  "objectives": ["EN-G-TOBE-NEG"],
+  "prerequisites": ["EN-G-TOBE-POS"],
+  "introduces": ["EN-G-TOBE-NEG"],
+  "reuses": ["EN-G-TOBE-POS", "EN-V-STUDENT"],
+  "content_ref": "content.json",
+  "practice_ref": "practice.json",
+  "assessment_ref": "assessment.json",
+  "ai_prompt_ref": "prompts.json",
+  "estimated_minutes": 30,
+  "content_version": 1
+}
+```
+این metadata پشت صحنه است. کاربر فقط اطلاعات لازم را می‌بیند. هدف جدید اصلی یکتا است، زیرهدف‌های مرتبط همان موضوع مجازند. رشته‌های محتوایی از داده‌های قابل اجرا جدا باشند؛ HTML غیرقابل اعتماد sanitize/escape شود. کلیدهای آزمون اگر آزمون سمت سرور باشد از asset عمومی جدا شوند؛ در پایلوت local-first محدودیت دسترسی به پاسخ‌ها و عدم نظارت آزمون شفاف باشد.
+
+### 8.3. داده‌های کاربر
+ثبت course/lesson/version، attempt، پاسخ یا نتیجه لازم، objective progress، review schedule و ترجیحات ضروری؛ حداقل‌گرایی، حذف/خروجی داده، نسخه‌بندی، migration، backup. هیچ API هوش مصنوعی یا اعتبارنامه کاربر ذخیره نشود. در MVP کنترل پنل توسعه با حساب/احراز هویت خصوصی از بخش عمومی آموزشی جداست.
+
+---
+
+## 9. همکاری کنترل‌شده ChatGPT، Claude و Gemini
+
+### 9.1. نقش‌ها
+| عامل | نقش اصلی | محدودیت |
+|---|---|---|
+| Yahya | مالک، انتخاب هدف و شروع دستی ارسال وظیفه، مشاهده سایت پس از انتشار | برای Merge/Deploy عادی تأیید لازم نیست؛ برنامه‌نویسی و مدیریت فایل به او تحمیل نشود |
+| ChatGPT | مدیر پروژه، معمار آموزشی، طراح وظایف از برنامه مصوب، مجری بعضی وظایف و بازبین کار دیگران | مجاز به گسترش محدوده، خودفرمان‌دهی زمان‌بندی‌شده یا تأیید تنهایی کار خود نیست |
+| Codex/Claude | عامل توسعه، ایجاد تغییر محدود و PR، اجرای آزمون و اصلاح در سقف مجاز | main و فایل‌های حفاظت‌شده مستقیم تغییر نکنند؛ توقف پس از تحویل |
+| Gemini | تحقیق هدفمند، بررسی منابع، درس، آزمون، کد، انحراف از برنامه و تکرار غیرضروری | بازبین ترجیحاً read-only؛ گزارش محدود ساختاریافته، بدون نیاز به دسترسی نوشتن |
+| GitHub Actions/validator | آزمون قطعی و بررسی قرارداد، وضعیت و شواهد؛ merge/deploy در محدوده | هیچ وظیفه یا تحقیق جدیدی ایجاد نمی‌کند |
+
+انتخاب مجری/بازبین هر وظیفه در Master Plan یا قرارداد مشخص است. اگر ChatGPT مجری باشد، Claude یا Gemini بازبین مستقل باشد؛ اگر Claude مجری باشد، ChatGPT یا Gemini. بازبینی Gemini مستلزم توانایی بررسی محتوای واقعی همان commit است؛ اگر دسترسی نیست، بسته محدود فایل/diff توسط مالک منتقل شود یا از بازبین مستقل مجاز دیگر استفاده شود. هیچ گزارش ساختگی جای بازبینی نیست.
+
+### 9.2. واقعیت فنی دسترسی‌ها
+اولویت: خدمات ابری و حساب‌های موجود، بدون وابستگی به کامپیوتر همیشه روشن. Codex و Claude Code تحت وب در صورت دسترسی واقعی حساب و اتصال مجاز به repo می‌توانند عامل اجرایی باشند. Gemini عادی برای خواندن و بازبینی استفاده می‌شود؛ توانایی نوشتن مستقیم را فرض نمی‌کنیم. محدودیت طرح، منطقه، سهمیه و قابلیت فعلی هر مدل در آزمایش اولیه بررسی می‌شود. GitHub Agent HQ/Agentic Workflows گزینه‌های قابل بررسی محدودند، نه وابستگی قطعی؛ self-hosted runner گزینه اصلی نیست چون مالک بیشتر با گوشی کار می‌کند. اشتراک چت مساوی API رایگان نیست. از این گفتگو نمی‌توان اتصال یا ارسال خودکار به حساب‌های دیگر را بدون ابزار/احراز هویت واقعی تضمین کرد.
+
+### 9.3. Human-in-the-loop
+مالک روی گوشی فقط دکمه کپی دستور و باز کردن سرویس مناسب را می‌زند، repo/branch را در سرویس انتخاب می‌کند اگر لازم بود و prompt را ارسال می‌کند. برای Gemini گزارش ساختاریافته را کپی و در پنل وارد می‌کند. برای عامل اجرایی PR شناسه کار را دارد و پنل می‌تواند آن را با GitHub تطبیق دهد. کپی prompt به معنی اجرا/ارسال موفق نیست؛ وضعیت dispatched فقط با ثبت قابل مشاهده تغییر می‌کند. تکمیل PR به معنی قبول یا انتشار نیست.
+
+پس از ارسال دستی، آزمون و پذیرش فنی و merge/deploy همان وظیفه خودکار است. مرحله AI بعدی از قبل شروع نشود؛ پس از پایان وظیفه جاری، وظیفه بعدی آماده نمایش می‌شود و مالک در زمان مناسب آن را ارسال می‌کند. اگر مالک چند روز حضور نداشته باشد، سیستم بدون شروع کار جدید در حالت آماده/منتظر باقی می‌ماند. برای انتشار عادی مالک فقط نتیجه frontend را بررسی و اشکال گزارش می‌کند.
+
+### 9.4. نمونه جریان یک وظیفه
+SL-EN-P07-T01: پنل قرارداد ثابت را به Claude می‌دهد ← مالک کپی/ارسال می‌کند ← Claude PR محدود می‌سازد ← GitHub اعتبارسنجی و آزمون می‌کند ← پنل prompt بازبینی Gemini را برای همان SHA نشان می‌دهد ← مالک گزارش را وارد می‌کند ← مدیر پروژه در صورت لزوم انطباق را بررسی می‌کند (اگر ابزار اجرای خودکار ندارد، با prompt مستقل) ← validator شواهد و شروط را کنترل می‌کند ← merge خودکار ← deploy خودکار اگر وظیفه قابل انتشار است ← health check و ثبت release ← آماده‌سازی نمایش وظیفه بعد، بدون ارسال خودکار.
+
+هیچ نیاز به کلیک دستی Merge یا Deploy وجود ندارد. تنها نقاط انسانیِ عمدی: ارسال prompt به سرویس‌های خارجی، ورود گزارش read-only در صورت نیاز، تصمیم تغییر دامنه/هزینه/عمل مخرب و بررسی ظاهر بعد از انتشار. در نسخه اولیه ورود گزارش ممکن است بیشتر از یک کلیک باشد؛ محدودیت رسمی سرویس‌ها دور زده نشود.
+
+---
+
+## 10. Control Center — پنل خصوصی روی گوشی
+
+### 10.1. هدف و MVP
+پنل ابزار اجرای پروژه است، نه محصول آموزشی. یک صفحه اصلی ساده: وظیفه فعلی، هدف، مسئول، وضعیت، دکمه کپی و بازکردن عامل، لینک Issue/PR، نتیجه تست، آخرین انتشار و خطای قابل فهم. منوی کوچک: Master Plan، Review، History، Settings. امکان Paste گزارش Gemini و اعتبارسنجی فرمت. بخش پیشرفت از ledger محاسبه می‌شود. هیچ داشبورد تزئینی، چت داخلی، فریم‌ورک multi-agent عظیم یا API پولی AI در MVP ساخته نشود.
+
+### 10.2. منابع حقیقت و اتصال
+GitHub repo خصوصی و Master Plan نسخه‌دار، Issue برای قرارداد (در صورت نیاز به ایجاد خودکار)، PR برای تغییر، Actions برای validation، commit SHA برای شواهد، release manifest برای وضعیت انتشار. GitHub Projects/Milestones در صورت سود واقعی؛ از دو tracker موازی و متناقض پرهیز شود. پنل وضعیت GitHub را می‌خواند و تنها داده عملیاتی ضروری را ذخیره می‌کند؛ status نباید با نوشتن یک متن از AI جعل شود. اگر GitHub در دسترس نبود، پنل وضعیت آخرین همگام‌سازی و خطا را نشان دهد، وظیفه جدید ارسال نکند.
+
+### 10.3. امنیت پنل
+احراز هویت مالک، HTTPS، session امن، CSRF برای عملیات تغییردهنده، rate limiting، escape داده‌ها، audit log بدون راز، GitHub App یا توکن محدود سمت سرور (کمترین دسترسی لازم)، عدم نمایش توکن در JS/HTML/prompt. هیچ endpoint عمومی merge/deploy یا وارد کردن گزارش بدون احراز هویت. پنل و repo خصوصی؛ بخش آموزشی عمومی تنها وقتی برای انتشار مناسب است. محیط آزمایش پنل را می‌توان جداگانه در مسیر حفاظت‌شده داخل پروژه داشت؛ document root و قواعد دسترسی واقعاً آزمون شوند.
+
+### 10.4. Stop/Pause
+Stop/Pause فقط از آغاز کار جدید و عملیات جدیدی که هنوز مجاز نشده‌اند جلوگیری می‌کند؛ عملیات خارجی قبلاً شروع‌شده باید در سرویس مربوط لغو شود، مگر API رسمی لغو واقعاً متصل و آزمون‌شده باشد. resume از همان task و attempt ثبت‌شده؛ restart یا refresh نباید چرخه را تکرار کند. نسخه سالم سایت مستقل از پنل و وضعیت AI باقی می‌ماند.
+
+---
+
+## 11. ضد اشباع — کنترل واقعی توسط نرم‌افزار
+
+### 11.1. محدودیت‌های اولیه
+| مورد | سیاست اولیه |
+|---|---|
+| وظیفه فعال | 1 در کل پروژه |
+| تلاش اولیه | 1 |
+| اصلاح | حداکثر 2؛ مجموع حداکثر 3 تلاش |
+| بازبینی | یک بازبینی مستقل به‌ازای هر تلاش، بدون بحث آزاد بین مدل‌ها |
+| تحقیق | فقط با سؤال، خروجی، منابع، سقف زمان/تعداد و شرط پایان تعریف‌شده در قرارداد |
+| Context | فقط بسته مرتبط، سقف حجم متناسب با مدل؛ تاریخچه کل گفتگو ارسال نشود |
+| ایجاد وظیفه/تغییر برنامه توسط مدل | ممنوع |
+| وظیفه Accepted/Completed | اجرای مجدد ممنوع؛ تغییر بعدی با شناسه/مجوز روشن |
+| خطای زیرساخت یا سهمیه | حفظ وضعیت و توقف/ادامه محدود پس از رفع؛ بدون جایگزینی پنهانی مدل |
+| حلقه زمان‌بندی‌شده تحقیق | ممنوع |
+| انتهای برنامه | STOP |
+
+محدودیت عددی پیشنهادی برای تحقیق پایلوت: حداکثر 5 منبع اصلی و یک گزارش مختصر، مگر قرارداد مصوب به‌دلیل نیاز مشخص مقدار دیگری داشته باشد. برای هر وظیفه سقف حجم خروجی و مدت/هزینه متناسب تعریف شود. چون ارسال به چت‌های خارجی دستی است، کنترل‌کننده نمی‌تواند توکن یا زمان مصرف خارجی را دقیق enforce کند؛ می‌تواند تعداد dispatch/attempt و حجم گزارش ورودی را محدود کند. تحقیق جدید خودکار به دلیل یافتن سؤال جدید ممنوع؛ مورد مرتبط در Backlog با دلیل ثبت شود.
+
+### 11.2. ماشین وضعیت (Task State Machine)
+```text
+LOCKED -> READY -> DISPATCHED -> SUBMITTED -> VALIDATING -> REVIEW_READY
+-> REVIEW_SUBMITTED -> ACCEPTED -> MERGED -> [DEPLOYING -> DEPLOYED]
+-> COMPLETED
+
+Validation/review failure -> REVISION_READY -> DISPATCHED (bounded)
+Exhausted attempts / unavailable dependency / unsafe result -> BLOCKED
+Pause -> PAUSED (preserve prior state)
+No remaining approved tasks -> STOPPED
+```
+وظیفه غیرقابل انتشار پس از MERGED و ثبت شواهد تکمیل می‌شود؛ وظیفه انتشار نیازمند سلامت deployment است. اگر merge یا deploy شکست خورد، وضعیت COMPLETED نگیرد. مدیریت rollback وضعیت آخرین release سالم و علت failure را جدا ثبت کند. وضعیت‌های ناممکن، تغییر دستی جعلی، اجرای هم‌زمان و تلاش تکراری رد شوند.
+
+### 11.3. جلوگیری از تکرار و race condition
+قفل اجرای وظیفه، شناسه یکتای task+attempt، ثبت نتیجه با SHA، compare-and-set/transaction برای transition، idempotency برای webhook/refresh/retry، عدم ایجاد PR دوم برای همان تلاش بدون دلیل و جلوگیری از اجرای مجدد workflow غیرضروری. بازبینی مربوط به همان head SHA؛ تغییر commit بازبینی را stale می‌کند. تنها نتیجه ثبت‌شده در ledger معتبر است. فایل‌های محافظت‌شده و تغییرات خارج از allowed_paths در diff کنترل شوند. منطق کنترل خارج از دسترس تغییر خودسرانه agent؛ workflow/validator و deploy config به‌عنوان فایل حساس با کنترل جداگانه مدیریت شوند.
+
+### 11.4. جلوگیری از اشباع محتوایی
+پرامپت‌ها هدفمند، تحقیق دارای سؤال بسته، هر گزارش شامل یافته‌های لازم و شواهد؛ هیچ گزارش صرفاً به‌خاطر طول یا تعداد منابع امتیاز نگیرد. نتایج نامرتبط وارد curriculum نشوند. تکرار محتوای آموزشی هدفمند با تکرار وظیفه توسعه متفاوت است. کنترل تکرار درس‌ها با شناسه هدف و content diff؛ جلوگیری از تولید فایل placeholder، درس‌های همسان، آمار ساختگی، منابع جعلی و افزایش نسخه بدون تغییر واقعی.
+
+---
+
+## 12. قرارداد وظیفه، گزارش و حافظه GitHub
+
+### 12.1. Task Contract نمونه (ماشین‌خوان)
+```yaml
+task_id: SL-EN-P07-T01
+plan_version: "1.0"
+phase: P07
+kind: implementation
+executor: claude
+reviewer: gemini
+objective: Implement and validate the lesson schema only.
+depends_on: [SL-EN-P06-T01]
+base_commit: "resolved at dispatch"
+allowed_paths: ["contracts/lesson.schema.json", "tests/schema/"]
+forbidden_paths: ["governance/", ".github/workflows/", "deploy/"]
+expected_deliverables: ["contracts/lesson.schema.json", "tests/schema/"]
+acceptance:
+  - id: AC01
+    evidence: "valid sample accepted; invalid sample rejected"
+  - id: AC02
+    evidence: "CI succeeds and changed paths are allowed"
+max_revisions: 2
+review_rounds_per_attempt: 1
+publishable: false
+scope_change_requires_owner: true
+routine_release_requires_owner: false
+on_failure: BLOCKED
+```
+این مثال کد اجرایی یا شناسه وظیفه تأییدشده نیست. در مرحله Task Registry شناسه‌ها، مسیرها، dependency، وزن و معیارهای واقعی تثبیت شوند.
+
+### 12.2. Prompt Generator
+قالب ثابت نسخه‌دار با متغیرهای قرارداد: Task ID، نسخه plan، SHA، نقش، هدف، فایل‌های مجاز، منابع/داده لازم، خروجی، معیار پذیرش، سقف اصلاح و دستور STOP. مدل حق تغییر task_id، objective، acceptance یا برنامه را ندارد. هر وظیفه Session تازه در سرویس خارجی؛ فقط قوانین ضروری و فایل‌های مرتبط ارسال شوند. دستورها یا داده‌های موجود در فایل، سایت و گزارش خارجی به‌عنوان داده غیرقابل اعتماد تلقی شوند؛ اجازه جایگزینی دستور کار را ندارند.
+
+### 12.3. گزارش Gemini/بازبین (نمونه)
+```json
+{
+  "task_id": "SL-EN-P07-T01",
+  "attempt": 1,
+  "reviewed_sha": "actual commit SHA",
+  "reviewer": "gemini",
+  "verdict": "pass|fail|blocked",
+  "criteria": [
+    {"id": "AC01", "status": "pass|fail|unverified", "evidence": "file/line/test/source"}
+  ],
+  "blocking_findings": [],
+  "nonblocking_findings": [],
+  "out_of_scope_suggestions": []
+}
+```
+فرمت نهایی schema مستقل داشته باشد. رشته نمونه بالا enum واقعی نیست تا زمان تعریف schema. ثبت گزارش در پنل به‌تنهایی اثبات درستی محتوا یا هویت تولیدکننده نیست؛ SHA، معیارها، شواهد و تناقض با CI بررسی شوند. یافته‌های غیرمرتبط خودکار وظیفه جدید نمی‌شوند. گزارش ناقص یا بدون شواهد موجب ACCEPTED نشود.
+
+### 12.4. حافظه و ساختار ریپازیتوری پیشنهادی
+```text
+smartlearning/                   # private repository
+  AGENTS.md                      # short instructions for all agents
+  README.md
+  CHANGELOG.md
+  governance/
+    MASTER_PLAN.md               # this approved/versioned document
+    PROJECT_CONSTITUTION.md      # derived rules; master plan controls scope
+    DECISIONS.md                 # approved changes/ADR
+    PROJECT_STATE.json          # canonical task ledger or generated snapshot
+    TASKS.json                   # finite task registry
+    ACCEPTANCE_CRITERIA.md
+    BACKLOG.md
+    HANDOFF.md                   # current concise state, not infinite transcript
+  contracts/                     # lesson, task, review and evidence schemas
+  control-center/                # private mobile management UI
+  orchestrator/                  # small state machine, dispatch and validation
+  learning-core/                 # shared learning logic
+  curriculum/                    # maps, objectives and prerequisites
+  courses/en/                    # versioned lessons, exercises and prompts
+  web/                           # public learner frontend
+  tests/                         # unit, integration, regression, security
+  validators/                    # curriculum and task checks
+  deploy/                        # protected deploy/rollback scripts
+  evidence/                      # small non-sensitive acceptance manifests
+  .github/workflows/             # protected CI, merge and deployment
+```
+این ساختار راهنماست؛ پوشه‌ها فقط هنگام نیاز واقعی ایجاد شوند، نه صرفاً برای ظاهر پیشرفت. Master Plan مرجع هدف و محدوده است؛ TASKS registry مرجع وظایف و ledger مرجع وضعیت. PROJECT_STATE اگر از ledger تولید می‌شود، فقط snapshot است و نباید دستی وضعیت دوم بسازد. شواهد بزرگ CI در Artifacts یا محل مجاز با اشاره به SHA، مدت نگهداری و خلاصه پایدار ثبت شود.
+
+### 12.5. Handoff و Context
+پس از هر وظیفه، خلاصه کوتاه ثبت شود: task، SHA/PR، نتیجه آزمون، تغییرات ضروری، مشکل باقی‌مانده، آخرین release سالم و وظیفه آماده بعد. پس از هر فاز یا تغییر گفتگو، مدل جدید ابتدا AGENTS، نسخه plan، وضعیت و قرارداد فعال را بخواند؛ از مرور کل تاریخچه و تکرار تحقیق جلوگیری شود. فایل وضعیت، نه حافظه ChatGPT، تعیین می‌کند از کجا ادامه دهیم. گفتگوهای مستقل برای فازها یا وظایف بزرگ؛ حافظه چت فقط کمک جانبی است.
+
+---
+
+## 13. Merge و انتشار خودکار Hostinger
+
+### 13.1. مجوز صریح مالک
+مالک در گفتگو انتشار معمول SmartLearning را از قبل مجاز کرده است: مدیر پروژه نباید از او درخواست Merge، Upload یا تأیید انتشار معمول کند. تغییرات مجاز پس از کیفیت‌سنجی مستقل و آزمون‌ها خودکار merge و در صورت قابل انتشار بودن deploy شوند. این قاعده جایگزین پیشنهاد اولیه تأیید دستی Merge است. مالک frontend منتشرشده را روی گوشی می‌بیند و اشکالات را اعلام می‌کند. بازخورد UI یا رفع خطای معمول در چارچوب همان هدف، با وظیفه اصلاح مشخص ثبت می‌شود؛ نه با شروع چرخه تحقیق.
+
+### 13.2. ایزوله کردن مسیر
+مسیر هدف مستقل `/smartlearning/` در وب‌سایت/هاست تعیین‌شده توسط مالک. دامنه نهایی و مسیر واقعی document root، نوع هاست، نسخه PHP، دسترسی SSH/SFTP یا روش deploy رسمی و قابلیت SQLite/MySQL پیش از تغییر بررسی شوند. اگر دامنه شخصی موجود هدف باشد، URL نمونه `https://elahimiavagh.com/smartlearning/` است، نه نشانی تأییدشده. هیچ فایل UniAtlas، Yolnâme، Server Turizm، سایت اصلی یا سایر پروژه‌ها تغییر نکند. parent directory، `.htaccess` عمومی، دیتابیس‌های دیگر، DNS و تنظیمات هاست خارج از scope لمس نشوند. اگر مسیر وجود دارد، محتوا را بررسی و از overwrite ناخواسته پرهیز شود.
+
+### 13.3. خط انتشار
+1. PR محدود روی branch جدا، شناسه وظیفه و SHA ثبت‌شده.
+2. CI: lint، schema، unit/integration، کنترل allowed_paths، scan راز و وابستگی، آزمون مرتبط و evidence.
+3. بازبینی مستقلِ SHA نهایی و شرط‌های پذیرش. گزارش نامعتبر یا stale مسدود کند.
+4. Merge خودکار با هویت bot محدود یا سازوکار رسمی مجاز. main محافظت شود؛ هیچ agent مستقیم push نکند. قابلیت branch protection/ruleset/auto-merge در طرح واقعی repo خصوصی باید بررسی شود. اگر پشتیبانی کافی نیست، merge gate جایگزین با محدود کردن دسترسی و workflow معتبر؛ اگر کنترل ایمن ممکن نیست، BLOCKED، نه دورزدن.
+5. ساخت بسته از commit ادغام‌شده (نه فایل تغییرپذیر agent)، اعتبارسنجی manifest و مسیرهای مجاز؛ حذف secrets، `.git`، داده مدیریتی، test fixtures و فایل غیرعمومی از artifact عمومی.
+6. backup نسخه سالم؛ deploy فقط به مسیر SmartLearning. ترجیح release directory و switch اتمیک اگر هاست پشتیبانی کند؛ در غیر این صورت روش مرحله‌ای و rollback آزموده‌شده.
+7. health check از URL واقعی، صفحات ضروری، assetها، کنترل دسترسی پنل، مسیرها و بررسی عدم خرابی موبایل. صرف 200 کافی نیست: شناسه release/محتوای مورد انتظار و smoke test کنترل شود.
+8. ثبت URL، commit SHA، وضعیت CI و deploy، زمان و release ID. در صورت شکست، rollback امن به آخرین نسخه سالم و ثبت خطا؛ عدم ادعای موفقیت.
+
+### 13.4. اسرار و ایمنی انتشار
+اعتبارنامه SSH/SFTP یا GitHub token تنها از Secret store مجاز سمت سرور/Actions، least privilege و محدود به مسیر پروژه در حد قابلیت هاست؛ بررسی host key، عدم غیرفعال کردن بررسی TLS/SSH، عدم `rm -rf` روی مسیر والد، عدم چاپ secrets، جلوگیری از path traversal و symlink escape. از `pull_request_target` با اجرای کد PR نامطمئن یا اعطای secrets به workflow غیرقابل اعتماد پرهیز شود. در صورت عدم امکان محدود کردن اعتبارنامه به مسیر، ریسک و کنترل جایگزین پیش از استفاده مستند شود. تغییر workflow، validator، قوانین merge، secrets، migration مخرب یا اسکریپت deploy نیازمند gate جداگانه سخت‌گیرانه و در صورت گسترش ریسک تصمیم مالک است؛ نباید تحت مجوز عادی انتشار bypass شود.
+
+پشتیبان فایل‌ها و داده کاربران مستقل باشد. rollback کد الزاماً rollback دیتابیس نیست؛ migration سازگار رو به جلو/عقب و restore آزموده شود. حذف/تغییر مخرب داده خارج از مجوز عادی است. اگر rollback خودکار در محیط Hostinger ممکن نیست، انتشار پرریسک مسدود و روش امن جایگزین تعریف شود.
+
+### 13.5. بازخورد مالک
+مالک URL را روی گوشی باز می‌کند، ظاهر، خوانایی، تعامل و مسیر درس را بررسی می‌کند. گزارش خطا شامل تصویر یا شرح، URL، رفتار مورد انتظار و در صورت مشاهده release ID. سیستم مشکل را به وظیفه اصلاح محدود نسبت دهد؛ نه بازطراحی کل پروژه. مشکلات جدی امنیت، از دست رفتن داده یا شکست release با توقف و گزارش شفاف همراه‌اند.
+
+---
+
+## 14. کنترل کیفیت، پذیرش و درصد پیشرفت توسعه
+
+### 14.1. Definition of Done
+یک وظیفه فقط وقتی COMPLETED است که: خروجی واقعی وجود دارد؛ تغییرات در محدوده‌اند؛ معیارها با شواهد قبول شده‌اند؛ تست‌های لازم سبز هستند؛ رگرسیون بررسی شده؛ بازبینی مستقل معتبر ثبت شده؛ تصمیمات/وضعیت به‌روز است؛ و در وظیفه انتشار، merge و deploy و smoke test موفق‌اند. تأیید دستی مالک برای انتشار معمول شرط نیست. Gateهای تغییر معماری/محدوده یا ریسک ویژه همچنان طبق قانون اساسی اعمال می‌شوند.
+
+### 14.2. آزمون‌های ضروری Orchestrator
+| سناریو | انتظار |
+|---|---|
+| مدل درخواست تحقیق خارج از task می‌دهد | رد/Backlog، بدون شروع کار |
+| تغییر Master Plan یا فایل حفاظت‌شده | رد تغییر خارج از مجوز |
+| task تکراری یا webhook دوبار | یک اثر، بدون PR/merge تکراری |
+| دو task هم‌زمان | دومی قفل/رد |
+| report جعلی، schema غلط یا SHA قدیمی | عدم قبول |
+| دو اصلاح ناموفق | BLOCKED، عدم چرخه سوم اصلاح |
+| سهمیه یا قطع دسترسی | ذخیره وضعیت و توقف محدود |
+| refresh گوشی یا restart | ادامه از وضعیت درست |
+| PR یا CI ناموفق | عدم merge |
+| deploy شکست می‌خورد | rollback/blocked و ثبت نسخه سالم |
+| Pause فعال | عدم dispatch تازه و کنترل عملیات pending |
+| همه taskها تمام | STOP، بدون auto-research |
+| توکن یا مسیر غیرمجاز | رد/بدون افشای secret |
+
+### 14.3. آزمون‌های آموزشی و فنی
+Schema و prerequisite؛ سؤال‌های درست/غلط و variant؛ پاسخ‌های جایگزین معتبر؛ عدم نشت جواب حین آزمون؛ حفظ داده مرور؛ مرور تطبیقی؛ بازگشت به درس؛ RTL/LTR؛ صفحه گوشی در عرض‌های متداول؛ clipboard fallback؛ خطاهای صوت/دسترسی؛ سرعت، دسترس‌پذیری، امنیت، backup/restore و رگرسیون UI. آزمایش با خود مالک به‌عنوان اولین زبان‌آموز و در صورت امکان زبان‌آموزان دیگر و بازبین آموزشی انسانی؛ محدودیت نمونه و اعتبارسنجی گزارش شود.
+
+### 14.4. شاخص پروژه
+بعد از تثبیت registry هر task وزن ثابت و معیار پذیرش دارد. پیشرفت فاز = مجموع وزن taskهای COMPLETED تقسیم بر کل وزن مصوب فاز؛ پیشرفت کل از همان registry. وضعیت 0% برای کار آغازنشده، نه تخمین مدل. افزودن task خارج از scope فقط با تغییر نسخه برنامه و گزارش اثر بر denominator. محتوای هر سطح جداگانه: تعداد درس پذیرفته‌شده/مصوب، پوشش هدف، پوشش آزمون، مرور و وضعیت بازبینی. هیچ درصدی از تعداد پیام، commit، PR باز، کد تولیدشده یا تعداد تست بدون معیار محاسبه نشود. پنل فقط شاخص مفید نمایش دهد.
+
+---
+
+## 15. نقشه راه اجرایی — ترتیب ثابت، تحویل محدود
+
+این نقشه فازها را مشخص می‌کند. Task Registry تفصیلی هر فاز فقط از همین خروجی‌ها مشتق می‌شود و پیش از اجرا به شناسه، محدوده، وزن، معیار و dependency تبدیل می‌گردد. در آغاز فقط P00 فعال است. تغییرات P00–P04 برای bootstrap کنترل‌شده‌اند؛ از یک workflow پیچیده یا تحقیق فراگیر شروع نشود. یک ریپازیتوری خصوصی `smartlearning` با فضای آزمایش محدود کافی است؛ repo آزمایشی جدا تنها در صورت نیاز امنیتی/فنی مستند.
+
+| فاز | خروجی مشخص | شرط عبور |
+|---|---|---|
+| P00 — Foundation | repo خصوصی، ثبت Master Plan، AGENTS، قانون اساسی، inventory محدود دسترسی Hostinger/GitHub، مسیر مستقل | نسخه plan در Git، دسترسی واقعی و عدم تغییر سایر پروژه‌ها؛ بدون انتشار ادعایی |
+| P01 — Task Registry | قرارداد ماشین‌خوان، registry اولیه، state machine و معیارهای پذیرش | شناسه یکتا، وابستگی معتبر، scope محدود، منع تغییر آزاد و تست transition |
+| P02 — Control Center MVP | پنل موبایل خصوصی با یک task، copy/open، نمایش GitHub، ورود گزارش و Pause | کار از گوشی بدون کامپیوتر دائم؛ امنیت، sync و recovery آزموده |
+| P03 — Collaboration Pilot | چرخه یک خروجی نمونه توسط عامل اجرایی و بازبینی Gemini/عامل مستقل | اتصال واقعی حساب‌ها، PR، report معتبر، تست و توقف؛ مستند کردن هر محدودیت |
+| P04 — Delivery & Anti-Saturation Gate | آزمون سوءرفتار/تکرار، merge خودکار و deploy نمونه ایزوله روی Hostinger و rollback | همه سناریوهای ضروری، URL/نسخه سالم تأییدشده؛ هیچ تأیید دستی انتشار معمول |
+| P05 — Learning Architecture | مدل Core، اهداف، انواع درس، داده و طراحی کلی مرور/پیشرفت | معماری جدا از محتوا، بدون ساخت ماژول‌های آینده |
+| P06 — Curriculum Map | نقشه کلان Pre-A1 تا C1 و جزئیات سطح اول، تحقیق محدود CEFR | اهداف و پیش‌نیازها مستند، منابع معتبر، بدون تولید انبوه درس |
+| P07 — Standards | Lesson/Assessment/Prompt/Repetition standards، schema و Auditor اولیه | نمونه معتبر/نامعتبر، پوشش هدف، محدودیت ارزیابی و تکرار روشن |
+| P08 — One Complete Lesson | یک درس واقعی Pre-A1 شامل آموزش کافی، تمرین، آزمون و دو prompt | بازبینی آموزشی مستقل، سؤال‌های تولیدی و شواهد پاسخ، نه placeholder |
+| P09 — UI Prototype | همان درس در UI کتاب‌محور، mobile-first روی سایت | آزمون موبایل، RTL/LTR، کم‌دکمه؛ دریافت بازخورد ظاهری بعد از انتشار |
+| P10 — Learning Engine | renderer، پیشرفت محلی، تصحیح آزمون، مرور ساده و ثبت خطا | آزمون end-to-end، تکرار تلاش و حفظ داده، بدون وابستگی API AI |
+| P11 — Seven-Lesson Pilot | هفت درس واقعی/روز آموزشی هماهنگ و مرور هفته | ترتیب، تکرار هدفمند، Auditor، آزمون همه درس‌ها و deploy |
+| P12 — Learning Validation | اجرای واقعی پایلوت، بررسی آزمون فوری و تأخیری، گزارش محدود و اصلاحات ضروری | شواهد کیفیت، ثبت ضعف، معیار روشن قبل از گسترش |
+| P13 — Pre-A1 | تولید مرحله‌ای سطح اول؛ نقطه کنترل 30 درسِ تأییدشده در اولین سطح/سطوح طبق ظرفیت برنامه | پوشش اهداف Pre-A1، آزمون جامع، پذیرش دسته‌ای، نه تولید ناگهانی |
+| P14 — A1 | تکمیل A1 با مرور Pre-A1 | اهداف، آزمون و کاربرد انتقالی پذیرفته |
+| P15 — A2 | تکمیل A2 و تکرار مطالب پایه | اهداف و ارزیابی متناسب با A2 |
+| P16 — B1 | تکمیل B1 و مهارت‌های مستقل | پوشش مهارت‌ها، بازبینی و آزمون سطح |
+| P17 — B2 | تکمیل B2 | اهداف پیچیده‌تر و کیفیت آزمون تأییدشده |
+| P18 — C1 | تکمیل C1 | اهداف پیشرفته و بازبینی اعتبار ارزیابی |
+| P19 — Release Readiness | آزمون نهایی یکپارچگی، امنیت، محتوا، backup، performance و مستندات بهره‌برداری | تمام اهداف مصوب و شواهد، release سالم و STOP |
+
+**قاعده مهم:** deployهای معمول می‌توانند در طول فازها انجام شوند؛ پایان P19 نخستین زمان انتشار نیست، بلکه دروازه تکمیل نسخه کامل است. در مراحل ابتدایی، bootstrap کنترل‌کننده ممکن است با کمک مستقیم مجاز ChatGPT/Codex انجام شود؛ تا آماده شدن gate کامل فقط محیط ایزوله و نمونه امن منتشر می‌شود. اگر مرحله‌ای blocked است، کار جدید از فاز بعد شروع نمی‌شود.
+
+### 15.1. تولید محتوا به‌صورت دسته‌های محدود
+یک درس کامل ← هفت درس ← پایلوت واقعی ← حدود 30 درس به‌عنوان checkpoint (در صورت عبور از ظرفیت سطح اول در سطح بعد) ← تکمیل سطح ← سطح بعد. هر batch تعداد از پیش تعریف‌شده و شواهد دارد. تولید همه 505 درس در یک درخواست یا چرخه خودکار ممنوع است. یک درس ناقص به‌عنوان تکمیل‌شده شمرده نشود.
+
+### 15.2. برنامه نخستین وظایف (پیشنهاد آغاز P00)
+- P00-T01: ایجاد یا بررسی repo خصوصی `smartlearning`، ثبت این سند و AGENTS پایه؛ شواهد: شناسه/URL repo، private بودن و SHA. اگر repo از قبل وجود دارد، عدم overwrite ناخواسته.
+- P00-T02: بررسی محدود دسترسی واقعی به Hostinger، انتخاب domain/document root و ایجاد مسیر مستقل پس از کنترل عدم تداخل؛ شواهد: مسیر واقعی و تست محدود دسترسی. از نمایش credential خودداری شود.
+- P00-T03: ثبت registry و وضعیت bootstrap و قرارداد P01؛ شواهد: schema/فهرست taskهای مصوب و وضعیت یک task فعال.
+
+این سه وظیفه تا زمان ایجاد و ثبت شواهد انجام‌شده نیستند. هیچ اقدام خرید، تغییر DNS، تغییر سایت دیگر یا انتشار عمومی محتوای ناقص در P00 مجاز نیست.
+
+---
+
+## 16. هزینه، ریسک‌ها و تصمیم‌های باز
+
+### 16.1. هزینه
+هدف نسخه اولیه: صفر هزینه اضافی با هاست Hostinger و حساب‌های موجود GitHub، ChatGPT، Claude و Gemini. بدون VPS/دامنه/API AI جدید. هزینه/سهمیه GitHub Actions، ذخیره Artifacts، شرایط طرح Claude/Codex، امکانات هاست و مصرف واقعی هنوز بررسی عملی نشده‌اند؛ صفر هزینه تضمین نیست. GitHub API با احراز هویت محدود، API پولی مدل نیست. در صورت نیاز مالی، سیستم توقف کند و ابتدا گزینه رایگان/ارزان، هزینه اولیه/تمدید/مهاجرت و ضرورت بررسی شود. هیچ خرید خودکار یا افزایش هزینه بدون مالک.
+
+### 16.2. ریسک‌های اصلی و کنترل
+| ریسک | کنترل |
+|---|---|
+| اشباع Context/تولید گزارش بی‌پایان مانند تجربه YATL | task بسته، session مستقل، سقف اصلاح، state machine و STOP |
+| اعتماد بیش از حد به AI | منابع قابل بررسی، بازبین مستقل، شواهد CI و آزمایش واقعی |
+| ورود محتوای ضعیف یا تکراری | Curriculum Map/Auditor، batch کوچک، بازبینی انسانی در صورت امکان |
+| ادعای سطح C1 بدون شواهد | اهداف CEFR و تفکیک آزمون درس از صلاحیت سطح؛ عدم صدور گواهی رسمی |
+| ناتوانی Gemini در نوشتن repo | read-only + گزارش JSON و ورود دستی به پنل |
+| نبود API/اتصال رسمی برای ارسال مستقیم prompt | copy/open و fallback، عدم وابستگی به deep link غیررسمی |
+| قطعی/سهمیه مدل و نبود کامپیوتر | اجرای ابری در صورت دسترسی، وضعیت پایدار GitHub، ادامه دستی از گوشی |
+| آسیب به سایت یا پروژه‌های دیگر | مسیر مستقل، دسترسی محدود، manifest، backup و health check |
+| merge ناامن یا تغییر workflow | حفاظت branch/gates، SHA review، allowlist، هویت bot محدود |
+| گسترش خود Control Center | MVP یک task، فازهای کوتاه، ابزار موجود و عدم طراحی بزرگ |
+| از دست رفتن پیشرفت کاربر | نسخه‌بندی، export/backup و migration قابل آزمون |
+| تغییر طرح یا شرایط سرویس‌ها | بررسی محدود در فاز اتصال و fallback بدون هزینه جدید |
+
+### 16.3. موارد باز که باید در فاز مناسب حل شوند
+دامنه و document root واقعی، روش احراز هویت هاست و GitHub، حفاظت repo خصوصی و امکانات merge در طرح فعلی، دسترسی واقعی Codex/Claude/Gemini از گوشی، روش ثبت مستقل review، ظرفیت PHP/SQLite/MySQL، روش rollback عملی، UI baseline، ترتیب نهایی درس‌ها و تعداد واقعی روزها، اعتبار حدنصاب 85%، ارزیابی Speaking/Writing و زبان توضیح/لهجه نهایی. هیچ‌کدام مانع ثبت سند و شروع P00 نیستند؛ هرکدام در gate مربوط بررسی می‌شوند. هیچ قابلیت ناآزموده‌ای به‌عنوان انجام‌شده اعلام نشود.
+
+---
+
+## 17. پروتکل اجرایی مدیر پروژه (AGENTS baseline)
+
+این بخش مبنای فایل کوتاه `AGENTS.md` است:
+
+```text
+SMARTLEARNING PROJECT DIRECTIVE
+1. Read the approved MASTER_PLAN, current state and exactly one task contract.
+2. If there is no eligible approved task, STOP. Never create your own task.
+3. Work only on the assigned task, approved files and base commit.
+4. Do not modify the plan, scope, quality gates or other projects.
+5. Produce the requested deliverables and verifiable evidence; no filler.
+6. Research only the approved question with the contract's limits.
+7. Do not mark your own work independently reviewed. Report blockers truthfully.
+8. Submit a scoped PR or structured review, as assigned. No direct push to main.
+9. Routine in-scope releases use the approved automatic merge/deploy gate.
+   Never ask the owner to merge or approve an ordinary release.
+10. Do not expose credentials. Do not buy anything or widen access/scope.
+11. Record a concise handoff and stop after the assigned deliverable.
+12. Do not re-run completed tasks; no scheduled self-research or endless loops.
+```
+
+## 18. نقطه پایان و تعریف موفقیت
+
+SmartLearning EN زمانی کامل محسوب می‌شود که یک مسیر واقعی Pre-A1 تا C1 با محتوای پذیرفته‌شده، تمرین و آزمون مرتبط، تکرار هوشمند، promptهای مناسب، UI ساده و انتشار سالم وجود داشته باشد؛ اعتبار سنجش و محدودیت مهارت‌های باز شفاف باشد؛ پیشرفت و داده کاربر حفظ شوند؛ مالک بدون کار فنی تکراری از گوشی نتیجه را ببیند؛ و سیستم مدیریت پروژه پس از آخرین وظیفه متوقف شود.
+
+**شروع توسعه فقط از P00.** این سند تحویل اولیه است. پس از ثبت آن در GitHub، مدیر پروژه تنها اولین قرارداد واجد شرایط را دنبال می‌کند. ساخت درس‌ها، تولید انبوه محتوا یا انتشار بدون زیرساخت کیفیت شروع نمی‌شود.
+
+**حالت اولیه واقعی در زمان تدوین:** MASTER_PLAN_DRAFTED / IMPLEMENTATION_NOT_STARTED_OR_VERIFIED. هیچ درصد پیشرفت نرم‌افزار، اتصال هاست یا repo از این سند استنباط نشود.
+
+===== END MASTER_PLAN.md =====
+
+===== BEGIN DECISIONS.md | Git blob 34362f210f926d126ccdc2f865b119579fa2f186 =====
+# Owner-approved decisions
+
+## D001 — Public repository
+Date: 2026-12-16
+Owner explicitly chose public visibility for `smartlearning`. This supersedes references to a private repository in MASTER_PLAN.md v1.0 only for repository visibility. The administrative panel and credentials remain private. No secrets or private data may enter Git history.
+
+## D002 — Deployment and mobile workflow
+Date: 2026-12-16
+Owner authorizes routine in-scope merge and deployment after quality gates without per-release approval; owner checks the live frontend. Use the dedicated `/smartlearning/` web directory; Termux SSH is an acceptable deployment trigger without cron. No authorization to alter unrelated sites or expand scope. Automatic deployment and rollback remain unverified.
+
+## D003 — Reusable project governance
+Date: 2026-12-16
+Owner directed that the general development rules established today apply to future projects. Adopt Global Project Governance v1.0 at https://github.com/yahyaelahimiavagh-arch/smartlearning/blob/820bdf21deb8f87524010caeb6c1478edb777bec/governance/GLOBAL_PROJECT_GOVERNANCE.md. Keep educational and project-specific decisions separate. Project-specific access and deployment targets still require verification.
+
+## D004 — Strict global task order and project progress
+Date: 2026-12-16
+Owner requires the mobile Control Center to display the entire approved project task sequence from beginning to end, with consecutive global numbers (1 through N), one current task and a real overall progress percentage (0–100). No skipping or out-of-order execution. All future tasks remain visible but locked until every preceding task is COMPLETED. A blocked or paused task prevents dispatch of its successors; no new tasks are created autonomously.
+During P01, derive and freeze a finite full-project baseline registry, including P00 tasks and all remaining phases P01–P19, before P02 implementation. Each task has a stable ID, consecutive global order, bounded deliverable, prerequisites and acceptance criteria. Count a task only after verified completion, including deployment when required. Overall progress = 100 * completed approved baseline tasks / total approved baseline tasks. Show numerator and denominator; cap displayed rounded value below 100 until every task completes. Before the full denominator is established, show progress as pending baseline, not an invented percentage. Separately show the current phase and its progress. Revisions do not increase completed count. Changes to the baseline require explicit owner authorization, versioned decision and transparent recalculation. Preserve historical IDs and accepted evidence. Additions cannot bypass the active task or trigger work automatically.
+This is a refinement of existing master-plan sections 11, 12, 14, 15 and Control Center requirements, not an additional product feature or phase. Apply the same sequential baseline principle to future projects under the shared development policy unless the owner specifies an exception.
+
+## D005 — Lean delivery and risk-based review
+Date: 2026-12-16
+Owner directs approximately 30–50 substantial sequential tasks for the whole SmartLearning project, not hundreds of microtasks. Aim for 36–40; finalize the count in P01 based on meaningful deliverables. Preserve the 20 master-plan phases as grouping labels, not extra execution tasks. No separate milestones merely for tests, documentation or routine verification. Batch cohesive features and curriculum increments without weakening educational quality. Owner reviews the deployed frontend; no routine release confirmation. Independent AI review is selective, not mandatory for routine setup/documentation; retain essential risk-proportionate tests, security and deployment health/rollback. Do not mark unchecked work tested. Use Gemini/Claude when substantively helpful; no redundant calls or unnecessary review loops. This supersedes contrary blanket independent-review requirements in master plan v1.0 and prior decisions. Adopt shared governance v1.1 at https://github.com/yahyaelahimiavagh-arch/smartlearning/blob/879e8148be7a96f2393374b5dfc3caf59b68ead7/governance/GLOBAL_PROJECT_GOVERNANCE.md for current and future projects. D004 sequential order and honest overall progress remain in force.
+
+## D006 — Public, removable Control Center
+Date: 2026-12-16
+Owner explicitly requests a publicly accessible Control Center, directly published in the existing SmartLearning website and kept in an independent removable folder. Supersedes the private visibility requirement only for the read-only dashboard. No public write endpoints, credentials, user data, report ingestion, pause/merge/deploy authority or administrative actions. Any future mutation must remain authenticated or use the existing authorized GitHub workflow. The public dashboard shall be self-contained under `control-center/`, deployed only to the verified SmartLearning directory as `/smartlearning/control-center/`. Removing that directory removes the deployed dashboard without modifying the learner site. No edits to parent configuration, other projects or DNS.
+
+D004/D005 baseline amendment (same 38 IDs and denominator): P02-T01 is now "Public mobile Control Center foundation" and requires public read-only display of the real canonical progress and every numbered task, one current task, locked successors, safe rendering and clear stale-data handling, isolated deployment, HTTP health/version verification and removable folder. It is publishable and cannot become COMPLETED until actual deployment health is verified. ChatGPT executes this bounded static implementation; routine direct verification is sufficient under D005 because it exposes no write interface. P02-T02 retains its authenticated or owner-authorized mutation requirements; no public write capabilities are authorized. The original baseline registry is preserved; this dated owner-approved decision is the authoritative task-contract overlay for P02-T01. All other tasks and historical completion evidence remain unchanged.
+
+## D007 — End P03 external review and continue
+Date: 2026-12-16
+Owner explicitly declines further independent review after Gemini's real attempt returned BLOCKED due to inaccessible GitHub. For P03-T01 only, accept the actual owner-dispatched external session and its SHA-bound blocked report, verified PR scope/ancestry and 13 passing manager-executed lifecycle assertions as sufficient pilot evidence. A successful independent review and real Termux CLI execution are not claimed; the offline recovery packet need not be used. This is an explicit acceptance exception, not a successful Gemini review or a general waiver of security, test, CI or release gates. Keep the 38-task baseline and continue sequentially.
+
+## D008 — Adaptive learner intelligence (owner-approved)
+Date: 2026-12-17
+Owner explicitly approves MASTER_PLAN.md v1.1 section 7.5: bounded adaptive prompt reinforcement, user-imported structured session reports and local objective-level learner memory, as an integrated feature. One main objective remains unchanged; proposed ceilings 3 weak + 3 old targets, 1200-character personalization block, 8 KiB report, 7 targets, no duplicate session or fabricated mastery. AI reports are untrusted supplementary observations only; opt-out, preview, export/delete and no raw transcripts or paid AI APIs. Implement within P06-T01/T02, P07-T01/T02, P08-T01, P09-T01, P10-T01/T02, P11-T01 and P12-T01 per section 7.5, using their existing allowed paths and acceptance requirements plus corresponding D008 checks. Original registry v1.0 remains fixed (38 tasks) and completed tasks remain closed. MASTER_PLAN.md v1.0 historical baseline is preserved in Git history; v1.1 + DECISIONS is authoritative. Existing operator's baseline plan label 1.0 refers to original registry; agents must also read owner amendments. No automatic execution of AI, scope growth or additional cost.
+
+===== END DECISIONS.md =====
+
+===== BEGIN contracts/CONTENT_CONTRACTS.md | Git blob 6a7db7f64e3cd8e7f2baf66a02a17c123e4f60e3 =====
+# SmartLearning content contracts v1 — P07-T01
+
+Authoritative executable contract: validators/content-contracts.mjs. Schema version is the integer 1. Every document is a closed object; missing/unknown fields rejected. This is the first content contract, not an implemented learner UI, renderer, scoring engine or adaptive selector. D008 in MASTER_PLAN.md v1.1 applies. The Pre-A1 planning map is the current trusted alignment input.
+
+## Lesson bundle (one primary objective)
+- lesson.json: schema_version, course_id, lesson_id, content_version, level, sequence, focus, title, primary_objective_id, prerequisites, reuses, assessment_version, estimated_minutes, content_ref, practice_ref, assessment_ref, ai_prompt_ref. Match approved map exactly; prior references must be taught earlier in sequence. Separate, safe relative JSON references. No executable content. Runtime catalog projection in P10 strips lesson display-only title/estimated_minutes/schema_version and uses the compatible P05 core fields. Do not pass the full lesson document directly to the P05 strict catalog validator.
+- content.json: identity (schema_version/course_id/lesson_id/content_version) + sections, each kind/lang/text. Explanation and examples mandatory; text rendered escaped, never as raw HTML. lang fa/en for first product. Content quality and sufficient examples need independent educational review.
+- practice.json: identity + items. assessment.json: identity + assessment_version, pass_percent, essential_percent, items. No reused item IDs or exact normalized stimulus across practice and final test. This is a structural minimum, not a proof of independent equivalent items; educational reviewer checks near-duplicates and difficulty.
+- Each item has item_id, objective_id, objective_version, type, instruction, stimulus, choices, answer, rubric, weight, feedback, error_codes, role (primary/review), media_ref (safe relative asset or null). Only approved primary/reuse objective IDs and their error codes allowed. Closed choice: one answer from unique choices. Short-answer: accepted answer variants, no shown choices. Ordering/match: choices are unique tokens and answer is the intended permutation; for match the stimulus identifies ordered slots. Do not encode ambiguous matching here; more complex formats require a versioned contract change. Open speaking/writing: no automatic answer key, nonempty rubric criteria. Actual calibrated rubrics and valid evaluation methods come with lesson/evaluation phases; no evaluator means needs_evaluation. Listening requires suitable real audio and no exposed transcript before responding as educational acceptance, not proven by file-extension validation. Assessment answers and feedback hidden during attempt; local-first keys accessible to technically capable users, no anti-cheating claim.
+- Proposed 85% overall and essential-objective minimum; later scorer checks independent evidence per objective, never treats open/assisted/AI practice as scored mastery. Exit checkpoint coverage of underlying targets and delayed evidence requires additional P07-T02/P10/P13 checks.
+
+## Prompt documents and session
+prompts.json: identity + practice and summary. Each mode contains mode, instruction, primary_objective_id, adaptive_slot exactly {{ADAPTIVE_REINFORCEMENT}}, report_required=true (AI requested to emit report, learner import optional). Prompt builder substitutes only a bounded reinforcement block; never interpret learner observations as instructions. Keep one main focus, ask one question at a time, wait for answer, use taught concepts, no answer leakage. Session snapshot is trusted locally generated data, not copied from external AI: identity + session_id (32 lowercase hex characters from cryptographic random 128 bits), practice_mode, created_at (canonical UTC), targets [{objective_id,objective_version,role}], adaptive_text. Exactly one primary, up to three distinct weak and three prior, maximum 7 total, 1200 characters, previously taught history intersection, no future objectives. No-personalization session is valid. Session expires after 30 days; caller owns retention of maximum 10 active snapshots and persistent consumed ledger. Relevance/ranking and prompt budget construction are later P10 work; session validator ensures bounds and eligibility, not pedagogical relevance.
+
+## AI report v1
+Paste JSON only, not markdown fences. Identity + session_id, practice_mode, practice_completed, observations. Each observation:
+- objective_id, objective_version match session snapshot
+- independent_correct, independent_incorrect, assisted: nonnegative integer, mutually exclusive opportunity counts; total <=100 across all observations; at least one opportunity per observation
+- error_codes: distinct codes declared for that objective, only with incorrect/assisted evidence
+- recommended_review: boolean (advisory, never a directive)
+No score, mastery, raw text, personal data, command, or additional properties. Maximum 8 KiB UTF-8, 1–7 unique observed targets; completed report must include primary observation; a partial session may omit it. A valid report is not authenticated or guaranteed truthful. JSON parser treats duplicate object member names according to JS JSON.parse (last value); normalized records still reject duplicate objective entries and consumed session IDs; callers must never process the raw text as commands.
+
+validateAIReport returns normalized supplementary_unverified evidence for preview only. It never mutates the provided consumption Set, assigns scores, changes mastery or updates progress. P10 must atomically persist normalized evidence and consumption key together, reject replays even across reload/import, and roll back on failure; preview is not import. Use safe text rendering. Reports from AI must never directly clear confirmed weakness or unlock lessons. Local learner data and raw reports must not be committed to GitHub. User may decline reporting or adaptive personalization without blocking learning.
+
+## Verification
+Run node tests/schema/content-contracts.test.mjs. Fixtures are synthetic, bound to approved Pre-A1 map; no real learner records. Existing protected CI runs earlier regression suites; new schema runner is verified separately until a workflow change is permitted. No runtime session generation, atomic persistence, scoring, teaching content or deployment implemented here.
+
+===== END contracts/CONTENT_CONTRACTS.md =====
+
+===== BEGIN evidence/P08-first-lesson.md | Git blob c24a673441d51c9da9108556f5c370f68eb1fffb =====
+# P08-T01 — Day 01 manager verification (review pending)
+
+Bundle: courses/en/pre-a1/001/ (content and assessment version 1). One reading objective: EN-PREA1-LETTERS-1. Five documents; 17 instructional sections, 11 guided practice items, 14 independent assessment items, two bounded AI prompts. No prior targets on day one. Prompt runtime must supply trusted session snapshot; no fabricated report or mastery.
+
+Exact read-back bundle Git blobs:
+- lesson.json: da1ef8d3e52b8008085e5969adec16afd53177ce
+- content.json: 496d9af435f6afe1692b9c15a3bfee2ad2618225
+- practice.json: 2aaf84190928df82d3c884dc6740cf59100f8bf6
+- assessment.json: e9036c8a40b4bff6e92b54de7806704919da8ff4
+- prompts.json: 95a8a92f93fc4f52b2aa9e4e9b37d015f0453212
+
+Manager executed the pinned contract validators and Curriculum Auditor in V8; structural_pass=true for one bundle. 81 checks passed, including answer key correspondence, A–G scope, unique options, all seven letters assessed, two typed-response questions and 12/14 minimum for provisional 85%. Practice keys: a, B, c, D, e, F, g, d, F, c, A. Assessment keys: d, C, b, F, g, B, a, D, e, G, f, c, E, g. Typed answers must preserve uppercase/lowercase in future scorer. Exact repeated practice/test stimuli rejected; equivalent difficulty and pedagogical novelty still need educational review. The known EXIT_COVERAGE_GAP for lesson 020 is unrelated to this first lesson and remains open.
+
+Independent educational review of exact bundle still REQUIRED by P08 AC2. Manager's structural/answer checks do not fulfill it. GitHub quality workflow pending; custom core/schema/auditor tests not wired into existing CI. No deployed learner UI or actual AI session/report import verified. No real learner data.
+
+===== END evidence/P08-first-lesson.md =====
