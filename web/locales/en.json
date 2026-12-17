@@ -90,7 +90,7 @@
     "reportPreview": "Report structure valid; {n} reported responses. Confirm to save.",
     "lessonSelect": "Choose lesson",
     "pilotDay": "Day {day}",
-    "pilotStep": "Lesson {day} of 20 planned",
+    "pilotStep": "Lesson {day} of {total} planned",
     "pilotTime": "{n} min · {focus}",
     "pilotExam": "Lesson {day} test",
     "pilotExamIntro": "{n} independent questions; answers are shown after completion.",
@@ -110,7 +110,11 @@
     "legacyExport": "Export earlier preview backup",
     "legacyBackup": "Earlier backup is for safekeeping. Old listening evidence cannot be restored here.",
     "readyLabel": "Study and test ready",
-    "pendingLabel": "Preview · audio pending"
+    "pendingLabel": "Preview · audio pending",
+    "previousLesson": "Previous lesson",
+    "nextLesson": "Next lesson",
+    "availableLessons": "{n} preview lessons of {total} planned",
+    "resumeHint": "Resume the last opened lesson; assessment progress is unchanged."
   },
   "sections": {
     "0": "Today's goal: identify the first seven English letters in uppercase and lowercase, even when their order changes. You do not need to memorise words or pronounce every letter correctly. Today we practise recognising letter shapes.",

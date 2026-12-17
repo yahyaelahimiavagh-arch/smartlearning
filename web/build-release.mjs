@@ -38,7 +38,7 @@ const projection={course_id:plan.course_id,level:plan.level,lessons:plan.lessons
 const omit=(o,fields)=>Object.fromEntries(Object.entries(o).filter(([k])=>!fields.includes(k)));
 const catalog={schema_version:1,course:{course_id:"en",title:"English",content_version:1,levels:["Pre-A1"]},lessons:bundles.map(b=>omit(b.lesson,["schema_version","title","estimated_minutes"])),objectives:projection.objectives.map(o=>omit(o,["parent_outcome_id","error_codes","assessment_evidence","checkpoint","parent_outcome_ids"]))};
 validateCatalog(catalog);
-assets["bundle.json"]=Buffer.from(JSON.stringify({bundle:bundles[0],bundles,plan:projection,catalog,locales,questionKeys,mediaPolicy:"human-pending"})+"\n");
+assets["bundle.json"]=Buffer.from(JSON.stringify({bundle:bundles[0],bundles,plan:projection,catalog,locales,questionKeys,mediaPolicy:"human-pending",plannedLessonCount:plan.lessons.length})+"\n");
 const entries=Object.keys(assets).sort(),manifest=entries.map(name=>hash(assets[name])+"\t"+assets[name].length+"\t"+name).join("\n")+"\n";
 const index=read("web/release.template.html").replace("__ASSETS_HASH__",hash(manifest));
 if(entries.length>128||entries.some(n=>assets[n].length>1048576)||entries.reduce((s,n)=>s+assets[n].length,0)>16777216||Buffer.byteLength(index)>262144)throw Error("Release bounds");

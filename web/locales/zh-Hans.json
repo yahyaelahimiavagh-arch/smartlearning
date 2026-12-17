@@ -90,7 +90,7 @@
     "reportPreview": "报告结构有效，记录{n}次回答。请确认保存。",
     "lessonSelect": "选择课程",
     "pilotDay": "第 {day} 天",
-    "pilotStep": "计划 20 课中的第 {day} 课",
+    "pilotStep": "计划 {total} 课中的第 {day} 课",
     "pilotTime": "{n} 分钟 · {focus}",
     "pilotExam": "第 {day} 课测验",
     "pilotExamIntro": "{n} 道独立题；完成后显示答案。",
@@ -110,7 +110,11 @@
     "legacyExport": "导出旧版预览备份",
     "legacyBackup": "旧版备份仅供保存。此处不能恢复旧听力证据。",
     "readyLabel": "可学习和测验",
-    "pendingLabel": "预览 · 音频待完成"
+    "pendingLabel": "预览 · 音频待完成",
+    "previousLesson": "上一课",
+    "nextLesson": "下一课",
+    "availableLessons": "计划 {total} 课，已有 {n} 课可预览",
+    "resumeHint": "继续上次打开的课程；测验进度不变。"
   },
   "sections": {
     "0": "今日目标：即使字母顺序改变，也能识别英语前七个字母的大写和小写形式。无需背单词，也不要求准确读出所有字母。今天只练习识别字母形状。",

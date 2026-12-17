@@ -90,6 +90,16 @@ try{
  verify(await ev("document.querySelectorAll('audio').length===0 && performance.getEntriesByType('resource').every(r=>!/[.]mp3(?:$|[?])/.test(r.name))"),"no synthetic media requested");
  if(!live)verify(await ev("fetch(new URL('c5p01.mp3',document.querySelector('script[type=module]').src)).then(r=>r.status===404)"),"no synthetic asset served");
  await choose(5);await set("locale","fa","change");verify(await ev("document.getElementById('start').disabled && document.querySelectorAll('audio').length===0"),"language change cannot unlock");
+ await choose(1);verify(await ev("document.getElementById('previous-lesson').disabled"),"first lesson boundary");await click("next-lesson");verify((await txt("lesson-eyebrow")).endsWith("02"),"next lesson");
+ await click("previous-lesson");verify((await txt("lesson-eyebrow")).endsWith("01"),"previous lesson");
+ await choose(7);verify(await ev("document.getElementById('next-lesson').disabled"),"last lesson boundary");verify((await txt("available-lessons")).includes("20"),"planned versus available");
+ const origin=await ev("performance.timeOrigin");await rpc("Page.reload",{ignoreCache:true});await until(()=>ev("performance.timeOrigin>"+origin+" && document.documentElement.dataset.ready==='true'"),"resume after reload");
+ verify((await txt("lesson-eyebrow")).endsWith("07"),"resume saved lesson");verify(await ev("document.getElementById('start').disabled && document.querySelectorAll('audio').length===0"),"resume pending exam stays locked");
+ await choose(1);await click("start");verify(await ev("document.getElementById('previous-lesson').disabled && document.getElementById('next-lesson').disabled"),"navigation locked during exam");
+ await click("exam-cancel");verify(await ev("!document.getElementById('next-lesson').disabled"),"navigation restored after cancellation");
+ await ev("localStorage.setItem('smartlearning.en.lastOpenedLesson','not-a-known-lesson');true");
+ const origin2=await ev("performance.timeOrigin");await rpc("Page.reload",{ignoreCache:true});await until(()=>ev("performance.timeOrigin>"+origin2+" && document.documentElement.dataset.ready==='true'"),"invalid preference fallback");
+ verify((await txt("lesson-eyebrow")).endsWith("01"),"unknown saved lesson falls back");
  console.log("P11_PRODUCT_PREVIEW_OK "+(live?"live":"fixture")+" sha="+sha+" checks="+checks+" lessons=7 locales=5 readyExams=4 pendingExams=3 skippedPractice="+skipped);
 }finally{
  if(ws)ws.close();if(browser){browser.kill("SIGTERM");await Promise.race([once(browser,"exit").catch(()=>{}),sleep(2000)])}
