@@ -59,62 +59,38 @@ try{
    verify(await ev("document.documentElement.scrollWidth<=window.innerWidth+1"),"mobile overflow "+n+" "+l);
   }
  }
- await set("locale","en","change");await choose(5);
- verify(await ev("document.querySelector('#practice-item audio').src.endsWith('/c5p01.mp3')"),"audio asset location");
- verify(await ev("Array.from(document.querySelectorAll('#practice-item .choices button')).every(x=>x.disabled)"),"initial audio lock");
- // Force an actual failed fetch in the fixture only; don't simulate a successful ended event.
- if(!live){
-  await ev("(()=>{const a=document.querySelector('#practice-item audio');a.src=new URL('missing-audio.mp3',a.src).href;a.load();return true})()");
-  await until(()=>ev("document.querySelector('#practice-item .feedback').textContent.includes('unavailable')"),"failed media feedback");
-  verify(await ev("Array.from(document.querySelectorAll('#practice-item .choices button')).every(x=>x.disabled)"),"audio error fail-closed");
-  await choose(6);await choose(5);
- }
- const play=async(selector,q)=>{
-  const s=JSON.stringify(selector+" audio");
-  verify(await ev("document.querySelector("+s+").src.endsWith("+JSON.stringify("/"+q.media_ref.split("/").at(-1))+")"),"correct immutable audio source "+q.item_id);
-  verify(await ev("Array.from(document.querySelectorAll("+JSON.stringify(selector+" .choices button")+")).every(x=>x.disabled)"),"answer not locked "+q.item_id);
-  // Actual Chromium decoding and real end-of-playback event, without artificial event dispatch.
-  await ev("(async()=>{const a=document.querySelector("+s+");await a.play();return true})()");
-  await until(()=>ev("(()=>{const a=document.querySelector("+s+");return a.ended&&Number.isFinite(a.duration)&&a.duration>0&&a.currentTime>=a.duration-0.08})()"),"actual audio ended "+q.item_id,15000);
-  verify(await ev("Array.from(document.querySelectorAll("+JSON.stringify(selector+" .choices button")+")).every(x=>!x.disabled)"),"audio answer not unlocked "+q.item_id);clips++;
- };
+ await set("locale","en","change");
+ verify(bundle.mediaPolicy==="human-pending","policy marker");
  const answer=async(selector,q)=>{
   if(q.type==="choice")await ev("Array.from(document.querySelectorAll("+JSON.stringify(selector+" .choices button")+")).find(x=>x.textContent==="+JSON.stringify(q.answer[0])+").click()");
   else if(q.type==="short_answer")await ev("(()=>{const i=document.querySelector("+JSON.stringify(selector+" input")+");i.value="+JSON.stringify(q.answer[0])+";i.dispatchEvent(new Event('input',{bubbles:true}))})()");
-  else throw Error("Unexpected question type "+q.type);
+  else throw Error("Unexpected question "+q.type);
  };
- // Every practice and assessment item across all seven lessons, all 58 audio clips.
+ let skipped=0,blocked=0;
  for(const day of bundle.bundles){
-  const n=day.lesson.sequence;await choose(n);
+  const n=day.lesson.sequence;await choose(n);const pending=day.assessment.items.some(q=>q.media_ref!==null);
+  verify(await ev("document.getElementById('start').disabled")===pending,"exam readiness "+n);
+  verify(await ev("document.getElementById('ai').hidden")===pending,"AI readiness "+n);
   for(const q of day.practice.items){
-   if(q.media_ref)await play("#practice-item",q);
-   await answer("#practice-item",q);
-   await ev("document.querySelector('#practice-item .question > button.secondary').click()");
-   verify(await ev("document.querySelector('#practice-item .feedback').classList.contains('good')"),"practice key "+n+" "+q.item_id);
-   await click("practice-next");
+   if(q.media_ref){verify(await ev("document.querySelectorAll('#practice-item audio,#practice-item input,#practice-item button').length===0"),"no audio or answer controls");verify((await txt("practice-next")).includes("Skip listening"),"skip label");await click("practice-next");skipped++;continue}
+   await answer("#practice-item",q);await ev("document.querySelector('#practice-item .question > button.secondary').click()");
+   verify(await ev("document.querySelector('#practice-item .feedback').classList.contains('good')"),"practice key "+n+" "+q.item_id);await click("practice-next");
   }
-  verify(await ev("!document.getElementById('practice-done').hidden"),"practice complete "+n);
-  await click("start");
-  verify(await ev("document.getElementById('lesson-select').disabled"),"exam navigation lock "+n);
-  for(const q of day.assessment.items){
-   if(q.media_ref){
-    const before=await txt("exam-count");await click("exam-next");
-    verify(await txt("exam-count")===before&& (await txt("exam-status")).includes("Listen"),"no skipped audio "+n+" "+q.item_id);
-    await play("#exam-item",q);
-   }
-   await answer("#exam-item",q);await click("exam-next");
-  }
+  verify(await ev("!document.getElementById('practice-done').hidden"),"practice end "+n);
+  if(pending){await ev("document.getElementById('start').dispatchEvent(new Event('click'));document.getElementById('exam-next').dispatchEvent(new Event('click'));document.getElementById('copy').dispatchEvent(new Event('click'));document.getElementById('import-report').dispatchEvent(new Event('click'));true");verify(await ev("document.getElementById('exam').hidden&&document.getElementById('result').hidden&&document.getElementById('prompt').hidden"),"blocked programmatic entry");verify((await txt("exam-intro")).includes("pending"),"explicit pending");blocked++;continue}
+  await click("start");verify(await ev("document.getElementById('lesson-select').disabled"),"exam navigation lock");
+  for(const q of day.assessment.items){await answer("#exam-item",q);await click("exam-next")}
   await until(()=>ev("!document.getElementById('result').hidden"),"result "+n);
-  verify((await txt("score")).includes("100%"),"assessment score "+n);
-  verify((await txt("save-status")).includes("saved"),"assessment persistence "+n);
-  await click("back");verify(await ev("!document.getElementById('lesson-select').disabled"),"navigation unlocked "+n);
+  verify((await txt("score")).includes("100%"),"ready assessment score "+n);verify((await txt("save-status")).includes("saved"),"assessment saved");await click("back");
  }
- verify(clips===58,"Audio coverage: "+clips);
- await click("export");const backup=JSON.parse(await until(()=>val("backup"),"export seven lessons"));
- verify(backup.progress.attempts.length===7,"Seven distinct attempts");
- verify(new Set(backup.progress.attempts.map(a=>a.lesson_id)).size===7,"Cross-lesson identity");
- verify(backup.progress.mastery.some(m=>m.objective_id==="EN-PREA1-REVIEW-1"&&m.status==="assessed_pass"),"Weekly review evidence");
- console.log("P11_BROWSER_OK "+(live?"live":"fixture")+" sha="+sha+" checks="+checks+" lessons=7 locales=5 audio="+clips);
+ verify(skipped===20&&blocked===3,"deferred coverage "+skipped+"/"+blocked);
+ await click("export");const backup=JSON.parse(await until(()=>val("backup"),"export ready results"));
+ verify(backup.progress.attempts.length===4&&new Set(backup.progress.attempts.map(a=>a.lesson_id)).size===4,"ready-only attempts");
+ verify(backup.progress.mastery.every(m=>!["EN-PREA1-LETTER-SOUND","EN-PREA1-GREETING-L","EN-PREA1-REVIEW-1"].includes(m.objective_id)),"no listening mastery");
+ verify(await ev("document.querySelectorAll('audio').length===0 && performance.getEntriesByType('resource').every(r=>!/[.]mp3(?:$|[?])/.test(r.name))"),"no synthetic media requested");
+ if(!live)verify(await ev("fetch(new URL('c5p01.mp3',document.querySelector('script[type=module]').src)).then(r=>r.status===404)"),"no synthetic asset served");
+ await choose(5);await set("locale","fa","change");verify(await ev("document.getElementById('start').disabled && document.querySelectorAll('audio').length===0"),"language change cannot unlock");
+ console.log("P11_PRODUCT_PREVIEW_OK "+(live?"live":"fixture")+" sha="+sha+" checks="+checks+" lessons=7 locales=5 readyExams=4 pendingExams=3 skippedPractice="+skipped);
 }finally{
  if(ws)ws.close();if(browser){browser.kill("SIGTERM");await Promise.race([once(browser,"exit").catch(()=>{}),sleep(2000)])}
  if(server.listening)await new Promise(r=>server.close(r));rmSync(profile,{recursive:true,force:true,maxRetries:3});
