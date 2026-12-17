@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "course_id": "en",
+  "lesson_id": "EN-PREA1-005",
+  "content_version": 1,
+  "level": "Pre-A1",
+  "sequence": 5,
+  "focus": "listening",
+  "title": "Eight spoken letter names",
+  "primary_objective_id": "EN-PREA1-LETTER-SOUND",
+  "prerequisites": [
+    "EN-PREA1-LETTERS-1",
+    "EN-PREA1-LETTERS-2",
+    "EN-PREA1-LETTERS-3",
+    "EN-PREA1-LETTERS-4"
+  ],
+  "reuses": [
+    "EN-PREA1-LETTERS-1",
+    "EN-PREA1-LETTERS-4"
+  ],
+  "assessment_version": 1,
+  "estimated_minutes": 25,
+  "content_ref": "content.json",
+  "practice_ref": "practice.json",
+  "assessment_ref": "assessment.json",
+  "ai_prompt_ref": "prompts.json"
+}

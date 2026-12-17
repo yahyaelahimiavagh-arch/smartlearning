@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "course_id": "en",
+  "lesson_id": "EN-PREA1-007",
+  "content_version": 1,
+  "level": "Pre-A1",
+  "sequence": 7,
+  "focus": "review",
+  "title": "Week one retrieval",
+  "primary_objective_id": "EN-PREA1-REVIEW-1",
+  "prerequisites": [
+    "EN-PREA1-LETTERS-4",
+    "EN-PREA1-LETTER-SOUND",
+    "EN-PREA1-GREETING-L"
+  ],
+  "reuses": [
+    "EN-PREA1-LETTERS-1",
+    "EN-PREA1-LETTERS-2",
+    "EN-PREA1-LETTERS-3",
+    "EN-PREA1-LETTERS-4",
+    "EN-PREA1-LETTER-SOUND",
+    "EN-PREA1-GREETING-L"
+  ],
+  "assessment_version": 1,
+  "estimated_minutes": 35,
+  "content_ref": "content.json",
+  "practice_ref": "practice.json",
+  "assessment_ref": "assessment.json",
+  "ai_prompt_ref": "prompts.json"
+}

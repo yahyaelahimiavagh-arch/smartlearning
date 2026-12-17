@@ -1,0 +1,506 @@
+{
+  "schema_version": 1,
+  "lesson_id": "EN-PREA1-006",
+  "locales": {
+    "fa": {
+      "sections": {
+        "0": "امروز تشخیص سلام و خداحافظی را در گفتار کوتاه تمرین می‌کنی؛ هنوز لازم نیست خودت پاسخ شفاهی بسازی.",
+        "2": "Hello و Hi هنگام ملاقات یا شروع گفت‌وگو استفاده می‌شوند. Hi معمولاً غیررسمی‌تر است؛ هر دو دستهٔ ۱، سلام، هستند.",
+        "4": "Goodbye هنگام پایان گفت‌وگو یا ترک کسی استفاده می‌شود. در تمرین، دستهٔ ۲ یعنی خداحافظی است.",
+        "5": "بلندی یا کشیدگی صدا به تنهایی معنی را تعیین نمی‌کند؛ به خود واژه گوش کن.",
+        "6": "صدا را پخش کن؛ ۱ برای سلام و ۲ برای خداحافظی. پس از پاسخ بازخورد را بخوان.",
+        "7": "در آزمون از متن یا ترجمه پیش از پاسخ استفاده نکن. این درس شنیدن را می‌سنجد؛ پاسخ شفاهی هدف درس دیگری است."
+      },
+      "items": {
+        "P01": {
+          "instruction": "صدا را گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+          "feedback": "Hello: سلام."
+        },
+        "P02": {
+          "instruction": "صدا را گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+          "feedback": "Goodbye: خداحافظی."
+        },
+        "P03": {
+          "instruction": "صدا را گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+          "feedback": "Hi: سلام."
+        },
+        "P04": {
+          "instruction": "صدا را گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+          "feedback": "Hi: سلام."
+        },
+        "P05": {
+          "instruction": "صدا را گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+          "feedback": "Goodbye: خداحافظی."
+        },
+        "P06": {
+          "instruction": "صدا را گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+          "feedback": "Hello: سلام."
+        },
+        "A01": {
+          "instruction": "صدا را گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+          "feedback": "Goodbye: خداحافظی."
+        },
+        "A02": {
+          "instruction": "صدا را گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+          "feedback": "Hi: سلام."
+        },
+        "A03": {
+          "instruction": "صدا را گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+          "feedback": "Hello: سلام."
+        },
+        "A04": {
+          "instruction": "صدا را گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+          "feedback": "Goodbye: خداحافظی."
+        },
+        "A05": {
+          "instruction": "صدا را گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+          "feedback": "Hello: سلام."
+        },
+        "A06": {
+          "instruction": "صدا را گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+          "feedback": "Hi: سلام."
+        },
+        "A07": {
+          "instruction": "صدا را گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+          "feedback": "Goodbye: خداحافظی."
+        },
+        "A08": {
+          "instruction": "صدا را گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+          "feedback": "Hi: سلام."
+        },
+        "A09": {
+          "instruction": "صدا را گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+          "feedback": "Hello: سلام."
+        },
+        "A10": {
+          "instruction": "صدا را گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+          "feedback": "Goodbye: خداحافظی."
+        },
+        "P07": {
+          "instruction": "صدا را گوش کن و حرف بزرگ درست را انتخاب کن.",
+          "feedback": "حرف شنیده‌شده B است."
+        },
+        "P08": {
+          "instruction": "صدا را گوش کن و حرف بزرگ درست را انتخاب کن.",
+          "feedback": "حرف شنیده‌شده E است."
+        },
+        "A11": {
+          "instruction": "صدا را گوش کن و حرف بزرگ درست را انتخاب کن.",
+          "feedback": "حرف شنیده‌شده P است."
+        },
+        "A12": {
+          "instruction": "صدا را گوش کن و حرف بزرگ درست را انتخاب کن.",
+          "feedback": "حرف شنیده‌شده D است."
+        },
+        "A13": {
+          "instruction": "صدا را گوش کن و حرف بزرگ درست را انتخاب کن.",
+          "feedback": "حرف شنیده‌شده I است."
+        },
+        "A14": {
+          "instruction": "صدا را گوش کن و حرف بزرگ درست را انتخاب کن.",
+          "feedback": "حرف شنیده‌شده U است."
+        }
+      }
+    },
+    "en": {
+      "sections": {
+        "0": "Today recognize greetings and farewells in short speech; you do not need to produce a spoken response yet.",
+        "2": "Hello and Hi are used when meeting or beginning a conversation. Hi is usually less formal; both are category 1, greeting.",
+        "4": "Goodbye is used when ending a conversation or leaving someone. In practice it is category 2, farewell.",
+        "5": "Volume or duration alone does not determine meaning; listen to the word itself.",
+        "6": "Play the audio: choose 1 for greeting and 2 for farewell. Read feedback after answering.",
+        "7": "Do not use a transcript or translation before answering. This lesson assesses listening; spoken responses are a later goal."
+      },
+      "items": {
+        "P01": {
+          "instruction": "Listen: 1 = greeting, 2 = farewell.",
+          "feedback": "Hello: greeting."
+        },
+        "P02": {
+          "instruction": "Listen: 1 = greeting, 2 = farewell.",
+          "feedback": "Goodbye: farewell."
+        },
+        "P03": {
+          "instruction": "Listen: 1 = greeting, 2 = farewell.",
+          "feedback": "Hi: greeting."
+        },
+        "P04": {
+          "instruction": "Listen: 1 = greeting, 2 = farewell.",
+          "feedback": "Hi: greeting."
+        },
+        "P05": {
+          "instruction": "Listen: 1 = greeting, 2 = farewell.",
+          "feedback": "Goodbye: farewell."
+        },
+        "P06": {
+          "instruction": "Listen: 1 = greeting, 2 = farewell.",
+          "feedback": "Hello: greeting."
+        },
+        "A01": {
+          "instruction": "Listen: 1 = greeting, 2 = farewell.",
+          "feedback": "Goodbye: farewell."
+        },
+        "A02": {
+          "instruction": "Listen: 1 = greeting, 2 = farewell.",
+          "feedback": "Hi: greeting."
+        },
+        "A03": {
+          "instruction": "Listen: 1 = greeting, 2 = farewell.",
+          "feedback": "Hello: greeting."
+        },
+        "A04": {
+          "instruction": "Listen: 1 = greeting, 2 = farewell.",
+          "feedback": "Goodbye: farewell."
+        },
+        "A05": {
+          "instruction": "Listen: 1 = greeting, 2 = farewell.",
+          "feedback": "Hello: greeting."
+        },
+        "A06": {
+          "instruction": "Listen: 1 = greeting, 2 = farewell.",
+          "feedback": "Hi: greeting."
+        },
+        "A07": {
+          "instruction": "Listen: 1 = greeting, 2 = farewell.",
+          "feedback": "Goodbye: farewell."
+        },
+        "A08": {
+          "instruction": "Listen: 1 = greeting, 2 = farewell.",
+          "feedback": "Hi: greeting."
+        },
+        "A09": {
+          "instruction": "Listen: 1 = greeting, 2 = farewell.",
+          "feedback": "Hello: greeting."
+        },
+        "A10": {
+          "instruction": "Listen: 1 = greeting, 2 = farewell.",
+          "feedback": "Goodbye: farewell."
+        },
+        "P07": {
+          "instruction": "Listen and choose the correct capital letter.",
+          "feedback": "The spoken letter is B."
+        },
+        "P08": {
+          "instruction": "Listen and choose the correct capital letter.",
+          "feedback": "The spoken letter is E."
+        },
+        "A11": {
+          "instruction": "Listen and choose the correct capital letter.",
+          "feedback": "The spoken letter is P."
+        },
+        "A12": {
+          "instruction": "Listen and choose the correct capital letter.",
+          "feedback": "The spoken letter is D."
+        },
+        "A13": {
+          "instruction": "Listen and choose the correct capital letter.",
+          "feedback": "The spoken letter is I."
+        },
+        "A14": {
+          "instruction": "Listen and choose the correct capital letter.",
+          "feedback": "The spoken letter is U."
+        }
+      }
+    },
+    "tr": {
+      "sections": {
+        "0": "Bugün kısa konuşmada selamlaşma ve vedalaşmayı tanı; henüz sözlü cevap üretmen gerekmez.",
+        "2": "Hello ve Hi karşılaşınca veya konuşmaya başlarken kullanılır. Hi genelde daha samimidir; ikisi de 1. kategori, selamdır.",
+        "4": "Goodbye konuşma bitince veya ayrılırken kullanılır. Alıştırmada 2. kategori, vedadır.",
+        "5": "Ses yüksekliği veya süresi tek başına anlamı belirlemez; kelimenin kendisini dinle.",
+        "6": "Sesi dinle: selam için 1, veda için 2 seç. Cevaptan sonra geri bildirimi oku.",
+        "7": "Cevaplamadan önce metin veya çeviri kullanma. Bu ders dinlemeyi ölçer; sözlü cevap sonraki hedeftir."
+      },
+      "items": {
+        "P01": {
+          "instruction": "Dinle: 1 = selam, 2 = veda.",
+          "feedback": "Hello: selam."
+        },
+        "P02": {
+          "instruction": "Dinle: 1 = selam, 2 = veda.",
+          "feedback": "Goodbye: veda."
+        },
+        "P03": {
+          "instruction": "Dinle: 1 = selam, 2 = veda.",
+          "feedback": "Hi: selam."
+        },
+        "P04": {
+          "instruction": "Dinle: 1 = selam, 2 = veda.",
+          "feedback": "Hi: selam."
+        },
+        "P05": {
+          "instruction": "Dinle: 1 = selam, 2 = veda.",
+          "feedback": "Goodbye: veda."
+        },
+        "P06": {
+          "instruction": "Dinle: 1 = selam, 2 = veda.",
+          "feedback": "Hello: selam."
+        },
+        "A01": {
+          "instruction": "Dinle: 1 = selam, 2 = veda.",
+          "feedback": "Goodbye: veda."
+        },
+        "A02": {
+          "instruction": "Dinle: 1 = selam, 2 = veda.",
+          "feedback": "Hi: selam."
+        },
+        "A03": {
+          "instruction": "Dinle: 1 = selam, 2 = veda.",
+          "feedback": "Hello: selam."
+        },
+        "A04": {
+          "instruction": "Dinle: 1 = selam, 2 = veda.",
+          "feedback": "Goodbye: veda."
+        },
+        "A05": {
+          "instruction": "Dinle: 1 = selam, 2 = veda.",
+          "feedback": "Hello: selam."
+        },
+        "A06": {
+          "instruction": "Dinle: 1 = selam, 2 = veda.",
+          "feedback": "Hi: selam."
+        },
+        "A07": {
+          "instruction": "Dinle: 1 = selam, 2 = veda.",
+          "feedback": "Goodbye: veda."
+        },
+        "A08": {
+          "instruction": "Dinle: 1 = selam, 2 = veda.",
+          "feedback": "Hi: selam."
+        },
+        "A09": {
+          "instruction": "Dinle: 1 = selam, 2 = veda.",
+          "feedback": "Hello: selam."
+        },
+        "A10": {
+          "instruction": "Dinle: 1 = selam, 2 = veda.",
+          "feedback": "Goodbye: veda."
+        },
+        "P07": {
+          "instruction": "Dinle ve doğru büyük harfi seç.",
+          "feedback": "Duyulan harf B."
+        },
+        "P08": {
+          "instruction": "Dinle ve doğru büyük harfi seç.",
+          "feedback": "Duyulan harf E."
+        },
+        "A11": {
+          "instruction": "Dinle ve doğru büyük harfi seç.",
+          "feedback": "Duyulan harf P."
+        },
+        "A12": {
+          "instruction": "Dinle ve doğru büyük harfi seç.",
+          "feedback": "Duyulan harf D."
+        },
+        "A13": {
+          "instruction": "Dinle ve doğru büyük harfi seç.",
+          "feedback": "Duyulan harf I."
+        },
+        "A14": {
+          "instruction": "Dinle ve doğru büyük harfi seç.",
+          "feedback": "Duyulan harf U."
+        }
+      }
+    },
+    "ru": {
+      "sections": {
+        "0": "Сегодня распознавай приветствия и прощания в короткой речи; самому отвечать пока не нужно.",
+        "2": "Hello и Hi говорят при встрече или начале разговора. Hi обычно менее формально; оба — категория 1, приветствие.",
+        "4": "Goodbye говорят в конце разговора или при расставании. Это категория 2, прощание.",
+        "5": "Громкость или длительность сами по себе не определяют смысл; слушай само слово.",
+        "6": "Прослушай запись: выбери 1 для приветствия, 2 для прощания. Прочитай пояснение после ответа.",
+        "7": "Не используй текст или перевод до ответа. Здесь оценивается аудирование; устный ответ — цель другого урока."
+      },
+      "items": {
+        "P01": {
+          "instruction": "Послушай: 1 = приветствие, 2 = прощание.",
+          "feedback": "Hello: приветствие."
+        },
+        "P02": {
+          "instruction": "Послушай: 1 = приветствие, 2 = прощание.",
+          "feedback": "Goodbye: прощание."
+        },
+        "P03": {
+          "instruction": "Послушай: 1 = приветствие, 2 = прощание.",
+          "feedback": "Hi: приветствие."
+        },
+        "P04": {
+          "instruction": "Послушай: 1 = приветствие, 2 = прощание.",
+          "feedback": "Hi: приветствие."
+        },
+        "P05": {
+          "instruction": "Послушай: 1 = приветствие, 2 = прощание.",
+          "feedback": "Goodbye: прощание."
+        },
+        "P06": {
+          "instruction": "Послушай: 1 = приветствие, 2 = прощание.",
+          "feedback": "Hello: приветствие."
+        },
+        "A01": {
+          "instruction": "Послушай: 1 = приветствие, 2 = прощание.",
+          "feedback": "Goodbye: прощание."
+        },
+        "A02": {
+          "instruction": "Послушай: 1 = приветствие, 2 = прощание.",
+          "feedback": "Hi: приветствие."
+        },
+        "A03": {
+          "instruction": "Послушай: 1 = приветствие, 2 = прощание.",
+          "feedback": "Hello: приветствие."
+        },
+        "A04": {
+          "instruction": "Послушай: 1 = приветствие, 2 = прощание.",
+          "feedback": "Goodbye: прощание."
+        },
+        "A05": {
+          "instruction": "Послушай: 1 = приветствие, 2 = прощание.",
+          "feedback": "Hello: приветствие."
+        },
+        "A06": {
+          "instruction": "Послушай: 1 = приветствие, 2 = прощание.",
+          "feedback": "Hi: приветствие."
+        },
+        "A07": {
+          "instruction": "Послушай: 1 = приветствие, 2 = прощание.",
+          "feedback": "Goodbye: прощание."
+        },
+        "A08": {
+          "instruction": "Послушай: 1 = приветствие, 2 = прощание.",
+          "feedback": "Hi: приветствие."
+        },
+        "A09": {
+          "instruction": "Послушай: 1 = приветствие, 2 = прощание.",
+          "feedback": "Hello: приветствие."
+        },
+        "A10": {
+          "instruction": "Послушай: 1 = приветствие, 2 = прощание.",
+          "feedback": "Goodbye: прощание."
+        },
+        "P07": {
+          "instruction": "Послушай и выбери правильную заглавную букву.",
+          "feedback": "Прозвучала буква B."
+        },
+        "P08": {
+          "instruction": "Послушай и выбери правильную заглавную букву.",
+          "feedback": "Прозвучала буква E."
+        },
+        "A11": {
+          "instruction": "Послушай и выбери правильную заглавную букву.",
+          "feedback": "Прозвучала буква P."
+        },
+        "A12": {
+          "instruction": "Послушай и выбери правильную заглавную букву.",
+          "feedback": "Прозвучала буква D."
+        },
+        "A13": {
+          "instruction": "Послушай и выбери правильную заглавную букву.",
+          "feedback": "Прозвучала буква I."
+        },
+        "A14": {
+          "instruction": "Послушай и выбери правильную заглавную букву.",
+          "feedback": "Прозвучала буква U."
+        }
+      }
+    },
+    "zh-Hans": {
+      "sections": {
+        "0": "今天练习听辨简短话语中的问候和告别，暂不要求口头回应。",
+        "2": "Hello 和 Hi 用于见面或开始交谈。Hi 通常更随意；两者均为第 1 类，问候。",
+        "4": "Goodbye 用于结束交谈或离开时。在练习中属于第 2 类，告别。",
+        "5": "音量或时长本身不能决定意义；要听清词语。",
+        "6": "播放音频：问候选 1，告别选 2。答题后阅读反馈。",
+        "7": "答题前不要看文字或翻译。本课测听力；口头回应是后续目标。"
+      },
+      "items": {
+        "P01": {
+          "instruction": "听音频：1 = 问候，2 = 告别。",
+          "feedback": "Hello：问候。"
+        },
+        "P02": {
+          "instruction": "听音频：1 = 问候，2 = 告别。",
+          "feedback": "Goodbye：告别。"
+        },
+        "P03": {
+          "instruction": "听音频：1 = 问候，2 = 告别。",
+          "feedback": "Hi：问候。"
+        },
+        "P04": {
+          "instruction": "听音频：1 = 问候，2 = 告别。",
+          "feedback": "Hi：问候。"
+        },
+        "P05": {
+          "instruction": "听音频：1 = 问候，2 = 告别。",
+          "feedback": "Goodbye：告别。"
+        },
+        "P06": {
+          "instruction": "听音频：1 = 问候，2 = 告别。",
+          "feedback": "Hello：问候。"
+        },
+        "A01": {
+          "instruction": "听音频：1 = 问候，2 = 告别。",
+          "feedback": "Goodbye：告别。"
+        },
+        "A02": {
+          "instruction": "听音频：1 = 问候，2 = 告别。",
+          "feedback": "Hi：问候。"
+        },
+        "A03": {
+          "instruction": "听音频：1 = 问候，2 = 告别。",
+          "feedback": "Hello：问候。"
+        },
+        "A04": {
+          "instruction": "听音频：1 = 问候，2 = 告别。",
+          "feedback": "Goodbye：告别。"
+        },
+        "A05": {
+          "instruction": "听音频：1 = 问候，2 = 告别。",
+          "feedback": "Hello：问候。"
+        },
+        "A06": {
+          "instruction": "听音频：1 = 问候，2 = 告别。",
+          "feedback": "Hi：问候。"
+        },
+        "A07": {
+          "instruction": "听音频：1 = 问候，2 = 告别。",
+          "feedback": "Goodbye：告别。"
+        },
+        "A08": {
+          "instruction": "听音频：1 = 问候，2 = 告别。",
+          "feedback": "Hi：问候。"
+        },
+        "A09": {
+          "instruction": "听音频：1 = 问候，2 = 告别。",
+          "feedback": "Hello：问候。"
+        },
+        "A10": {
+          "instruction": "听音频：1 = 问候，2 = 告别。",
+          "feedback": "Goodbye：告别。"
+        },
+        "P07": {
+          "instruction": "听音频，选择正确的大写字母。",
+          "feedback": "听到的是字母 B。"
+        },
+        "P08": {
+          "instruction": "听音频，选择正确的大写字母。",
+          "feedback": "听到的是字母 E。"
+        },
+        "A11": {
+          "instruction": "听音频，选择正确的大写字母。",
+          "feedback": "听到的是字母 P。"
+        },
+        "A12": {
+          "instruction": "听音频，选择正确的大写字母。",
+          "feedback": "听到的是字母 D。"
+        },
+        "A13": {
+          "instruction": "听音频，选择正确的大写字母。",
+          "feedback": "听到的是字母 I。"
+        },
+        "A14": {
+          "instruction": "听音频，选择正确的大写字母。",
+          "feedback": "听到的是字母 U。"
+        }
+      }
+    }
+  }
+}

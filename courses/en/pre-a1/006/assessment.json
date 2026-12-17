@@ -1,0 +1,337 @@
+{
+  "schema_version": 1,
+  "course_id": "en",
+  "lesson_id": "EN-PREA1-006",
+  "content_version": 1,
+  "assessment_version": 1,
+  "pass_percent": 85,
+  "essential_percent": 85,
+  "items": [
+    {
+      "item_id": "A01",
+      "objective_id": "EN-PREA1-GREETING-L",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "صدا را گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+      "stimulus": "A-6-01",
+      "choices": [
+        "1",
+        "2"
+      ],
+      "answer": [
+        "2"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "Goodbye: خداحافظی.",
+      "error_codes": [
+        "meaning_recall"
+      ],
+      "role": "primary",
+      "media_ref": "audio/c6a01.mp3"
+    },
+    {
+      "item_id": "A02",
+      "objective_id": "EN-PREA1-GREETING-L",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "صدا را گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+      "stimulus": "A-6-02",
+      "choices": [
+        "2",
+        "1"
+      ],
+      "answer": [
+        "1"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "Hi: سلام.",
+      "error_codes": [
+        "meaning_recall"
+      ],
+      "role": "primary",
+      "media_ref": "audio/c6a02.mp3"
+    },
+    {
+      "item_id": "A03",
+      "objective_id": "EN-PREA1-GREETING-L",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "صدا را گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+      "stimulus": "A-6-03",
+      "choices": [
+        "1",
+        "2"
+      ],
+      "answer": [
+        "1"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "Hello: سلام.",
+      "error_codes": [
+        "meaning_recall"
+      ],
+      "role": "primary",
+      "media_ref": "audio/c6a03.mp3"
+    },
+    {
+      "item_id": "A04",
+      "objective_id": "EN-PREA1-GREETING-L",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "صدا را گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+      "stimulus": "A-6-04",
+      "choices": [
+        "2",
+        "1"
+      ],
+      "answer": [
+        "2"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "Goodbye: خداحافظی.",
+      "error_codes": [
+        "meaning_recall"
+      ],
+      "role": "primary",
+      "media_ref": "audio/c6a04.mp3"
+    },
+    {
+      "item_id": "A05",
+      "objective_id": "EN-PREA1-GREETING-L",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "صدا را گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+      "stimulus": "A-6-05",
+      "choices": [
+        "1",
+        "2"
+      ],
+      "answer": [
+        "1"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "Hello: سلام.",
+      "error_codes": [
+        "meaning_recall"
+      ],
+      "role": "primary",
+      "media_ref": "audio/c6a05.mp3"
+    },
+    {
+      "item_id": "A06",
+      "objective_id": "EN-PREA1-GREETING-L",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "صدا را گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+      "stimulus": "A-6-06",
+      "choices": [
+        "2",
+        "1"
+      ],
+      "answer": [
+        "1"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "Hi: سلام.",
+      "error_codes": [
+        "meaning_recall"
+      ],
+      "role": "primary",
+      "media_ref": "audio/c6a06.mp3"
+    },
+    {
+      "item_id": "A07",
+      "objective_id": "EN-PREA1-GREETING-L",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "صدا را گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+      "stimulus": "A-6-07",
+      "choices": [
+        "1",
+        "2"
+      ],
+      "answer": [
+        "2"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "Goodbye: خداحافظی.",
+      "error_codes": [
+        "meaning_recall"
+      ],
+      "role": "primary",
+      "media_ref": "audio/c6a07.mp3"
+    },
+    {
+      "item_id": "A08",
+      "objective_id": "EN-PREA1-GREETING-L",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "صدا را گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+      "stimulus": "A-6-08",
+      "choices": [
+        "2",
+        "1"
+      ],
+      "answer": [
+        "1"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "Hi: سلام.",
+      "error_codes": [
+        "meaning_recall"
+      ],
+      "role": "primary",
+      "media_ref": "audio/c6a08.mp3"
+    },
+    {
+      "item_id": "A09",
+      "objective_id": "EN-PREA1-GREETING-L",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "صدا را گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+      "stimulus": "A-6-09",
+      "choices": [
+        "1",
+        "2"
+      ],
+      "answer": [
+        "1"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "Hello: سلام.",
+      "error_codes": [
+        "meaning_recall"
+      ],
+      "role": "primary",
+      "media_ref": "audio/c6a09.mp3"
+    },
+    {
+      "item_id": "A10",
+      "objective_id": "EN-PREA1-GREETING-L",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "صدا را گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+      "stimulus": "A-6-10",
+      "choices": [
+        "2",
+        "1"
+      ],
+      "answer": [
+        "2"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "Goodbye: خداحافظی.",
+      "error_codes": [
+        "meaning_recall"
+      ],
+      "role": "primary",
+      "media_ref": "audio/c6a10.mp3"
+    },
+    {
+      "item_id": "A11",
+      "objective_id": "EN-PREA1-LETTER-SOUND",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "صدا را گوش کن و حرف بزرگ درست را انتخاب کن.",
+      "stimulus": "A-6-11",
+      "choices": [
+        "P",
+        "B",
+        "D"
+      ],
+      "answer": [
+        "P"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "حرف شنیده‌شده P است.",
+      "error_codes": [
+        "letter_name_match"
+      ],
+      "role": "review",
+      "media_ref": "audio/c6a11.mp3"
+    },
+    {
+      "item_id": "A12",
+      "objective_id": "EN-PREA1-LETTER-SOUND",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "صدا را گوش کن و حرف بزرگ درست را انتخاب کن.",
+      "stimulus": "A-6-12",
+      "choices": [
+        "P",
+        "B",
+        "D"
+      ],
+      "answer": [
+        "D"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "حرف شنیده‌شده D است.",
+      "error_codes": [
+        "letter_name_match"
+      ],
+      "role": "review",
+      "media_ref": "audio/c6a12.mp3"
+    },
+    {
+      "item_id": "A13",
+      "objective_id": "EN-PREA1-LETTER-SOUND",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "صدا را گوش کن و حرف بزرگ درست را انتخاب کن.",
+      "stimulus": "A-6-13",
+      "choices": [
+        "U",
+        "I",
+        "O"
+      ],
+      "answer": [
+        "I"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "حرف شنیده‌شده I است.",
+      "error_codes": [
+        "letter_name_match"
+      ],
+      "role": "review",
+      "media_ref": "audio/c6a13.mp3"
+    },
+    {
+      "item_id": "A14",
+      "objective_id": "EN-PREA1-LETTER-SOUND",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "صدا را گوش کن و حرف بزرگ درست را انتخاب کن.",
+      "stimulus": "A-6-14",
+      "choices": [
+        "U",
+        "O",
+        "A"
+      ],
+      "answer": [
+        "U"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "حرف شنیده‌شده U است.",
+      "error_codes": [
+        "letter_name_match"
+      ],
+      "role": "review",
+      "media_ref": "audio/c6a14.mp3"
+    }
+  ]
+}

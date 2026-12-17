@@ -1,0 +1,741 @@
+{
+  "schema_version": 1,
+  "lesson_id": "EN-PREA1-007",
+  "locales": {
+    "fa": {
+      "sections": {
+        "0": "امروز مطلب جدیدی معرفی نمی‌شود؛ هدف بازیابی شکل حروف، هشت نام شنیداری و معنی سلام و خداحافظی است.",
+        "2": "پیش از نگاه کردن به درس‌های گذشته از حافظه پاسخ بده. بعد از تمرین دلیل خطا را بررسی کن.",
+        "4": "در سؤال دیداری به شکل و بزرگی یا کوچکی دقت کن. در شنیدار به صدا گوش کن؛ از متن یا موقعیت گزینه حدس نزن.",
+        "6": "قبولی کلی نباید ضعف یک گروه از حروف یا شنیدار را پنهان کند. هدف ضعیف را جداگانه مرور کن.",
+        "7": "آزمون را بدون راهنمایی انجام بده. نتیجهٔ فوری با ماندگاری آینده متفاوت است؛ این مرور گواهی CEFR نیست."
+      },
+      "items": {
+        "P01": {
+          "instruction": "شکل بزرگ حرف وسط را انتخاب کن.",
+          "feedback": "شکل درست R است."
+        },
+        "P02": {
+          "instruction": "شکل کوچک حرف وسط را انتخاب کن.",
+          "feedback": "شکل درست g است."
+        },
+        "P03": {
+          "instruction": "صدا را گوش کن و حرف بزرگ درست را انتخاب کن.",
+          "feedback": "حرف شنیده‌شده B است."
+        },
+        "P04": {
+          "instruction": "صدا را گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+          "feedback": "Hi: سلام."
+        },
+        "P05": {
+          "instruction": "شکل کوچک حرف وسط را انتخاب کن.",
+          "feedback": "شکل درست d است."
+        },
+        "P06": {
+          "instruction": "شکل بزرگ حرف وسط را انتخاب کن.",
+          "feedback": "شکل درست N است."
+        },
+        "P07": {
+          "instruction": "شکل کوچک حرف وسط را انتخاب کن.",
+          "feedback": "شکل درست q است."
+        },
+        "P08": {
+          "instruction": "شکل بزرگ حرف وسط را انتخاب کن.",
+          "feedback": "شکل درست Y است."
+        },
+        "P09": {
+          "instruction": "صدا را گوش کن و حرف بزرگ درست را انتخاب کن.",
+          "feedback": "حرف شنیده‌شده U است."
+        },
+        "P10": {
+          "instruction": "صدا را گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+          "feedback": "Goodbye: خداحافظی."
+        },
+        "A01": {
+          "instruction": "شکل کوچک حرف وسط را انتخاب کن.",
+          "feedback": "شکل درست k است."
+        },
+        "A02": {
+          "instruction": "شکل بزرگ حرف وسط را انتخاب کن.",
+          "feedback": "شکل درست S است."
+        },
+        "A03": {
+          "instruction": "شکل کوچک حرف وسط را انتخاب کن.",
+          "feedback": "شکل درست a است."
+        },
+        "A04": {
+          "instruction": "شکل بزرگ حرف وسط را انتخاب کن.",
+          "feedback": "شکل درست X است."
+        },
+        "A05": {
+          "instruction": "صدا را گوش کن و حرف بزرگ درست را انتخاب کن.",
+          "feedback": "حرف شنیده‌شده E است."
+        },
+        "A06": {
+          "instruction": "صدا را گوش کن و حرف بزرگ درست را انتخاب کن.",
+          "feedback": "حرف شنیده‌شده P است."
+        },
+        "A07": {
+          "instruction": "صدا را گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+          "feedback": "Hello: سلام."
+        },
+        "A08": {
+          "instruction": "صدا را گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+          "feedback": "Goodbye: خداحافظی."
+        },
+        "A09": {
+          "instruction": "شکل بزرگ حرف وسط را انتخاب کن.",
+          "feedback": "شکل درست A است."
+        },
+        "A10": {
+          "instruction": "شکل کوچک حرف وسط را انتخاب کن.",
+          "feedback": "شکل درست f است."
+        },
+        "A11": {
+          "instruction": "شکل بزرگ حرف وسط را انتخاب کن.",
+          "feedback": "شکل درست H است."
+        },
+        "A12": {
+          "instruction": "شکل کوچک حرف وسط را انتخاب کن.",
+          "feedback": "شکل درست m است."
+        },
+        "A13": {
+          "instruction": "شکل بزرگ حرف وسط را انتخاب کن.",
+          "feedback": "شکل درست O است."
+        },
+        "A14": {
+          "instruction": "شکل کوچک حرف وسط را انتخاب کن.",
+          "feedback": "شکل درست t است."
+        },
+        "A15": {
+          "instruction": "شکل بزرگ حرف وسط را انتخاب کن.",
+          "feedback": "شکل درست V است."
+        },
+        "A16": {
+          "instruction": "شکل کوچک حرف وسط را انتخاب کن.",
+          "feedback": "شکل درست z است."
+        },
+        "A17": {
+          "instruction": "صدا را گوش کن و حرف بزرگ درست را انتخاب کن.",
+          "feedback": "حرف شنیده‌شده A است."
+        },
+        "A18": {
+          "instruction": "صدا را گوش کن و حرف بزرگ درست را انتخاب کن.",
+          "feedback": "حرف شنیده‌شده I است."
+        },
+        "A19": {
+          "instruction": "صدا را گوش کن و حرف بزرگ درست را انتخاب کن.",
+          "feedback": "حرف شنیده‌شده D است."
+        },
+        "A20": {
+          "instruction": "صدا را گوش کن و حرف بزرگ درست را انتخاب کن.",
+          "feedback": "حرف شنیده‌شده O است."
+        },
+        "A21": {
+          "instruction": "صدا را گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+          "feedback": "Hi: سلام."
+        },
+        "A22": {
+          "instruction": "صدا را گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+          "feedback": "Goodbye: خداحافظی."
+        },
+        "A23": {
+          "instruction": "صدا را گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+          "feedback": "Hello: سلام."
+        },
+        "A24": {
+          "instruction": "صدا را گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+          "feedback": "Goodbye: خداحافظی."
+        }
+      }
+    },
+    "en": {
+      "sections": {
+        "0": "No new material today: retrieve letter forms, eight spoken letter names, and greeting or farewell meaning.",
+        "2": "Answer from memory before consulting previous lessons. After practice, inspect the reason for mistakes.",
+        "4": "For visual items check form and case. For listening items listen; do not infer the sound from text or option position.",
+        "6": "An overall pass must not conceal weak letter groups or listening skills. Review weak targets individually.",
+        "7": "Take the assessment without hints. Immediate results differ from later retention; this review is not CEFR certification."
+      },
+      "items": {
+        "P01": {
+          "instruction": "Choose the uppercase form of the middle letter.",
+          "feedback": "The correct form is R."
+        },
+        "P02": {
+          "instruction": "Choose the lowercase form of the middle letter.",
+          "feedback": "The correct form is g."
+        },
+        "P03": {
+          "instruction": "Listen and choose the correct capital letter.",
+          "feedback": "The spoken letter is B."
+        },
+        "P04": {
+          "instruction": "Listen: 1 = greeting, 2 = farewell.",
+          "feedback": "Hi: greeting."
+        },
+        "P05": {
+          "instruction": "Choose the lowercase form of the middle letter.",
+          "feedback": "The correct form is d."
+        },
+        "P06": {
+          "instruction": "Choose the uppercase form of the middle letter.",
+          "feedback": "The correct form is N."
+        },
+        "P07": {
+          "instruction": "Choose the lowercase form of the middle letter.",
+          "feedback": "The correct form is q."
+        },
+        "P08": {
+          "instruction": "Choose the uppercase form of the middle letter.",
+          "feedback": "The correct form is Y."
+        },
+        "P09": {
+          "instruction": "Listen and choose the correct capital letter.",
+          "feedback": "The spoken letter is U."
+        },
+        "P10": {
+          "instruction": "Listen: 1 = greeting, 2 = farewell.",
+          "feedback": "Goodbye: farewell."
+        },
+        "A01": {
+          "instruction": "Choose the lowercase form of the middle letter.",
+          "feedback": "The correct form is k."
+        },
+        "A02": {
+          "instruction": "Choose the uppercase form of the middle letter.",
+          "feedback": "The correct form is S."
+        },
+        "A03": {
+          "instruction": "Choose the lowercase form of the middle letter.",
+          "feedback": "The correct form is a."
+        },
+        "A04": {
+          "instruction": "Choose the uppercase form of the middle letter.",
+          "feedback": "The correct form is X."
+        },
+        "A05": {
+          "instruction": "Listen and choose the correct capital letter.",
+          "feedback": "The spoken letter is E."
+        },
+        "A06": {
+          "instruction": "Listen and choose the correct capital letter.",
+          "feedback": "The spoken letter is P."
+        },
+        "A07": {
+          "instruction": "Listen: 1 = greeting, 2 = farewell.",
+          "feedback": "Hello: greeting."
+        },
+        "A08": {
+          "instruction": "Listen: 1 = greeting, 2 = farewell.",
+          "feedback": "Goodbye: farewell."
+        },
+        "A09": {
+          "instruction": "Choose the uppercase form of the middle letter.",
+          "feedback": "The correct form is A."
+        },
+        "A10": {
+          "instruction": "Choose the lowercase form of the middle letter.",
+          "feedback": "The correct form is f."
+        },
+        "A11": {
+          "instruction": "Choose the uppercase form of the middle letter.",
+          "feedback": "The correct form is H."
+        },
+        "A12": {
+          "instruction": "Choose the lowercase form of the middle letter.",
+          "feedback": "The correct form is m."
+        },
+        "A13": {
+          "instruction": "Choose the uppercase form of the middle letter.",
+          "feedback": "The correct form is O."
+        },
+        "A14": {
+          "instruction": "Choose the lowercase form of the middle letter.",
+          "feedback": "The correct form is t."
+        },
+        "A15": {
+          "instruction": "Choose the uppercase form of the middle letter.",
+          "feedback": "The correct form is V."
+        },
+        "A16": {
+          "instruction": "Choose the lowercase form of the middle letter.",
+          "feedback": "The correct form is z."
+        },
+        "A17": {
+          "instruction": "Listen and choose the correct capital letter.",
+          "feedback": "The spoken letter is A."
+        },
+        "A18": {
+          "instruction": "Listen and choose the correct capital letter.",
+          "feedback": "The spoken letter is I."
+        },
+        "A19": {
+          "instruction": "Listen and choose the correct capital letter.",
+          "feedback": "The spoken letter is D."
+        },
+        "A20": {
+          "instruction": "Listen and choose the correct capital letter.",
+          "feedback": "The spoken letter is O."
+        },
+        "A21": {
+          "instruction": "Listen: 1 = greeting, 2 = farewell.",
+          "feedback": "Hi: greeting."
+        },
+        "A22": {
+          "instruction": "Listen: 1 = greeting, 2 = farewell.",
+          "feedback": "Goodbye: farewell."
+        },
+        "A23": {
+          "instruction": "Listen: 1 = greeting, 2 = farewell.",
+          "feedback": "Hello: greeting."
+        },
+        "A24": {
+          "instruction": "Listen: 1 = greeting, 2 = farewell.",
+          "feedback": "Goodbye: farewell."
+        }
+      }
+    },
+    "tr": {
+      "sections": {
+        "0": "Bugün yeni konu yok; harf şekillerini, sekiz harf adını, selam ve veda anlamlarını hatırla.",
+        "2": "Önceki derslere bakmadan hafızandan cevapla. Alıştırmadan sonra hatanın nedenini incele.",
+        "4": "Görsel soruda şekle ve harf büyüklüğüne bak. Dinleme sorusunda sesi dinle; metinden veya seçenek konumundan tahmin etme.",
+        "6": "Genel başarı zayıf harf gruplarını veya dinleme becerisini gizlememeli. Zayıf hedefleri ayrı tekrar et.",
+        "7": "Sınavı ipucusuz yap. Anlık sonuç sonraki kalıcılıktan farklıdır; bu tekrar CEFR belgesi değildir."
+      },
+      "items": {
+        "P01": {
+          "instruction": "Ortadaki harfin büyük biçimini seç.",
+          "feedback": "Doğru biçim R."
+        },
+        "P02": {
+          "instruction": "Ortadaki harfin küçük biçimini seç.",
+          "feedback": "Doğru biçim g."
+        },
+        "P03": {
+          "instruction": "Dinle ve doğru büyük harfi seç.",
+          "feedback": "Duyulan harf B."
+        },
+        "P04": {
+          "instruction": "Dinle: 1 = selam, 2 = veda.",
+          "feedback": "Hi: selam."
+        },
+        "P05": {
+          "instruction": "Ortadaki harfin küçük biçimini seç.",
+          "feedback": "Doğru biçim d."
+        },
+        "P06": {
+          "instruction": "Ortadaki harfin büyük biçimini seç.",
+          "feedback": "Doğru biçim N."
+        },
+        "P07": {
+          "instruction": "Ortadaki harfin küçük biçimini seç.",
+          "feedback": "Doğru biçim q."
+        },
+        "P08": {
+          "instruction": "Ortadaki harfin büyük biçimini seç.",
+          "feedback": "Doğru biçim Y."
+        },
+        "P09": {
+          "instruction": "Dinle ve doğru büyük harfi seç.",
+          "feedback": "Duyulan harf U."
+        },
+        "P10": {
+          "instruction": "Dinle: 1 = selam, 2 = veda.",
+          "feedback": "Goodbye: veda."
+        },
+        "A01": {
+          "instruction": "Ortadaki harfin küçük biçimini seç.",
+          "feedback": "Doğru biçim k."
+        },
+        "A02": {
+          "instruction": "Ortadaki harfin büyük biçimini seç.",
+          "feedback": "Doğru biçim S."
+        },
+        "A03": {
+          "instruction": "Ortadaki harfin küçük biçimini seç.",
+          "feedback": "Doğru biçim a."
+        },
+        "A04": {
+          "instruction": "Ortadaki harfin büyük biçimini seç.",
+          "feedback": "Doğru biçim X."
+        },
+        "A05": {
+          "instruction": "Dinle ve doğru büyük harfi seç.",
+          "feedback": "Duyulan harf E."
+        },
+        "A06": {
+          "instruction": "Dinle ve doğru büyük harfi seç.",
+          "feedback": "Duyulan harf P."
+        },
+        "A07": {
+          "instruction": "Dinle: 1 = selam, 2 = veda.",
+          "feedback": "Hello: selam."
+        },
+        "A08": {
+          "instruction": "Dinle: 1 = selam, 2 = veda.",
+          "feedback": "Goodbye: veda."
+        },
+        "A09": {
+          "instruction": "Ortadaki harfin büyük biçimini seç.",
+          "feedback": "Doğru biçim A."
+        },
+        "A10": {
+          "instruction": "Ortadaki harfin küçük biçimini seç.",
+          "feedback": "Doğru biçim f."
+        },
+        "A11": {
+          "instruction": "Ortadaki harfin büyük biçimini seç.",
+          "feedback": "Doğru biçim H."
+        },
+        "A12": {
+          "instruction": "Ortadaki harfin küçük biçimini seç.",
+          "feedback": "Doğru biçim m."
+        },
+        "A13": {
+          "instruction": "Ortadaki harfin büyük biçimini seç.",
+          "feedback": "Doğru biçim O."
+        },
+        "A14": {
+          "instruction": "Ortadaki harfin küçük biçimini seç.",
+          "feedback": "Doğru biçim t."
+        },
+        "A15": {
+          "instruction": "Ortadaki harfin büyük biçimini seç.",
+          "feedback": "Doğru biçim V."
+        },
+        "A16": {
+          "instruction": "Ortadaki harfin küçük biçimini seç.",
+          "feedback": "Doğru biçim z."
+        },
+        "A17": {
+          "instruction": "Dinle ve doğru büyük harfi seç.",
+          "feedback": "Duyulan harf A."
+        },
+        "A18": {
+          "instruction": "Dinle ve doğru büyük harfi seç.",
+          "feedback": "Duyulan harf I."
+        },
+        "A19": {
+          "instruction": "Dinle ve doğru büyük harfi seç.",
+          "feedback": "Duyulan harf D."
+        },
+        "A20": {
+          "instruction": "Dinle ve doğru büyük harfi seç.",
+          "feedback": "Duyulan harf O."
+        },
+        "A21": {
+          "instruction": "Dinle: 1 = selam, 2 = veda.",
+          "feedback": "Hi: selam."
+        },
+        "A22": {
+          "instruction": "Dinle: 1 = selam, 2 = veda.",
+          "feedback": "Goodbye: veda."
+        },
+        "A23": {
+          "instruction": "Dinle: 1 = selam, 2 = veda.",
+          "feedback": "Hello: selam."
+        },
+        "A24": {
+          "instruction": "Dinle: 1 = selam, 2 = veda.",
+          "feedback": "Goodbye: veda."
+        }
+      }
+    },
+    "ru": {
+      "sections": {
+        "0": "Сегодня без нового материала: вспомни формы букв, восемь названий на слух и смысл приветствий и прощаний.",
+        "2": "Отвечай по памяти до обращения к прошлым урокам. После упражнения разбери причины ошибок.",
+        "4": "В зрительных заданиях учитывай форму и регистр. В аудиозаданиях слушай; не угадывай по тексту или позиции варианта.",
+        "6": "Общий успех не должен скрывать слабые группы букв или аудирование. Повторяй слабые цели отдельно.",
+        "7": "Пройди проверку без подсказок. Немедленный результат отличается от более позднего удержания; это не сертификат CEFR."
+      },
+      "items": {
+        "P01": {
+          "instruction": "Выбери заглавную форму средней буквы.",
+          "feedback": "Правильная форма — R."
+        },
+        "P02": {
+          "instruction": "Выбери строчную форму средней буквы.",
+          "feedback": "Правильная форма — g."
+        },
+        "P03": {
+          "instruction": "Послушай и выбери правильную заглавную букву.",
+          "feedback": "Прозвучала буква B."
+        },
+        "P04": {
+          "instruction": "Послушай: 1 = приветствие, 2 = прощание.",
+          "feedback": "Hi: приветствие."
+        },
+        "P05": {
+          "instruction": "Выбери строчную форму средней буквы.",
+          "feedback": "Правильная форма — d."
+        },
+        "P06": {
+          "instruction": "Выбери заглавную форму средней буквы.",
+          "feedback": "Правильная форма — N."
+        },
+        "P07": {
+          "instruction": "Выбери строчную форму средней буквы.",
+          "feedback": "Правильная форма — q."
+        },
+        "P08": {
+          "instruction": "Выбери заглавную форму средней буквы.",
+          "feedback": "Правильная форма — Y."
+        },
+        "P09": {
+          "instruction": "Послушай и выбери правильную заглавную букву.",
+          "feedback": "Прозвучала буква U."
+        },
+        "P10": {
+          "instruction": "Послушай: 1 = приветствие, 2 = прощание.",
+          "feedback": "Goodbye: прощание."
+        },
+        "A01": {
+          "instruction": "Выбери строчную форму средней буквы.",
+          "feedback": "Правильная форма — k."
+        },
+        "A02": {
+          "instruction": "Выбери заглавную форму средней буквы.",
+          "feedback": "Правильная форма — S."
+        },
+        "A03": {
+          "instruction": "Выбери строчную форму средней буквы.",
+          "feedback": "Правильная форма — a."
+        },
+        "A04": {
+          "instruction": "Выбери заглавную форму средней буквы.",
+          "feedback": "Правильная форма — X."
+        },
+        "A05": {
+          "instruction": "Послушай и выбери правильную заглавную букву.",
+          "feedback": "Прозвучала буква E."
+        },
+        "A06": {
+          "instruction": "Послушай и выбери правильную заглавную букву.",
+          "feedback": "Прозвучала буква P."
+        },
+        "A07": {
+          "instruction": "Послушай: 1 = приветствие, 2 = прощание.",
+          "feedback": "Hello: приветствие."
+        },
+        "A08": {
+          "instruction": "Послушай: 1 = приветствие, 2 = прощание.",
+          "feedback": "Goodbye: прощание."
+        },
+        "A09": {
+          "instruction": "Выбери заглавную форму средней буквы.",
+          "feedback": "Правильная форма — A."
+        },
+        "A10": {
+          "instruction": "Выбери строчную форму средней буквы.",
+          "feedback": "Правильная форма — f."
+        },
+        "A11": {
+          "instruction": "Выбери заглавную форму средней буквы.",
+          "feedback": "Правильная форма — H."
+        },
+        "A12": {
+          "instruction": "Выбери строчную форму средней буквы.",
+          "feedback": "Правильная форма — m."
+        },
+        "A13": {
+          "instruction": "Выбери заглавную форму средней буквы.",
+          "feedback": "Правильная форма — O."
+        },
+        "A14": {
+          "instruction": "Выбери строчную форму средней буквы.",
+          "feedback": "Правильная форма — t."
+        },
+        "A15": {
+          "instruction": "Выбери заглавную форму средней буквы.",
+          "feedback": "Правильная форма — V."
+        },
+        "A16": {
+          "instruction": "Выбери строчную форму средней буквы.",
+          "feedback": "Правильная форма — z."
+        },
+        "A17": {
+          "instruction": "Послушай и выбери правильную заглавную букву.",
+          "feedback": "Прозвучала буква A."
+        },
+        "A18": {
+          "instruction": "Послушай и выбери правильную заглавную букву.",
+          "feedback": "Прозвучала буква I."
+        },
+        "A19": {
+          "instruction": "Послушай и выбери правильную заглавную букву.",
+          "feedback": "Прозвучала буква D."
+        },
+        "A20": {
+          "instruction": "Послушай и выбери правильную заглавную букву.",
+          "feedback": "Прозвучала буква O."
+        },
+        "A21": {
+          "instruction": "Послушай: 1 = приветствие, 2 = прощание.",
+          "feedback": "Hi: приветствие."
+        },
+        "A22": {
+          "instruction": "Послушай: 1 = приветствие, 2 = прощание.",
+          "feedback": "Goodbye: прощание."
+        },
+        "A23": {
+          "instruction": "Послушай: 1 = приветствие, 2 = прощание.",
+          "feedback": "Hello: приветствие."
+        },
+        "A24": {
+          "instruction": "Послушай: 1 = приветствие, 2 = прощание.",
+          "feedback": "Goodbye: прощание."
+        }
+      }
+    },
+    "zh-Hans": {
+      "sections": {
+        "0": "今天没有新内容：回忆字母形状、八个字母名称以及问候和告别的含义。",
+        "2": "先凭记忆回答，不翻看以前的课程。练习后分析错误原因。",
+        "4": "视觉题注意字形和大小写；听力题要听音频，不要根据文字或选项位置猜测。",
+        "6": "总成绩不能掩盖某组字母或听力的薄弱点。单独复习薄弱目标。",
+        "7": "不使用提示完成测验。即时成绩不同于日后的记忆保持；本复习并非 CEFR 认证。"
+      },
+      "items": {
+        "P01": {
+          "instruction": "选择中间字母的大写形式。",
+          "feedback": "正确形式是 R。"
+        },
+        "P02": {
+          "instruction": "选择中间字母的小写形式。",
+          "feedback": "正确形式是 g。"
+        },
+        "P03": {
+          "instruction": "听音频，选择正确的大写字母。",
+          "feedback": "听到的是字母 B。"
+        },
+        "P04": {
+          "instruction": "听音频：1 = 问候，2 = 告别。",
+          "feedback": "Hi：问候。"
+        },
+        "P05": {
+          "instruction": "选择中间字母的小写形式。",
+          "feedback": "正确形式是 d。"
+        },
+        "P06": {
+          "instruction": "选择中间字母的大写形式。",
+          "feedback": "正确形式是 N。"
+        },
+        "P07": {
+          "instruction": "选择中间字母的小写形式。",
+          "feedback": "正确形式是 q。"
+        },
+        "P08": {
+          "instruction": "选择中间字母的大写形式。",
+          "feedback": "正确形式是 Y。"
+        },
+        "P09": {
+          "instruction": "听音频，选择正确的大写字母。",
+          "feedback": "听到的是字母 U。"
+        },
+        "P10": {
+          "instruction": "听音频：1 = 问候，2 = 告别。",
+          "feedback": "Goodbye：告别。"
+        },
+        "A01": {
+          "instruction": "选择中间字母的小写形式。",
+          "feedback": "正确形式是 k。"
+        },
+        "A02": {
+          "instruction": "选择中间字母的大写形式。",
+          "feedback": "正确形式是 S。"
+        },
+        "A03": {
+          "instruction": "选择中间字母的小写形式。",
+          "feedback": "正确形式是 a。"
+        },
+        "A04": {
+          "instruction": "选择中间字母的大写形式。",
+          "feedback": "正确形式是 X。"
+        },
+        "A05": {
+          "instruction": "听音频，选择正确的大写字母。",
+          "feedback": "听到的是字母 E。"
+        },
+        "A06": {
+          "instruction": "听音频，选择正确的大写字母。",
+          "feedback": "听到的是字母 P。"
+        },
+        "A07": {
+          "instruction": "听音频：1 = 问候，2 = 告别。",
+          "feedback": "Hello：问候。"
+        },
+        "A08": {
+          "instruction": "听音频：1 = 问候，2 = 告别。",
+          "feedback": "Goodbye：告别。"
+        },
+        "A09": {
+          "instruction": "选择中间字母的大写形式。",
+          "feedback": "正确形式是 A。"
+        },
+        "A10": {
+          "instruction": "选择中间字母的小写形式。",
+          "feedback": "正确形式是 f。"
+        },
+        "A11": {
+          "instruction": "选择中间字母的大写形式。",
+          "feedback": "正确形式是 H。"
+        },
+        "A12": {
+          "instruction": "选择中间字母的小写形式。",
+          "feedback": "正确形式是 m。"
+        },
+        "A13": {
+          "instruction": "选择中间字母的大写形式。",
+          "feedback": "正确形式是 O。"
+        },
+        "A14": {
+          "instruction": "选择中间字母的小写形式。",
+          "feedback": "正确形式是 t。"
+        },
+        "A15": {
+          "instruction": "选择中间字母的大写形式。",
+          "feedback": "正确形式是 V。"
+        },
+        "A16": {
+          "instruction": "选择中间字母的小写形式。",
+          "feedback": "正确形式是 z。"
+        },
+        "A17": {
+          "instruction": "听音频，选择正确的大写字母。",
+          "feedback": "听到的是字母 A。"
+        },
+        "A18": {
+          "instruction": "听音频，选择正确的大写字母。",
+          "feedback": "听到的是字母 I。"
+        },
+        "A19": {
+          "instruction": "听音频，选择正确的大写字母。",
+          "feedback": "听到的是字母 D。"
+        },
+        "A20": {
+          "instruction": "听音频，选择正确的大写字母。",
+          "feedback": "听到的是字母 O。"
+        },
+        "A21": {
+          "instruction": "听音频：1 = 问候，2 = 告别。",
+          "feedback": "Hi：问候。"
+        },
+        "A22": {
+          "instruction": "听音频：1 = 问候，2 = 告别。",
+          "feedback": "Goodbye：告别。"
+        },
+        "A23": {
+          "instruction": "听音频：1 = 问候，2 = 告别。",
+          "feedback": "Hello：问候。"
+        },
+        "A24": {
+          "instruction": "听音频：1 = 问候，2 = 告别。",
+          "feedback": "Goodbye：告别。"
+        }
+      }
+    }
+  }
+}
