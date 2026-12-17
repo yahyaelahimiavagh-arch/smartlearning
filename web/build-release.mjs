@@ -1,4 +1,4 @@
-import {readFileSync,writeFileSync,mkdirSync,readdirSync} from "node:fs";
+import {readFileSync,writeFileSync,mkdirSync,readdirSync,unlinkSync} from "node:fs";
 import {createHash} from "node:crypto";
 import {execFileSync} from "node:child_process";
 import {auditBundles} from "../validators/curriculum-auditor.mjs";
@@ -28,7 +28,7 @@ for(let d=1;d<=7;d++){
  for(const q of [...bundle.practice.items,...bundle.assessment.items])if(q.media_ref!==null){
   const name=q.media_ref.split("/").at(-1),path=dir+q.media_ref;if(!/^c[567][pa][0-9]{2}[.]mp3$/.test(name)||Object.hasOwn(assets,name))throw Error("Unsafe or duplicate media");
   const row=report.clips.find(x=>x.path===path),bytes=raw(path);if(!row||row.bytes!==bytes.length||row.sha256!==hash(bytes)||row.duration_seconds<=0||row.duration_seconds>=4)throw Error("Media verification mismatch: "+path);
-  used.add(path);assets[name]=bytes;
+  used.add(path); // archive verification only: no synthetic media in current delivery
  }
  bundles.push(bundle);
 }
@@ -38,12 +38,12 @@ const projection={course_id:plan.course_id,level:plan.level,lessons:plan.lessons
 const omit=(o,fields)=>Object.fromEntries(Object.entries(o).filter(([k])=>!fields.includes(k)));
 const catalog={schema_version:1,course:{course_id:"en",title:"English",content_version:1,levels:["Pre-A1"]},lessons:bundles.map(b=>omit(b.lesson,["schema_version","title","estimated_minutes"])),objectives:projection.objectives.map(o=>omit(o,["parent_outcome_id","error_codes","assessment_evidence","checkpoint","parent_outcome_ids"]))};
 validateCatalog(catalog);
-assets["bundle.json"]=Buffer.from(JSON.stringify({bundle:bundles[0],bundles,plan:projection,catalog,locales,questionKeys})+"\n");
+assets["bundle.json"]=Buffer.from(JSON.stringify({bundle:bundles[0],bundles,plan:projection,catalog,locales,questionKeys,mediaPolicy:"human-pending"})+"\n");
 const entries=Object.keys(assets).sort(),manifest=entries.map(name=>hash(assets[name])+"\t"+assets[name].length+"\t"+name).join("\n")+"\n";
 const index=read("web/release.template.html").replace("__ASSETS_HASH__",hash(manifest));
 if(entries.length>128||entries.some(n=>assets[n].length>1048576)||entries.reduce((s,n)=>s+assets[n].length,0)>16777216||Buffer.byteLength(index)>262144)throw Error("Release bounds");
 const base=new URL("web/delivery-pilot/",root),dir=new URL("assets/",base),check=process.argv.includes("--check");
-if(!check)mkdirSync(dir,{recursive:true});
+if(!check){mkdirSync(dir,{recursive:true});for(const n of readdirSync(dir))if(/^c[567][pa][0-9]{2}[.]mp3$/.test(n))unlinkSync(new URL(n,dir));}
 for(const [path,content] of Object.entries({"index.html":Buffer.from(index),"assets-manifest.tsv":Buffer.from(manifest),...Object.fromEntries(Object.entries(assets).map(([n,v])=>["assets/"+n,v]))})){
  const file=new URL(path,base);if(check){if(!readFileSync(file).equals(content))throw Error("Generated asset mismatch: "+path)}else writeFileSync(file,content);
 }

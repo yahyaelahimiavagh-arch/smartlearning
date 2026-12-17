@@ -100,7 +100,17 @@
     "focus_listening": "Listening",
     "focus_review": "Review",
     "pilotAiHint": "Optionally practise today's objective with an AI tutor.",
-    "syntheticAudio": "Synthetic learning audio (machine-generated)"
+    "syntheticAudio": "Synthetic learning audio (machine-generated)",
+    "mediaPending": "Human recordings are pending. Reading is available; listening is not assessed yet.",
+    "pendingItem": "This listening item is pending. Skip it; no score is recorded.",
+    "skipMedia": "Skip listening item",
+    "partialPractice": "Available practice finished; listening is pending.",
+    "pendingExam": "The complete test is pending verified human audio. No result or mastery is recorded.",
+    "legacyNotice": "Earlier preview history is preserved separately. This preview has its own memory; old listening evidence is not accepted.",
+    "legacyExport": "Export earlier preview backup",
+    "legacyBackup": "Earlier backup is for safekeeping. Old listening evidence cannot be restored here.",
+    "readyLabel": "Study and test ready",
+    "pendingLabel": "Preview · audio pending"
   },
   "sections": {
     "0": "Today's goal: identify the first seven English letters in uppercase and lowercase, even when their order changes. You do not need to memorise words or pronounce every letter correctly. Today we practise recognising letter shapes.",

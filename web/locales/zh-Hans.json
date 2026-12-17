@@ -100,7 +100,17 @@
     "focus_listening": "听力",
     "focus_review": "复习",
     "pilotAiHint": "可以选择与 AI 导师练习当天的学习目标。",
-    "syntheticAudio": "合成学习音频（机器生成）"
+    "syntheticAudio": "合成学习音频（机器生成）",
+    "mediaPending": "真人录音尚待完成。可以阅读内容，但暂不评估听力。",
+    "pendingItem": "此听力题尚不可用。可跳过，不计分。",
+    "skipMedia": "跳过听力题",
+    "partialPractice": "可用练习已完成；听力尚待录音。",
+    "pendingExam": "完整测验需要经过验证的真人录音，暂不记录成绩或掌握情况。",
+    "legacyNotice": "旧版预览记录单独保留。本版使用独立学习记录；旧听力证据不计入。",
+    "legacyExport": "导出旧版预览备份",
+    "legacyBackup": "旧版备份仅供保存。此处不能恢复旧听力证据。",
+    "readyLabel": "可学习和测验",
+    "pendingLabel": "预览 · 音频待完成"
   },
   "sections": {
     "0": "今日目标：即使字母顺序改变，也能识别英语前七个字母的大写和小写形式。无需背单词，也不要求准确读出所有字母。今天只练习识别字母形状。",
