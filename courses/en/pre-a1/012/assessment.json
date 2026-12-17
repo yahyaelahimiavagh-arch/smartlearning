@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "course_id": "en",
+  "lesson_id": "EN-PREA1-012",
+  "content_version": 1,
+  "assessment_version": 1,
+  "pass_percent": 85,
+  "essential_percent": 85,
+  "items": [
+    {
+      "item_id": "A01",
+      "objective_id": "EN-PREA1-NUMBERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "به ضبط گوش کن و رقم شنیده‌شده را انتخاب کن.",
+      "stimulus": "D12-A01",
+      "choices": [
+        "5",
+        "1",
+        "4"
+      ],
+      "answer": [
+        "4"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن گفتار پس از پاسخ: four",
+      "error_codes": [
+        "number_recall",
+        "sound_confusion"
+      ],
+      "role": "primary",
+      "media_ref": "audio/d12-a01.mp3"
+    },
+    {
+      "item_id": "A02",
+      "objective_id": "EN-PREA1-NUMBERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "به ضبط گوش کن و رقم شنیده‌شده را انتخاب کن.",
+      "stimulus": "D12-A02",
+      "choices": [
+        "5",
+        "2",
+        "3"
+      ],
+      "answer": [
+        "2"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن گفتار پس از پاسخ: two",
+      "error_codes": [
+        "number_recall",
+        "sound_confusion"
+      ],
+      "role": "primary",
+      "media_ref": "audio/d12-a02.mp3"
+    },
+    {
+      "item_id": "A03",
+      "objective_id": "EN-PREA1-NUMBERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "به ضبط گوش کن و رقم شنیده‌شده را انتخاب کن.",
+      "stimulus": "D12-A03",
+      "choices": [
+        "0",
+        "1",
+        "3"
+      ],
+      "answer": [
+        "0"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن گفتار پس از پاسخ: zero",
+      "error_codes": [
+        "number_recall",
+        "sound_confusion"
+      ],
+      "role": "primary",
+      "media_ref": "audio/d12-a03.mp3"
+    },
+    {
+      "item_id": "A04",
+      "objective_id": "EN-PREA1-NUMBERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "به ضبط گوش کن و رقم شنیده‌شده را انتخاب کن.",
+      "stimulus": "D12-A04",
+      "choices": [
+        "0",
+        "2",
+        "5"
+      ],
+      "answer": [
+        "5"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن گفتار پس از پاسخ: five",
+      "error_codes": [
+        "number_recall",
+        "sound_confusion"
+      ],
+      "role": "primary",
+      "media_ref": "audio/d12-a04.mp3"
+    },
+    {
+      "item_id": "A05",
+      "objective_id": "EN-PREA1-NUMBERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "به ضبط گوش کن و رقم شنیده‌شده را انتخاب کن.",
+      "stimulus": "D12-A05",
+      "choices": [
+        "0",
+        "3",
+        "4"
+      ],
+      "answer": [
+        "3"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن گفتار پس از پاسخ: three",
+      "error_codes": [
+        "number_recall",
+        "sound_confusion"
+      ],
+      "role": "primary",
+      "media_ref": "audio/d12-a05.mp3"
+    },
+    {
+      "item_id": "A06",
+      "objective_id": "EN-PREA1-NUMBERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "به ضبط گوش کن و رقم شنیده‌شده را انتخاب کن.",
+      "stimulus": "D12-A06",
+      "choices": [
+        "1",
+        "2",
+        "4"
+      ],
+      "answer": [
+        "1"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن گفتار پس از پاسخ: one",
+      "error_codes": [
+        "number_recall",
+        "sound_confusion"
+      ],
+      "role": "primary",
+      "media_ref": "audio/d12-a06.mp3"
+    },
+    {
+      "item_id": "A07",
+      "objective_id": "EN-PREA1-GREETING-L",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+      "stimulus": "D12-A07",
+      "choices": [
+        "2",
+        "1"
+      ],
+      "answer": [
+        "2"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن گفتار پس از پاسخ: A: Goodbye! B: Goodbye!",
+      "error_codes": [
+        "meaning_recall",
+        "sound_confusion"
+      ],
+      "role": "review",
+      "media_ref": "audio/d12-a07.mp3"
+    },
+    {
+      "item_id": "A08",
+      "objective_id": "EN-PREA1-NAME-L",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "گوش کن و نام را انتخاب کن.",
+      "stimulus": "D12-A08",
+      "choices": [
+        "Mia",
+        "Ada",
+        "Ben"
+      ],
+      "answer": [
+        "Ben"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن گفتار پس از پاسخ: A: What's your name? B: My name is Ben.",
+      "error_codes": [
+        "meaning_recall",
+        "detail_recognition"
+      ],
+      "role": "review",
+      "media_ref": "audio/d12-a08.mp3"
+    }
+  ]
+}
