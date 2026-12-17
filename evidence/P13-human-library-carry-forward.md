@@ -1,0 +1,3 @@
+# P13 original human library carry-forward
+
+Source afd3b3dd580d9a2c369efdc11ba4adc23171b2e9 (prior D014 intake). All 12 original Ogg blobs copied unchanged by Git object identity from the prior branch. Actual base64 bytes checked for OggS signature, exact catalog byte length and SHA-256 on both batches; 12/12 match. Standard abc SHA-256 vector checked. Catalog, credits, original intake reports and tools retained unchanged. 8 letter names, 3 isolated greeting words, 1 full alphabet. No newly listened-to samples, independent pronunciation verification, rights sign-off, partition assignments, derived clips or learner delivery. No isolated greeting is assumed to be a genuine two-person dialogue. No audio score unlocked. Existing public preview unaffected.
