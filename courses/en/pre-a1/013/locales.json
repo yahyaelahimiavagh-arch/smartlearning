@@ -11,55 +11,55 @@
       },
       "items": {
         "P01": {
-          "instruction": "Listen to the recording and choose the digit you hear.",
+          "instruction": "Listen to the recording and choose the number you hear.",
           "feedback": "Transcript after answering: six"
         },
         "P02": {
-          "instruction": "Listen to the recording and choose the digit you hear.",
+          "instruction": "Listen to the recording and choose the number you hear.",
           "feedback": "Transcript after answering: nine"
         },
         "P03": {
-          "instruction": "Listen to the recording and choose the digit you hear.",
+          "instruction": "Listen to the recording and choose the number you hear.",
           "feedback": "Transcript after answering: seven"
         },
         "P04": {
-          "instruction": "Listen to the recording and choose the digit you hear.",
+          "instruction": "Listen to the recording and choose the number you hear.",
           "feedback": "Transcript after answering: ten"
         },
         "P05": {
-          "instruction": "Listen to the recording and choose the digit you hear.",
+          "instruction": "Listen to the recording and choose the number you hear.",
           "feedback": "Transcript after answering: eight"
         },
         "A01": {
-          "instruction": "Listen to the recording and choose the digit you hear.",
+          "instruction": "Listen to the recording and choose the number you hear.",
           "feedback": "Transcript after answering: eight"
         },
         "A02": {
-          "instruction": "Listen to the recording and choose the digit you hear.",
+          "instruction": "Listen to the recording and choose the number you hear.",
           "feedback": "Transcript after answering: ten"
         },
         "A03": {
-          "instruction": "Listen to the recording and choose the digit you hear.",
+          "instruction": "Listen to the recording and choose the number you hear.",
           "feedback": "Transcript after answering: six"
         },
         "A04": {
-          "instruction": "Listen to the recording and choose the digit you hear.",
+          "instruction": "Listen to the recording and choose the number you hear.",
           "feedback": "Transcript after answering: nine"
         },
         "A05": {
-          "instruction": "Listen to the recording and choose the digit you hear.",
+          "instruction": "Listen to the recording and choose the number you hear.",
           "feedback": "Transcript after answering: seven"
         },
         "P06": {
-          "instruction": "Listen to the recording and choose the digit you hear.",
+          "instruction": "Listen to the recording and choose the number you hear.",
           "feedback": "Transcript after answering: two"
         },
         "A06": {
-          "instruction": "Listen to the recording and choose the digit you hear.",
+          "instruction": "Listen to the recording and choose the number you hear.",
           "feedback": "Transcript after answering: five"
         },
         "A07": {
-          "instruction": "Listen to the recording and choose the digit you hear.",
+          "instruction": "Listen to the recording and choose the number you hear.",
           "feedback": "Transcript after answering: zero"
         }
       }
@@ -73,55 +73,55 @@
       },
       "items": {
         "P01": {
-          "instruction": "Kaydı dinle ve duyduğun rakamı seç.",
+          "instruction": "Kaydı dinle ve duyduğun sayıyı seç.",
           "feedback": "Yanıttan sonra kayıt metni: six"
         },
         "P02": {
-          "instruction": "Kaydı dinle ve duyduğun rakamı seç.",
+          "instruction": "Kaydı dinle ve duyduğun sayıyı seç.",
           "feedback": "Yanıttan sonra kayıt metni: nine"
         },
         "P03": {
-          "instruction": "Kaydı dinle ve duyduğun rakamı seç.",
+          "instruction": "Kaydı dinle ve duyduğun sayıyı seç.",
           "feedback": "Yanıttan sonra kayıt metni: seven"
         },
         "P04": {
-          "instruction": "Kaydı dinle ve duyduğun rakamı seç.",
+          "instruction": "Kaydı dinle ve duyduğun sayıyı seç.",
           "feedback": "Yanıttan sonra kayıt metni: ten"
         },
         "P05": {
-          "instruction": "Kaydı dinle ve duyduğun rakamı seç.",
+          "instruction": "Kaydı dinle ve duyduğun sayıyı seç.",
           "feedback": "Yanıttan sonra kayıt metni: eight"
         },
         "A01": {
-          "instruction": "Kaydı dinle ve duyduğun rakamı seç.",
+          "instruction": "Kaydı dinle ve duyduğun sayıyı seç.",
           "feedback": "Yanıttan sonra kayıt metni: eight"
         },
         "A02": {
-          "instruction": "Kaydı dinle ve duyduğun rakamı seç.",
+          "instruction": "Kaydı dinle ve duyduğun sayıyı seç.",
           "feedback": "Yanıttan sonra kayıt metni: ten"
         },
         "A03": {
-          "instruction": "Kaydı dinle ve duyduğun rakamı seç.",
+          "instruction": "Kaydı dinle ve duyduğun sayıyı seç.",
           "feedback": "Yanıttan sonra kayıt metni: six"
         },
         "A04": {
-          "instruction": "Kaydı dinle ve duyduğun rakamı seç.",
+          "instruction": "Kaydı dinle ve duyduğun sayıyı seç.",
           "feedback": "Yanıttan sonra kayıt metni: nine"
         },
         "A05": {
-          "instruction": "Kaydı dinle ve duyduğun rakamı seç.",
+          "instruction": "Kaydı dinle ve duyduğun sayıyı seç.",
           "feedback": "Yanıttan sonra kayıt metni: seven"
         },
         "P06": {
-          "instruction": "Kaydı dinle ve duyduğun rakamı seç.",
+          "instruction": "Kaydı dinle ve duyduğun sayıyı seç.",
           "feedback": "Yanıttan sonra kayıt metni: two"
         },
         "A06": {
-          "instruction": "Kaydı dinle ve duyduğun rakamı seç.",
+          "instruction": "Kaydı dinle ve duyduğun sayıyı seç.",
           "feedback": "Yanıttan sonra kayıt metni: five"
         },
         "A07": {
-          "instruction": "Kaydı dinle ve duyduğun rakamı seç.",
+          "instruction": "Kaydı dinle ve duyduğun sayıyı seç.",
           "feedback": "Yanıttan sonra kayıt metni: zero"
         }
       }
@@ -197,55 +197,55 @@
       },
       "items": {
         "P01": {
-          "instruction": "听录音，选择你听到的数字。",
+          "instruction": "听录音，选择你听到的数。",
           "feedback": "回答后显示录音文本：six"
         },
         "P02": {
-          "instruction": "听录音，选择你听到的数字。",
+          "instruction": "听录音，选择你听到的数。",
           "feedback": "回答后显示录音文本：nine"
         },
         "P03": {
-          "instruction": "听录音，选择你听到的数字。",
+          "instruction": "听录音，选择你听到的数。",
           "feedback": "回答后显示录音文本：seven"
         },
         "P04": {
-          "instruction": "听录音，选择你听到的数字。",
+          "instruction": "听录音，选择你听到的数。",
           "feedback": "回答后显示录音文本：ten"
         },
         "P05": {
-          "instruction": "听录音，选择你听到的数字。",
+          "instruction": "听录音，选择你听到的数。",
           "feedback": "回答后显示录音文本：eight"
         },
         "A01": {
-          "instruction": "听录音，选择你听到的数字。",
+          "instruction": "听录音，选择你听到的数。",
           "feedback": "回答后显示录音文本：eight"
         },
         "A02": {
-          "instruction": "听录音，选择你听到的数字。",
+          "instruction": "听录音，选择你听到的数。",
           "feedback": "回答后显示录音文本：ten"
         },
         "A03": {
-          "instruction": "听录音，选择你听到的数字。",
+          "instruction": "听录音，选择你听到的数。",
           "feedback": "回答后显示录音文本：six"
         },
         "A04": {
-          "instruction": "听录音，选择你听到的数字。",
+          "instruction": "听录音，选择你听到的数。",
           "feedback": "回答后显示录音文本：nine"
         },
         "A05": {
-          "instruction": "听录音，选择你听到的数字。",
+          "instruction": "听录音，选择你听到的数。",
           "feedback": "回答后显示录音文本：seven"
         },
         "P06": {
-          "instruction": "听录音，选择你听到的数字。",
+          "instruction": "听录音，选择你听到的数。",
           "feedback": "回答后显示录音文本：two"
         },
         "A06": {
-          "instruction": "听录音，选择你听到的数字。",
+          "instruction": "听录音，选择你听到的数。",
           "feedback": "回答后显示录音文本：five"
         },
         "A07": {
-          "instruction": "听录音，选择你听到的数字。",
+          "instruction": "听录音，选择你听到的数。",
           "feedback": "回答后显示录音文本：zero"
         }
       }

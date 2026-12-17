@@ -12,7 +12,7 @@
       "objective_id": "EN-PREA1-NUMBERS-2",
       "objective_version": 1,
       "type": "choice",
-      "instruction": "به ضبط گوش کن و رقم شنیده‌شده را انتخاب کن.",
+      "instruction": "به ضبط گوش کن و عدد شنیده‌شده را انتخاب کن.",
       "stimulus": "D13-A01",
       "choices": [
         "9",
@@ -37,7 +37,7 @@
       "objective_id": "EN-PREA1-NUMBERS-2",
       "objective_version": 1,
       "type": "choice",
-      "instruction": "به ضبط گوش کن و رقم شنیده‌شده را انتخاب کن.",
+      "instruction": "به ضبط گوش کن و عدد شنیده‌شده را انتخاب کن.",
       "stimulus": "D13-A02",
       "choices": [
         "8",
@@ -62,7 +62,7 @@
       "objective_id": "EN-PREA1-NUMBERS-2",
       "objective_version": 1,
       "type": "choice",
-      "instruction": "به ضبط گوش کن و رقم شنیده‌شده را انتخاب کن.",
+      "instruction": "به ضبط گوش کن و عدد شنیده‌شده را انتخاب کن.",
       "stimulus": "D13-A03",
       "choices": [
         "6",
@@ -87,7 +87,7 @@
       "objective_id": "EN-PREA1-NUMBERS-2",
       "objective_version": 1,
       "type": "choice",
-      "instruction": "به ضبط گوش کن و رقم شنیده‌شده را انتخاب کن.",
+      "instruction": "به ضبط گوش کن و عدد شنیده‌شده را انتخاب کن.",
       "stimulus": "D13-A04",
       "choices": [
         "10",
@@ -112,7 +112,7 @@
       "objective_id": "EN-PREA1-NUMBERS-2",
       "objective_version": 1,
       "type": "choice",
-      "instruction": "به ضبط گوش کن و رقم شنیده‌شده را انتخاب کن.",
+      "instruction": "به ضبط گوش کن و عدد شنیده‌شده را انتخاب کن.",
       "stimulus": "D13-A05",
       "choices": [
         "10",
@@ -137,7 +137,7 @@
       "objective_id": "EN-PREA1-NUMBERS-1",
       "objective_version": 1,
       "type": "choice",
-      "instruction": "به ضبط گوش کن و رقم شنیده‌شده را انتخاب کن.",
+      "instruction": "به ضبط گوش کن و عدد شنیده‌شده را انتخاب کن.",
       "stimulus": "D13-A06",
       "choices": [
         "5",
@@ -162,7 +162,7 @@
       "objective_id": "EN-PREA1-NUMBERS-1",
       "objective_version": 1,
       "type": "choice",
-      "instruction": "به ضبط گوش کن و رقم شنیده‌شده را انتخاب کن.",
+      "instruction": "به ضبط گوش کن و عدد شنیده‌شده را انتخاب کن.",
       "stimulus": "D13-A07",
       "choices": [
         "2",
