@@ -114,7 +114,9 @@
     "previousLesson": "上一课",
     "nextLesson": "下一课",
     "availableLessons": "计划 {total} 课，已有 {n} 课可预览",
-    "resumeHint": "继续上次打开的课程；测验进度不变。"
+    "resumeHint": "继续上次打开的课程；测验进度不变。",
+    "yourAnswer": "你的答案",
+    "correctAnswer": "正确答案"
   },
   "sections": {
     "0": "今日目标：即使字母顺序改变，也能识别英语前七个字母的大写和小写形式。无需背单词，也不要求准确读出所有字母。今天只练习识别字母形状。",

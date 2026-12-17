@@ -114,7 +114,9 @@
     "previousLesson": "درس قبلی",
     "nextLesson": "درس بعدی",
     "availableLessons": "{n} درس در پیش‌نمایش از {total} درس برنامه‌ریزی‌شده",
-    "resumeHint": "از آخرین درس بازشده ادامه می‌دهی؛ پیشرفت آزمون تغییر نمی‌کند."
+    "resumeHint": "از آخرین درس بازشده ادامه می‌دهی؛ پیشرفت آزمون تغییر نمی‌کند.",
+    "yourAnswer": "پاسخ شما",
+    "correctAnswer": "پاسخ صحیح"
   },
   "sections": null,
   "questions": {
