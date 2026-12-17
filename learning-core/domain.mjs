@@ -48,7 +48,7 @@ export function validateProgress(p,catalog){
  record(p,["schema_version","attempts","mastery","reviews","preferences"],"progress");
  if(p.schema_version!==SCHEMA_VERSION)fail("Unsupported progress schema");
  record(p.preferences,["instruction_locale"],"preferences");
- if(typeof p.preferences.instruction_locale!=="string"||! /^[a-z]{2,3}(-[A-Z]{2})?$/.test(p.preferences.instruction_locale))fail("Invalid locale");
+ if(typeof p.preferences.instruction_locale!=="string"||! /^[a-z]{2,3}(-[A-Z][a-z]{3})?(-[A-Z]{2})?$/.test(p.preferences.instruction_locale))fail("Invalid locale");
  array(p.attempts);array(p.mastery);array(p.reviews);
  unique(p.attempts,a=>a.attempt_id);unique(p.mastery,m=>key(m.course_id,m.objective_id,m.objective_version));unique(p.reviews,r=>key(r.course_id,r.objective_id,r.objective_version));
  const attempts=new Map();
