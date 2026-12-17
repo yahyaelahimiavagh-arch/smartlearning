@@ -1,0 +1,1418 @@
+{
+  "schema_version": 1,
+  "status": "recording_brief_only",
+  "source_release": "b27573d7bec8820546a02d86baf121ea04f0f0b5",
+  "requirements": {
+    "capture": "Record each listed take independently with natural clear English; two human speakers for A/B conversations; do not read A/B labels aloud; preserve exact words; record each take separately; no TTS.",
+    "separation": "No shared recording identity or source take across practice and assessment; re-encoding does not establish independence. Prefer distinct speaker groups and assess repeated within-partition takes.",
+    "format": "Original lossless WAV or original source format, mono preferred, retain source file; convert to compact delivery only after review.",
+    "consent": "Obtain documented permission for public redistribution, modification and course use before accepting original recordings. Store non-sensitive provenance and public credit only; keep private consent records outside public repo.",
+    "review": "Human listening check, exact transcript, intelligibility and documented dialect where available; SHA-256 original and derived, rights review, playback and partition checks before approval."
+  },
+  "partitions": {
+    "practice": [
+      {
+        "lesson_id": "EN-PREA1-005",
+        "item_id": "P01",
+        "path": "courses/en/pre-a1/005/audio/c5p01.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "A",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-005",
+        "item_id": "P02",
+        "path": "courses/en/pre-a1/005/audio/c5p02.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "E",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-005",
+        "item_id": "P03",
+        "path": "courses/en/pre-a1/005/audio/c5p03.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "I",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-005",
+        "item_id": "P04",
+        "path": "courses/en/pre-a1/005/audio/c5p04.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "O",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-005",
+        "item_id": "P05",
+        "path": "courses/en/pre-a1/005/audio/c5p05.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "U",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-005",
+        "item_id": "P06",
+        "path": "courses/en/pre-a1/005/audio/c5p06.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "B",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-005",
+        "item_id": "P07",
+        "path": "courses/en/pre-a1/005/audio/c5p07.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "D",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-005",
+        "item_id": "P08",
+        "path": "courses/en/pre-a1/005/audio/c5p08.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "P",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-006",
+        "item_id": "P01",
+        "path": "courses/en/pre-a1/006/audio/c6p01.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "A: Hello! B: Hi!",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-006",
+        "item_id": "P02",
+        "path": "courses/en/pre-a1/006/audio/c6p02.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "A: Goodbye! B: Goodbye!",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-006",
+        "item_id": "P03",
+        "path": "courses/en/pre-a1/006/audio/c6p03.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "A: Hi! B: Hello!",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-006",
+        "item_id": "P04",
+        "path": "courses/en/pre-a1/006/audio/c6p04.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "A: Hi! B: Hello!",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-006",
+        "item_id": "P05",
+        "path": "courses/en/pre-a1/006/audio/c6p05.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "A: Goodbye! B: Goodbye!",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-006",
+        "item_id": "P06",
+        "path": "courses/en/pre-a1/006/audio/c6p06.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "A: Hello! B: Hi!",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-006",
+        "item_id": "P07",
+        "path": "courses/en/pre-a1/006/audio/c6p07.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "B",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-006",
+        "item_id": "P08",
+        "path": "courses/en/pre-a1/006/audio/c6p08.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "E",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-007",
+        "item_id": "P03",
+        "path": "courses/en/pre-a1/007/audio/c7p03.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "B",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-007",
+        "item_id": "P04",
+        "path": "courses/en/pre-a1/007/audio/c7p04.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "A: Hi! B: Hello!",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-007",
+        "item_id": "P09",
+        "path": "courses/en/pre-a1/007/audio/c7p09.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "U",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-007",
+        "item_id": "P10",
+        "path": "courses/en/pre-a1/007/audio/c7p10.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "A: Goodbye! B: Goodbye!",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-008",
+        "item_id": "P04",
+        "path": "courses/en/pre-a1/008/audio/d8-p04.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "A: Hello! B: Hi!",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-009",
+        "item_id": "P01",
+        "path": "courses/en/pre-a1/009/audio/d9-p01.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "A: What's your name? B: My name is Ada.",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-009",
+        "item_id": "P02",
+        "path": "courses/en/pre-a1/009/audio/d9-p02.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "A: What's your name? B: My name is Ben.",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-009",
+        "item_id": "P03",
+        "path": "courses/en/pre-a1/009/audio/d9-p03.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "A: What's your name? B: My name is Mia.",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-009",
+        "item_id": "P04",
+        "path": "courses/en/pre-a1/009/audio/d9-p04.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "A: What's your name? B: My name is Leo.",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-009",
+        "item_id": "P05",
+        "path": "courses/en/pre-a1/009/audio/d9-p05.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "A: Goodbye! B: Goodbye!",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-011",
+        "item_id": "P05",
+        "path": "courses/en/pre-a1/011/audio/d11-p05.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "B",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-012",
+        "item_id": "P01",
+        "path": "courses/en/pre-a1/012/audio/d12-p01.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "zero",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-012",
+        "item_id": "P02",
+        "path": "courses/en/pre-a1/012/audio/d12-p02.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "three",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-012",
+        "item_id": "P03",
+        "path": "courses/en/pre-a1/012/audio/d12-p03.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "one",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-012",
+        "item_id": "P04",
+        "path": "courses/en/pre-a1/012/audio/d12-p04.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "five",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-012",
+        "item_id": "P05",
+        "path": "courses/en/pre-a1/012/audio/d12-p05.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "two",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-012",
+        "item_id": "P06",
+        "path": "courses/en/pre-a1/012/audio/d12-p06.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "four",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-012",
+        "item_id": "P07",
+        "path": "courses/en/pre-a1/012/audio/d12-p07.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "A: Hi! B: Hello!",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-013",
+        "item_id": "P01",
+        "path": "courses/en/pre-a1/013/audio/d13-p01.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "six",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-013",
+        "item_id": "P02",
+        "path": "courses/en/pre-a1/013/audio/d13-p02.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "nine",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-013",
+        "item_id": "P03",
+        "path": "courses/en/pre-a1/013/audio/d13-p03.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "seven",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-013",
+        "item_id": "P04",
+        "path": "courses/en/pre-a1/013/audio/d13-p04.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "ten",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-013",
+        "item_id": "P05",
+        "path": "courses/en/pre-a1/013/audio/d13-p05.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "eight",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-013",
+        "item_id": "P06",
+        "path": "courses/en/pre-a1/013/audio/d13-p06.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "two",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-014",
+        "item_id": "P01",
+        "path": "courses/en/pre-a1/014/audio/d14-p01.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "A: Hi! B: Hello!",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-014",
+        "item_id": "P03",
+        "path": "courses/en/pre-a1/014/audio/d14-p03.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "eight",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-014",
+        "item_id": "P05",
+        "path": "courses/en/pre-a1/014/audio/d14-p05.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "two",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-014",
+        "item_id": "P06",
+        "path": "courses/en/pre-a1/014/audio/d14-p06.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "six",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-016",
+        "item_id": "P01",
+        "path": "courses/en/pre-a1/016/audio/d16-p01.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "A: Where are you from? B: I'm from Canada.",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-016",
+        "item_id": "P02",
+        "path": "courses/en/pre-a1/016/audio/d16-p02.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "A: Where are you from? B: I'm from Japan.",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-016",
+        "item_id": "P03",
+        "path": "courses/en/pre-a1/016/audio/d16-p03.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "A: Where are you from? B: I'm from Italy.",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-016",
+        "item_id": "P04",
+        "path": "courses/en/pre-a1/016/audio/d16-p04.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "A: What's your name? B: My name is Ada.",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-016",
+        "item_id": "P05",
+        "path": "courses/en/pre-a1/016/audio/d16-p05.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "A: Hi! B: Hello!",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-020",
+        "item_id": "P02",
+        "path": "courses/en/pre-a1/020/audio/d20-p02.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "A: Hello! B: Hi!",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-020",
+        "item_id": "P04",
+        "path": "courses/en/pre-a1/020/audio/d20-p04.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "three",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-020",
+        "item_id": "P06",
+        "path": "courses/en/pre-a1/020/audio/d20-p06.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "A: Where are you from? B: I'm from Japan.",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      }
+    ],
+    "assessment": [
+      {
+        "lesson_id": "EN-PREA1-005",
+        "item_id": "A01",
+        "path": "courses/en/pre-a1/005/audio/c5a01.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "P",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-005",
+        "item_id": "A02",
+        "path": "courses/en/pre-a1/005/audio/c5a02.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "U",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-005",
+        "item_id": "A03",
+        "path": "courses/en/pre-a1/005/audio/c5a03.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "B",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-005",
+        "item_id": "A04",
+        "path": "courses/en/pre-a1/005/audio/c5a04.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "I",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-005",
+        "item_id": "A05",
+        "path": "courses/en/pre-a1/005/audio/c5a05.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "D",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-005",
+        "item_id": "A06",
+        "path": "courses/en/pre-a1/005/audio/c5a06.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "E",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-005",
+        "item_id": "A07",
+        "path": "courses/en/pre-a1/005/audio/c5a07.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "O",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-005",
+        "item_id": "A08",
+        "path": "courses/en/pre-a1/005/audio/c5a08.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "A",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-005",
+        "item_id": "A09",
+        "path": "courses/en/pre-a1/005/audio/c5a09.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "D",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-005",
+        "item_id": "A10",
+        "path": "courses/en/pre-a1/005/audio/c5a10.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "P",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-005",
+        "item_id": "A11",
+        "path": "courses/en/pre-a1/005/audio/c5a11.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "E",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-005",
+        "item_id": "A12",
+        "path": "courses/en/pre-a1/005/audio/c5a12.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "I",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-006",
+        "item_id": "A01",
+        "path": "courses/en/pre-a1/006/audio/c6a01.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "A: Goodbye! B: Goodbye!",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-006",
+        "item_id": "A02",
+        "path": "courses/en/pre-a1/006/audio/c6a02.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "A: Hi! B: Hello!",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-006",
+        "item_id": "A03",
+        "path": "courses/en/pre-a1/006/audio/c6a03.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "A: Hello! B: Hi!",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-006",
+        "item_id": "A04",
+        "path": "courses/en/pre-a1/006/audio/c6a04.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "A: Goodbye! B: Goodbye!",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-006",
+        "item_id": "A05",
+        "path": "courses/en/pre-a1/006/audio/c6a05.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "A: Hello! B: Hi!",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-006",
+        "item_id": "A06",
+        "path": "courses/en/pre-a1/006/audio/c6a06.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "A: Hi! B: Hello!",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-006",
+        "item_id": "A07",
+        "path": "courses/en/pre-a1/006/audio/c6a07.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "A: Goodbye! B: Goodbye!",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-006",
+        "item_id": "A08",
+        "path": "courses/en/pre-a1/006/audio/c6a08.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "A: Hi! B: Hello!",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-006",
+        "item_id": "A09",
+        "path": "courses/en/pre-a1/006/audio/c6a09.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "A: Hello! B: Hi!",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-006",
+        "item_id": "A10",
+        "path": "courses/en/pre-a1/006/audio/c6a10.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "A: Goodbye! B: Goodbye!",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-006",
+        "item_id": "A11",
+        "path": "courses/en/pre-a1/006/audio/c6a11.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "P",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-006",
+        "item_id": "A12",
+        "path": "courses/en/pre-a1/006/audio/c6a12.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "D",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-006",
+        "item_id": "A13",
+        "path": "courses/en/pre-a1/006/audio/c6a13.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "I",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-006",
+        "item_id": "A14",
+        "path": "courses/en/pre-a1/006/audio/c6a14.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "U",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-007",
+        "item_id": "A05",
+        "path": "courses/en/pre-a1/007/audio/c7a05.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "E",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-007",
+        "item_id": "A06",
+        "path": "courses/en/pre-a1/007/audio/c7a06.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "P",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-007",
+        "item_id": "A07",
+        "path": "courses/en/pre-a1/007/audio/c7a07.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "A: Hello! B: Hi!",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-007",
+        "item_id": "A08",
+        "path": "courses/en/pre-a1/007/audio/c7a08.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "A: Goodbye! B: Goodbye!",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-007",
+        "item_id": "A17",
+        "path": "courses/en/pre-a1/007/audio/c7a17.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "A",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-007",
+        "item_id": "A18",
+        "path": "courses/en/pre-a1/007/audio/c7a18.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "I",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-007",
+        "item_id": "A19",
+        "path": "courses/en/pre-a1/007/audio/c7a19.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "D",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-007",
+        "item_id": "A20",
+        "path": "courses/en/pre-a1/007/audio/c7a20.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "O",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-007",
+        "item_id": "A21",
+        "path": "courses/en/pre-a1/007/audio/c7a21.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "A: Hi! B: Hello!",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-007",
+        "item_id": "A22",
+        "path": "courses/en/pre-a1/007/audio/c7a22.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "A: Goodbye! B: Goodbye!",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-007",
+        "item_id": "A23",
+        "path": "courses/en/pre-a1/007/audio/c7a23.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "A: Hello! B: Hi!",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-007",
+        "item_id": "A24",
+        "path": "courses/en/pre-a1/007/audio/c7a24.mp3",
+        "legacy_synthetic_archive": true,
+        "transcript": "A: Goodbye! B: Goodbye!",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-008",
+        "item_id": "A05",
+        "path": "courses/en/pre-a1/008/audio/d8-a05.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "A: Goodbye! B: Goodbye!",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-009",
+        "item_id": "A01",
+        "path": "courses/en/pre-a1/009/audio/d9-a01.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "A: What's your name? B: My name is Eva.",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-009",
+        "item_id": "A02",
+        "path": "courses/en/pre-a1/009/audio/d9-a02.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "A: What's your name? B: My name is Sam.",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-009",
+        "item_id": "A03",
+        "path": "courses/en/pre-a1/009/audio/d9-a03.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "A: What's your name? B: My name is Nina.",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-009",
+        "item_id": "A04",
+        "path": "courses/en/pre-a1/009/audio/d9-a04.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "A: What's your name? B: My name is Tom.",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-009",
+        "item_id": "A05",
+        "path": "courses/en/pre-a1/009/audio/d9-a05.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "A: What's your name? B: My name is Lina.",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-009",
+        "item_id": "A06",
+        "path": "courses/en/pre-a1/009/audio/d9-a06.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "A: What's your name? B: My name is Omar.",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-009",
+        "item_id": "A07",
+        "path": "courses/en/pre-a1/009/audio/d9-a07.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "A: Hi! B: Hello!",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-010",
+        "item_id": "A05",
+        "path": "courses/en/pre-a1/010/audio/d10-a05.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "A: What's your name? B: My name is Omar.",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-011",
+        "item_id": "A06",
+        "path": "courses/en/pre-a1/011/audio/d11-a06.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "I",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-012",
+        "item_id": "A01",
+        "path": "courses/en/pre-a1/012/audio/d12-a01.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "four",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-012",
+        "item_id": "A02",
+        "path": "courses/en/pre-a1/012/audio/d12-a02.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "two",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-012",
+        "item_id": "A03",
+        "path": "courses/en/pre-a1/012/audio/d12-a03.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "zero",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-012",
+        "item_id": "A04",
+        "path": "courses/en/pre-a1/012/audio/d12-a04.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "five",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-012",
+        "item_id": "A05",
+        "path": "courses/en/pre-a1/012/audio/d12-a05.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "three",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-012",
+        "item_id": "A06",
+        "path": "courses/en/pre-a1/012/audio/d12-a06.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "one",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-012",
+        "item_id": "A07",
+        "path": "courses/en/pre-a1/012/audio/d12-a07.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "A: Goodbye! B: Goodbye!",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-012",
+        "item_id": "A08",
+        "path": "courses/en/pre-a1/012/audio/d12-a08.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "A: What's your name? B: My name is Ben.",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-013",
+        "item_id": "A01",
+        "path": "courses/en/pre-a1/013/audio/d13-a01.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "eight",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-013",
+        "item_id": "A02",
+        "path": "courses/en/pre-a1/013/audio/d13-a02.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "ten",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-013",
+        "item_id": "A03",
+        "path": "courses/en/pre-a1/013/audio/d13-a03.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "six",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-013",
+        "item_id": "A04",
+        "path": "courses/en/pre-a1/013/audio/d13-a04.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "nine",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-013",
+        "item_id": "A05",
+        "path": "courses/en/pre-a1/013/audio/d13-a05.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "seven",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-013",
+        "item_id": "A06",
+        "path": "courses/en/pre-a1/013/audio/d13-a06.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "five",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-013",
+        "item_id": "A07",
+        "path": "courses/en/pre-a1/013/audio/d13-a07.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "zero",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-014",
+        "item_id": "A01",
+        "path": "courses/en/pre-a1/014/audio/d14-a01.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "A: Goodbye! B: Goodbye!",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-014",
+        "item_id": "A04",
+        "path": "courses/en/pre-a1/014/audio/d14-a04.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "four",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-014",
+        "item_id": "A05",
+        "path": "courses/en/pre-a1/014/audio/d14-a05.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "nine",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-014",
+        "item_id": "A06",
+        "path": "courses/en/pre-a1/014/audio/d14-a06.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "A: Hi! B: Hello!",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-014",
+        "item_id": "A08",
+        "path": "courses/en/pre-a1/014/audio/d14-a08.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "A: What's your name? B: My name is Mia.",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-014",
+        "item_id": "A11",
+        "path": "courses/en/pre-a1/014/audio/d14-a11.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "one",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-014",
+        "item_id": "A12",
+        "path": "courses/en/pre-a1/014/audio/d14-a12.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "ten",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-016",
+        "item_id": "A01",
+        "path": "courses/en/pre-a1/016/audio/d16-a01.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "A: Where are you from? B: I'm from Japan.",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-016",
+        "item_id": "A02",
+        "path": "courses/en/pre-a1/016/audio/d16-a02.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "A: Where are you from? B: I'm from Italy.",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-016",
+        "item_id": "A03",
+        "path": "courses/en/pre-a1/016/audio/d16-a03.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "A: Where are you from? B: I'm from Canada.",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-016",
+        "item_id": "A04",
+        "path": "courses/en/pre-a1/016/audio/d16-a04.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "A: Where are you from? B: I'm from Italy.",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-016",
+        "item_id": "A05",
+        "path": "courses/en/pre-a1/016/audio/d16-a05.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "A: Where are you from? B: I'm from Japan.",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-016",
+        "item_id": "A06",
+        "path": "courses/en/pre-a1/016/audio/d16-a06.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "A: Where are you from? B: I'm from Canada.",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-016",
+        "item_id": "A07",
+        "path": "courses/en/pre-a1/016/audio/d16-a07.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "A: What's your name? B: My name is Mia.",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-016",
+        "item_id": "A08",
+        "path": "courses/en/pre-a1/016/audio/d16-a08.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "A: Goodbye! B: Goodbye!",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-017",
+        "item_id": "A07",
+        "path": "courses/en/pre-a1/017/audio/d17-a07.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "A: Where are you from? B: I'm from Italy.",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-020",
+        "item_id": "A02",
+        "path": "courses/en/pre-a1/020/audio/d20-a02.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "O",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-020",
+        "item_id": "A04",
+        "path": "courses/en/pre-a1/020/audio/d20-a04.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "A: What's your name? B: My name is Mia.",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-020",
+        "item_id": "A05",
+        "path": "courses/en/pre-a1/020/audio/d20-a05.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "eight",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-020",
+        "item_id": "A13",
+        "path": "courses/en/pre-a1/020/audio/d20-a13.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "P",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-020",
+        "item_id": "A14",
+        "path": "courses/en/pre-a1/020/audio/d20-a14.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "A: Goodbye! B: Goodbye!",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-020",
+        "item_id": "A16",
+        "path": "courses/en/pre-a1/020/audio/d20-a16.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "A: What's your name? B: My name is Ben.",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-020",
+        "item_id": "A19",
+        "path": "courses/en/pre-a1/020/audio/d20-a19.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "zero",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-020",
+        "item_id": "A20",
+        "path": "courses/en/pre-a1/020/audio/d20-a20.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "seven",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      },
+      {
+        "lesson_id": "EN-PREA1-020",
+        "item_id": "A22",
+        "path": "courses/en/pre-a1/020/audio/d20-a22.mp3",
+        "legacy_synthetic_archive": false,
+        "transcript": "A: Where are you from? B: I'm from Italy.",
+        "recording_id": null,
+        "source_id": null,
+        "status": "unassigned"
+      }
+    ]
+  }
+}

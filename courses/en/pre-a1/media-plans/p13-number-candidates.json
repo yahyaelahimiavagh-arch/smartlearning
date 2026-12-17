@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "status": "candidate_metadata_only_no_download_no_assignment",
+  "verified_date": "2026-12-17",
+  "source": "Wikimedia Commons / Lingua Libre",
+  "records": [
+    {
+      "id": "ll-one-andrevitorkerr",
+      "transcript": "one",
+      "creator": "Andre Vitor Kerr Lima",
+      "license": "CC0-1.0",
+      "source_revision": "https://commons.wikimedia.org/w/index.php?title=File:LL-Q1860_(eng)-Andre_Vitor_Kerr_Lima_(Andrevitorkerr)-one.wav&oldid=1280832919",
+      "reported_sha256": "b9034f77350c57311c2cc11a1dc343c41163873c22efc0cb1cfd37968a4411ff",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "locale": "en",
+      "dialect": null,
+      "partition": "unassigned",
+      "downloaded": false,
+      "verified_sha256": null,
+      "recording_identity": null,
+      "review": "metadata_only"
+    },
+    {
+      "id": "ll-two-andrevitorkerr",
+      "transcript": "two",
+      "creator": "Andre Vitor Kerr Lima",
+      "license": "CC0-1.0",
+      "source_revision": "https://commons.wikimedia.org/w/index.php?title=File:LL-Q1860_(eng)-Andre_Vitor_Kerr_Lima_(Andrevitorkerr)-two.wav&oldid=1280832929",
+      "reported_sha256": "b8841f2eba21e79613f08c21b22cfb10dbfac3ac37e0b498eadc86eef50804b2",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "locale": "en",
+      "dialect": null,
+      "partition": "unassigned",
+      "downloaded": false,
+      "verified_sha256": null,
+      "recording_identity": null,
+      "review": "metadata_only"
+    },
+    {
+      "id": "ll-three-wodencafe",
+      "transcript": "three",
+      "creator": "Wodencafe",
+      "license": "CC0-1.0",
+      "source_revision": "https://commons.wikimedia.org/w/index.php?title=File:LL-Q1860_(eng)-Wodencafe-three.wav&oldid=866944752",
+      "reported_sha256": null,
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "locale": "en",
+      "dialect": null,
+      "partition": "unassigned",
+      "downloaded": false,
+      "verified_sha256": null,
+      "recording_identity": null,
+      "review": "metadata_only"
+    }
+  ]
+}
