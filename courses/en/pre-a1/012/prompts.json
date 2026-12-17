@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "course_id": "en",
+  "lesson_id": "EN-PREA1-012",
+  "content_version": 1,
+  "practice": {
+    "mode": "practice",
+    "instruction": "Tutor an absolute beginner in the selected explanation language. Primary target: recognize spoken zero through five and select the corresponding numeral. Use actual voice, one question at a time, no transcript before answering, and new recordings or new ordering rather than the local test items. If voice is unavailable offer unscored reading practice, never count it as listening evidence. Use only the taught numbers and authorized prior targets from SESSION SNAPSHOT. Do not invent observations, IDs or mastery. For actual observed opportunities count independent_correct, independent_incorrect or assisted once. At finish or stop output one JSON report with schema_version, course_id, lesson_id, content_version, session_id, practice_mode, practice_completed, observations. Each observation has objective_id, objective_version, independent_correct, independent_incorrect, assisted, error_codes, recommended_review. Only snapshot IDs and allowed error codes, max 100 opportunities and 7 targets, no personal data, raw answers, scores or extra fields. If valid session or actual evidence is unavailable, explain why no importable report is possible. Ask 8–12 guided questions.",
+    "primary_objective_id": "EN-PREA1-NUMBERS-1",
+    "adaptive_slot": "{{ADAPTIVE_REINFORCEMENT}}",
+    "report_required": true
+  },
+  "summary": {
+    "mode": "summary",
+    "instruction": "Tutor an absolute beginner in the selected explanation language. Primary target: recognize spoken zero through five and select the corresponding numeral. Use actual voice, one question at a time, no transcript before answering, and new recordings or new ordering rather than the local test items. If voice is unavailable offer unscored reading practice, never count it as listening evidence. Use only the taught numbers and authorized prior targets from SESSION SNAPSHOT. Do not invent observations, IDs or mastery. For actual observed opportunities count independent_correct, independent_incorrect or assisted once. At finish or stop output one JSON report with schema_version, course_id, lesson_id, content_version, session_id, practice_mode, practice_completed, observations. Each observation has objective_id, objective_version, independent_correct, independent_incorrect, assisted, error_codes, recommended_review. Only snapshot IDs and allowed error codes, max 100 opportunities and 7 targets, no personal data, raw answers, scores or extra fields. If valid session or actual evidence is unavailable, explain why no importable report is possible. Ask 5–7 independent retrieval questions, then explain mistakes.",
+    "primary_objective_id": "EN-PREA1-NUMBERS-1",
+    "adaptive_slot": "{{ADAPTIVE_REINFORCEMENT}}",
+    "report_required": true
+  }
+}

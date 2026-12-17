@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "course_id": "en",
+  "lesson_id": "EN-PREA1-014",
+  "content_version": 1,
+  "items": [
+    {
+      "item_id": "P01",
+      "objective_id": "EN-PREA1-REVIEW-2",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "گوش کن: ۱ سلام، ۲ خداحافظی.",
+      "stimulus": "D14-P01",
+      "choices": [
+        "1",
+        "2"
+      ],
+      "answer": [
+        "1"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن ضبط پس از پاسخ: A: Hi! B: Hello!",
+      "error_codes": [
+        "phrase_recall",
+        "number_recall",
+        "response_selection"
+      ],
+      "role": "primary",
+      "media_ref": "audio/d14-p01.mp3"
+    },
+    {
+      "item_id": "P02",
+      "objective_id": "EN-PREA1-REVIEW-2",
+      "objective_version": 1,
+      "type": "open_speaking",
+      "instruction": "با نام روی کارت خودت را معرفی کن.",
+      "stimulus": "Name card · Leo",
+      "choices": [],
+      "answer": [],
+      "rubric": [
+        "Uses My name is followed by the indicated fictional name.",
+        "Speech is intelligible."
+      ],
+      "weight": 1,
+      "feedback": "نمونهٔ پاسخ (بدون نمرهٔ خودکار): My name is Leo.",
+      "error_codes": [
+        "phrase_recall",
+        "number_recall",
+        "response_selection"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "P03",
+      "objective_id": "EN-PREA1-REVIEW-2",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "گوش کن و عدد را انتخاب کن.",
+      "stimulus": "D14-P03",
+      "choices": [
+        "0",
+        "8",
+        "4"
+      ],
+      "answer": [
+        "8"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن ضبط پس از پاسخ: eight",
+      "error_codes": [
+        "phrase_recall",
+        "number_recall",
+        "response_selection"
+      ],
+      "role": "primary",
+      "media_ref": "audio/d14-p03.mp3"
+    },
+    {
+      "item_id": "P04",
+      "objective_id": "EN-PREA1-NAME-SPELL",
+      "objective_version": 1,
+      "type": "open_speaking",
+      "instruction": "نام را با گفتن نام هر حرف هجی کن.",
+      "stimulus": "Name card · Bob",
+      "choices": [],
+      "answer": [],
+      "rubric": [
+        "Says each taught letter name in the correct order, including repeats.",
+        "Speech is intelligible."
+      ],
+      "weight": 1,
+      "feedback": "نمونهٔ پاسخ (بدون نمرهٔ خودکار): B — O — B",
+      "error_codes": [
+        "letter_order",
+        "letter_name_match",
+        "pronunciation_intelligibility"
+      ],
+      "role": "review",
+      "media_ref": null
+    },
+    {
+      "item_id": "P05",
+      "objective_id": "EN-PREA1-NUMBERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "گوش کن و عدد را انتخاب کن.",
+      "stimulus": "D14-P05",
+      "choices": [
+        "5",
+        "2",
+        "9"
+      ],
+      "answer": [
+        "2"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن ضبط پس از پاسخ: two",
+      "error_codes": [
+        "number_recall",
+        "sound_confusion"
+      ],
+      "role": "review",
+      "media_ref": "audio/d14-p05.mp3"
+    },
+    {
+      "item_id": "P06",
+      "objective_id": "EN-PREA1-NUMBERS-2",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "گوش کن و عدد را انتخاب کن.",
+      "stimulus": "D14-P06",
+      "choices": [
+        "9",
+        "6",
+        "2"
+      ],
+      "answer": [
+        "6"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن ضبط پس از پاسخ: six",
+      "error_codes": [
+        "number_recall",
+        "sound_confusion"
+      ],
+      "role": "review",
+      "media_ref": "audio/d14-p06.mp3"
+    }
+  ]
+}

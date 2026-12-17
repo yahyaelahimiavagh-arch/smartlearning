@@ -1,0 +1,296 @@
+{
+  "schema_version": 1,
+  "lesson_id": "EN-PREA1-011",
+  "locales": {
+    "fa": {
+      "sections": {
+        "0": "امروز به پرسش How do you spell it? با گفتن نام حروف پاسخ می‌دهی. محدودهٔ ارزیابی فقط هشت حرف A, E, I, O, U, B, D, P است که پیش‌تر معرفی شدند.",
+        "2": "هجی‌کردن یعنی گفتن نام تک‌تک حروف، نه خواندن کل نام. ترتیب چپ به راست را حفظ کن و حروف تکراری را جداگانه بگو.",
+        "4": "حرفی را که نام گفتاری‌اش هنوز آموزش داده نشده وارد آزمون نکن. ضبط انسانی نام حروف و ارزیابی گفتار در انتظار تکمیل‌اند.",
+        "5": "نام‌های روی کارت‌ها ساختگی‌اند. ترتیب و وضوح حروف مهم‌اند، نه تقلید لهجه."
+      },
+      "items": {
+        "P01": {
+          "instruction": "نام را حرف‌به‌حرف با صدای بلند هجی کن.",
+          "feedback": "نمونهٔ پاسخ: A — D — A — این فعالیت بدون ارزیابی معتبر نمره ندارد."
+        },
+        "P02": {
+          "instruction": "نام را حرف‌به‌حرف با صدای بلند هجی کن.",
+          "feedback": "نمونهٔ پاسخ: B — O — B — این فعالیت بدون ارزیابی معتبر نمره ندارد."
+        },
+        "P03": {
+          "instruction": "نام را حرف‌به‌حرف با صدای بلند هجی کن.",
+          "feedback": "نمونهٔ پاسخ: E — D — این فعالیت بدون ارزیابی معتبر نمره ندارد."
+        },
+        "P04": {
+          "instruction": "شکل بزرگ حرف وسط را انتخاب کن.",
+          "feedback": "نمونهٔ پاسخ: D"
+        },
+        "P05": {
+          "instruction": "گوش کن و حرف بزرگ را انتخاب کن.",
+          "feedback": "متن گفتار پس از پاسخ: B"
+        },
+        "A01": {
+          "instruction": "نام را حرف‌به‌حرف با صدای بلند هجی کن.",
+          "feedback": "نمونهٔ پاسخ: D — E — E — این فعالیت بدون ارزیابی معتبر نمره ندارد."
+        },
+        "A02": {
+          "instruction": "نام را حرف‌به‌حرف با صدای بلند هجی کن.",
+          "feedback": "نمونهٔ پاسخ: I — D — A — این فعالیت بدون ارزیابی معتبر نمره ندارد."
+        },
+        "A03": {
+          "instruction": "نام را حرف‌به‌حرف با صدای بلند هجی کن.",
+          "feedback": "نمونهٔ پاسخ: P — I — A — این فعالیت بدون ارزیابی معتبر نمره ندارد."
+        },
+        "A04": {
+          "instruction": "نام را حرف‌به‌حرف با صدای بلند هجی کن.",
+          "feedback": "نمونهٔ پاسخ: B — I — B — I — این فعالیت بدون ارزیابی معتبر نمره ندارد."
+        },
+        "A05": {
+          "instruction": "شکل بزرگ حرف وسط را انتخاب کن.",
+          "feedback": "نمونهٔ پاسخ: Z"
+        },
+        "A06": {
+          "instruction": "گوش کن و حرف بزرگ را انتخاب کن.",
+          "feedback": "متن گفتار پس از پاسخ: I"
+        },
+        "A07": {
+          "instruction": "با نام داده‌شده جملهٔ معرفی را بگو.",
+          "feedback": "نمونهٔ پاسخ: My name is Ada. — این فعالیت بدون ارزیابی معتبر نمره ندارد."
+        }
+      }
+    },
+    "en": {
+      "sections": {
+        "0": "Today answer How do you spell it? by saying letter names. Only the eight previously introduced spoken letters A, E, I, O, U, B, D, P are assessed.",
+        "2": "Spelling means saying each letter name rather than reading the whole name. Keep left-to-right order and say repeated letters separately.",
+        "4": "Do not include letters whose spoken names have not been taught. Human recordings and speaking evaluation are pending.",
+        "5": "Names on the cards are fictional. Focus on order and intelligibility, not accent imitation."
+      },
+      "items": {
+        "P01": {
+          "instruction": "Spell the name aloud, letter by letter.",
+          "feedback": "Model response: A — D — A — No score without valid skill evaluation."
+        },
+        "P02": {
+          "instruction": "Spell the name aloud, letter by letter.",
+          "feedback": "Model response: B — O — B — No score without valid skill evaluation."
+        },
+        "P03": {
+          "instruction": "Spell the name aloud, letter by letter.",
+          "feedback": "Model response: E — D — No score without valid skill evaluation."
+        },
+        "P04": {
+          "instruction": "Choose the capital form of the middle letter.",
+          "feedback": "Model response: D"
+        },
+        "P05": {
+          "instruction": "Listen and choose the capital letter.",
+          "feedback": "Transcript after answering: B"
+        },
+        "A01": {
+          "instruction": "Spell the name aloud, letter by letter.",
+          "feedback": "Model response: D — E — E — No score without valid skill evaluation."
+        },
+        "A02": {
+          "instruction": "Spell the name aloud, letter by letter.",
+          "feedback": "Model response: I — D — A — No score without valid skill evaluation."
+        },
+        "A03": {
+          "instruction": "Spell the name aloud, letter by letter.",
+          "feedback": "Model response: P — I — A — No score without valid skill evaluation."
+        },
+        "A04": {
+          "instruction": "Spell the name aloud, letter by letter.",
+          "feedback": "Model response: B — I — B — I — No score without valid skill evaluation."
+        },
+        "A05": {
+          "instruction": "Choose the capital form of the middle letter.",
+          "feedback": "Model response: Z"
+        },
+        "A06": {
+          "instruction": "Listen and choose the capital letter.",
+          "feedback": "Transcript after answering: I"
+        },
+        "A07": {
+          "instruction": "Introduce yourself aloud using the given name.",
+          "feedback": "Model response: My name is Ada. — No score without valid skill evaluation."
+        }
+      }
+    },
+    "tr": {
+      "sections": {
+        "0": "Bugün How do you spell it? sorusunu harf adlarıyla cevapla. Yalnızca daha önce tanıtılan A, E, I, O, U, B, D, P değerlendirilir.",
+        "2": "Burada hecelemek tüm adı okumak değil, harfleri tek tek söylemektir. Soldan sağa sırayı koru; tekrarları ayrı söyle.",
+        "4": "Sesli adı öğretilmemiş harfleri sınava katma. İnsan kayıtları ve konuşma değerlendirmesi beklemede.",
+        "5": "Kartlardaki adlar hayalî. Aksan taklidi yerine sıra ve anlaşılırlığa odaklan."
+      },
+      "items": {
+        "P01": {
+          "instruction": "Adı harf harf sesli söyle.",
+          "feedback": "Örnek cevap: A — D — A — Geçerli değerlendirme olmadan puan verilmez."
+        },
+        "P02": {
+          "instruction": "Adı harf harf sesli söyle.",
+          "feedback": "Örnek cevap: B — O — B — Geçerli değerlendirme olmadan puan verilmez."
+        },
+        "P03": {
+          "instruction": "Adı harf harf sesli söyle.",
+          "feedback": "Örnek cevap: E — D — Geçerli değerlendirme olmadan puan verilmez."
+        },
+        "P04": {
+          "instruction": "Ortadaki harfin büyük biçimini seç.",
+          "feedback": "Örnek cevap: D"
+        },
+        "P05": {
+          "instruction": "Dinle ve büyük harfi seç.",
+          "feedback": "Cevap sonrası metin: B"
+        },
+        "A01": {
+          "instruction": "Adı harf harf sesli söyle.",
+          "feedback": "Örnek cevap: D — E — E — Geçerli değerlendirme olmadan puan verilmez."
+        },
+        "A02": {
+          "instruction": "Adı harf harf sesli söyle.",
+          "feedback": "Örnek cevap: I — D — A — Geçerli değerlendirme olmadan puan verilmez."
+        },
+        "A03": {
+          "instruction": "Adı harf harf sesli söyle.",
+          "feedback": "Örnek cevap: P — I — A — Geçerli değerlendirme olmadan puan verilmez."
+        },
+        "A04": {
+          "instruction": "Adı harf harf sesli söyle.",
+          "feedback": "Örnek cevap: B — I — B — I — Geçerli değerlendirme olmadan puan verilmez."
+        },
+        "A05": {
+          "instruction": "Ortadaki harfin büyük biçimini seç.",
+          "feedback": "Örnek cevap: Z"
+        },
+        "A06": {
+          "instruction": "Dinle ve büyük harfi seç.",
+          "feedback": "Cevap sonrası metin: I"
+        },
+        "A07": {
+          "instruction": "Verilen adla kendini sesli tanıt.",
+          "feedback": "Örnek cevap: My name is Ada. — Geçerli değerlendirme olmadan puan verilmez."
+        }
+      }
+    },
+    "ru": {
+      "sections": {
+        "0": "Сегодня отвечай на How do you spell it? названиями букв. Оцениваются только восемь ранее введённых букв A, E, I, O, U, B, D, P.",
+        "2": "Назвать по буквам — значит произнести каждую букву отдельно. Соблюдай порядок слева направо и повторы.",
+        "4": "Не включай буквы, названия которых ещё не изучены. Записи и оценивание речи пока ожидаются.",
+        "5": "Имена на карточках вымышленные. Важны порядок и понятность, а не имитация акцента."
+      },
+      "items": {
+        "P01": {
+          "instruction": "Произнеси имя по буквам вслух.",
+          "feedback": "Пример ответа: A — D — A — Без достоверной оценки балл не начисляется."
+        },
+        "P02": {
+          "instruction": "Произнеси имя по буквам вслух.",
+          "feedback": "Пример ответа: B — O — B — Без достоверной оценки балл не начисляется."
+        },
+        "P03": {
+          "instruction": "Произнеси имя по буквам вслух.",
+          "feedback": "Пример ответа: E — D — Без достоверной оценки балл не начисляется."
+        },
+        "P04": {
+          "instruction": "Выбери прописную форму средней буквы.",
+          "feedback": "Пример ответа: D"
+        },
+        "P05": {
+          "instruction": "Послушай и выбери прописную букву.",
+          "feedback": "Текст после ответа: B"
+        },
+        "A01": {
+          "instruction": "Произнеси имя по буквам вслух.",
+          "feedback": "Пример ответа: D — E — E — Без достоверной оценки балл не начисляется."
+        },
+        "A02": {
+          "instruction": "Произнеси имя по буквам вслух.",
+          "feedback": "Пример ответа: I — D — A — Без достоверной оценки балл не начисляется."
+        },
+        "A03": {
+          "instruction": "Произнеси имя по буквам вслух.",
+          "feedback": "Пример ответа: P — I — A — Без достоверной оценки балл не начисляется."
+        },
+        "A04": {
+          "instruction": "Произнеси имя по буквам вслух.",
+          "feedback": "Пример ответа: B — I — B — I — Без достоверной оценки балл не начисляется."
+        },
+        "A05": {
+          "instruction": "Выбери прописную форму средней буквы.",
+          "feedback": "Пример ответа: Z"
+        },
+        "A06": {
+          "instruction": "Послушай и выбери прописную букву.",
+          "feedback": "Текст после ответа: I"
+        },
+        "A07": {
+          "instruction": "Представься вслух с указанным именем.",
+          "feedback": "Пример ответа: My name is Ada. — Без достоверной оценки балл не начисляется."
+        }
+      }
+    },
+    "zh-Hans": {
+      "sections": {
+        "0": "今天通过说出字母名称回答 How do you spell it?。仅评估此前介绍过的八个字母 A、E、I、O、U、B、D、P。",
+        "2": "拼读指逐个说出字母名称，而非读出整个名字。保持从左到右的顺序，重复字母分别读。",
+        "4": "未学习发音名称的字母不纳入测验。真人录音和口语评估仍待完成。",
+        "5": "卡片上的名字是虚构的。重点是顺序和清晰度，不是模仿口音。"
+      },
+      "items": {
+        "P01": {
+          "instruction": "逐个字母大声拼读名字。",
+          "feedback": "示例回答：A — D — A — 没有有效技能评估，不计分。"
+        },
+        "P02": {
+          "instruction": "逐个字母大声拼读名字。",
+          "feedback": "示例回答：B — O — B — 没有有效技能评估，不计分。"
+        },
+        "P03": {
+          "instruction": "逐个字母大声拼读名字。",
+          "feedback": "示例回答：E — D — 没有有效技能评估，不计分。"
+        },
+        "P04": {
+          "instruction": "选择中间字母的大写形式。",
+          "feedback": "示例回答：D"
+        },
+        "P05": {
+          "instruction": "听录音并选择大写字母。",
+          "feedback": "答题后文本：B"
+        },
+        "A01": {
+          "instruction": "逐个字母大声拼读名字。",
+          "feedback": "示例回答：D — E — E — 没有有效技能评估，不计分。"
+        },
+        "A02": {
+          "instruction": "逐个字母大声拼读名字。",
+          "feedback": "示例回答：I — D — A — 没有有效技能评估，不计分。"
+        },
+        "A03": {
+          "instruction": "逐个字母大声拼读名字。",
+          "feedback": "示例回答：P — I — A — 没有有效技能评估，不计分。"
+        },
+        "A04": {
+          "instruction": "逐个字母大声拼读名字。",
+          "feedback": "示例回答：B — I — B — I — 没有有效技能评估，不计分。"
+        },
+        "A05": {
+          "instruction": "选择中间字母的大写形式。",
+          "feedback": "示例回答：Z"
+        },
+        "A06": {
+          "instruction": "听录音并选择大写字母。",
+          "feedback": "答题后文本：I"
+        },
+        "A07": {
+          "instruction": "用给出的名字大声自我介绍。",
+          "feedback": "示例回答：My name is Ada. — 没有有效技能评估，不计分。"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "course_id": "en",
+  "lesson_id": "EN-PREA1-012",
+  "content_version": 1,
+  "items": [
+    {
+      "item_id": "P01",
+      "objective_id": "EN-PREA1-NUMBERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "به ضبط گوش کن و رقم شنیده‌شده را انتخاب کن.",
+      "stimulus": "D12-P01",
+      "choices": [
+        "0",
+        "1",
+        "3"
+      ],
+      "answer": [
+        "0"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن گفتار پس از پاسخ: zero",
+      "error_codes": [
+        "number_recall",
+        "sound_confusion"
+      ],
+      "role": "primary",
+      "media_ref": "audio/d12-p01.mp3"
+    },
+    {
+      "item_id": "P02",
+      "objective_id": "EN-PREA1-NUMBERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "به ضبط گوش کن و رقم شنیده‌شده را انتخاب کن.",
+      "stimulus": "D12-P02",
+      "choices": [
+        "4",
+        "0",
+        "3"
+      ],
+      "answer": [
+        "3"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن گفتار پس از پاسخ: three",
+      "error_codes": [
+        "number_recall",
+        "sound_confusion"
+      ],
+      "role": "primary",
+      "media_ref": "audio/d12-p02.mp3"
+    },
+    {
+      "item_id": "P03",
+      "objective_id": "EN-PREA1-NUMBERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "به ضبط گوش کن و رقم شنیده‌شده را انتخاب کن.",
+      "stimulus": "D12-P03",
+      "choices": [
+        "4",
+        "1",
+        "2"
+      ],
+      "answer": [
+        "1"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن گفتار پس از پاسخ: one",
+      "error_codes": [
+        "number_recall",
+        "sound_confusion"
+      ],
+      "role": "primary",
+      "media_ref": "audio/d12-p03.mp3"
+    },
+    {
+      "item_id": "P04",
+      "objective_id": "EN-PREA1-NUMBERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "به ضبط گوش کن و رقم شنیده‌شده را انتخاب کن.",
+      "stimulus": "D12-P04",
+      "choices": [
+        "5",
+        "0",
+        "2"
+      ],
+      "answer": [
+        "5"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن گفتار پس از پاسخ: five",
+      "error_codes": [
+        "number_recall",
+        "sound_confusion"
+      ],
+      "role": "primary",
+      "media_ref": "audio/d12-p04.mp3"
+    },
+    {
+      "item_id": "P05",
+      "objective_id": "EN-PREA1-NUMBERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "به ضبط گوش کن و رقم شنیده‌شده را انتخاب کن.",
+      "stimulus": "D12-P05",
+      "choices": [
+        "3",
+        "5",
+        "2"
+      ],
+      "answer": [
+        "2"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن گفتار پس از پاسخ: two",
+      "error_codes": [
+        "number_recall",
+        "sound_confusion"
+      ],
+      "role": "primary",
+      "media_ref": "audio/d12-p05.mp3"
+    },
+    {
+      "item_id": "P06",
+      "objective_id": "EN-PREA1-NUMBERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "به ضبط گوش کن و رقم شنیده‌شده را انتخاب کن.",
+      "stimulus": "D12-P06",
+      "choices": [
+        "1",
+        "4",
+        "5"
+      ],
+      "answer": [
+        "4"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن گفتار پس از پاسخ: four",
+      "error_codes": [
+        "number_recall",
+        "sound_confusion"
+      ],
+      "role": "primary",
+      "media_ref": "audio/d12-p06.mp3"
+    },
+    {
+      "item_id": "P07",
+      "objective_id": "EN-PREA1-GREETING-L",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+      "stimulus": "D12-P07",
+      "choices": [
+        "1",
+        "2"
+      ],
+      "answer": [
+        "1"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن گفتار پس از پاسخ: A: Hi! B: Hello!",
+      "error_codes": [
+        "meaning_recall",
+        "sound_confusion"
+      ],
+      "role": "review",
+      "media_ref": "audio/d12-p07.mp3"
+    }
+  ]
+}

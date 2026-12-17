@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "course_id": "en",
+  "lesson_id": "EN-PREA1-018",
+  "content_version": 1,
+  "sections": [
+    {
+      "kind": "explanation",
+      "lang": "fa",
+      "text": "امروز دو خانهٔ یک فرم ساده را می‌خوانی. Name یعنی نام و Country یعنی کشور. هدف تشخیص جای درست اطلاعات است، نه وارد کردن اطلاعات واقعی."
+    },
+    {
+      "kind": "example",
+      "lang": "en",
+      "text": "Name: ______\nCountry: ______"
+    },
+    {
+      "kind": "explanation",
+      "lang": "fa",
+      "text": "خط خالی کنار هر عنوان به همان عنوان تعلق دارد. اگر ترتیب خانه‌ها تغییر کند، به خود کلمه نگاه کن؛ همیشه خانهٔ اول نام نیست."
+    },
+    {
+      "kind": "example",
+      "lang": "en",
+      "text": "Country: Japan\nName: Ada"
+    },
+    {
+      "kind": "common_error",
+      "lang": "fa",
+      "text": "Ada در خانهٔ Name و Japan در خانهٔ Country قرار می‌گیرد. شکل بزرگ NAME و COUNTRY همان معنی را دارد."
+    },
+    {
+      "kind": "example",
+      "lang": "en",
+      "text": "1 | COUNTRY ____\n2 | NAME ____"
+    },
+    {
+      "kind": "instruction",
+      "lang": "fa",
+      "text": "بدون نگاه به نمونه، شمارهٔ خانهٔ خواسته‌شده را پیدا کن. برای تمرین از فرم ساختگی استفاده کن."
+    }
+  ]
+}

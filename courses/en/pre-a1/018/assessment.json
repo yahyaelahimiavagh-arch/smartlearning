@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "course_id": "en",
+  "lesson_id": "EN-PREA1-018",
+  "content_version": 1,
+  "assessment_version": 1,
+  "pass_percent": 85,
+  "essential_percent": 85,
+  "items": [
+    {
+      "item_id": "A01",
+      "objective_id": "EN-PREA1-FORM-R",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شمارهٔ خانهٔ کشور را انتخاب کن.",
+      "stimulus": "1 | Name ___\n2 | Country ___",
+      "choices": [
+        "1",
+        "2"
+      ],
+      "answer": [
+        "2"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "پاسخ درست: 2",
+      "error_codes": [
+        "meaning_recall",
+        "field_confusion"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A02",
+      "objective_id": "EN-PREA1-FORM-R",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شمارهٔ خانهٔ نام را انتخاب کن.",
+      "stimulus": "1 | COUNTRY ___\n2 | NAME ___",
+      "choices": [
+        "1",
+        "2"
+      ],
+      "answer": [
+        "2"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "پاسخ درست: 2",
+      "error_codes": [
+        "meaning_recall",
+        "field_confusion"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A03",
+      "objective_id": "EN-PREA1-FORM-R",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شمارهٔ خانهٔ کشور را انتخاب کن.",
+      "stimulus": "1 — Country: ___\n2 — Name: ___",
+      "choices": [
+        "1",
+        "2"
+      ],
+      "answer": [
+        "1"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "پاسخ درست: 1",
+      "error_codes": [
+        "meaning_recall",
+        "field_confusion"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A04",
+      "objective_id": "EN-PREA1-FORM-R",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شمارهٔ خانهٔ نام را انتخاب کن.",
+      "stimulus": "(1) name: ___\n(2) country: ___",
+      "choices": [
+        "1",
+        "2"
+      ],
+      "answer": [
+        "1"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "پاسخ درست: 1",
+      "error_codes": [
+        "meaning_recall",
+        "field_confusion"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A05",
+      "objective_id": "EN-PREA1-FORM-R",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شمارهٔ خانهٔ نام را انتخاب کن.",
+      "stimulus": "1 [Name] Ada\n2 [Country] Italy",
+      "choices": [
+        "1",
+        "2"
+      ],
+      "answer": [
+        "1"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "پاسخ درست: 1",
+      "error_codes": [
+        "meaning_recall",
+        "field_confusion"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A06",
+      "objective_id": "EN-PREA1-FORM-R",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شمارهٔ خانهٔ کشور را انتخاب کن.",
+      "stimulus": "1 [Country] Canada\n2 [Name] Leo",
+      "choices": [
+        "1",
+        "2"
+      ],
+      "answer": [
+        "1"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "پاسخ درست: 1",
+      "error_codes": [
+        "meaning_recall",
+        "field_confusion"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A07",
+      "objective_id": "EN-PREA1-LABELS",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "معنی تابلو: ۱ سرویس بهداشتی، ۲ خروج، ۳ توقف، ۴ باز است.",
+      "stimulus": "• OPEN •",
+      "choices": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": [
+        "4"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "پاسخ درست: 4",
+      "error_codes": [
+        "meaning_recall",
+        "letter_confusion"
+      ],
+      "role": "review",
+      "media_ref": null
+    }
+  ]
+}

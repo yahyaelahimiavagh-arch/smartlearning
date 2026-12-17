@@ -1,0 +1,296 @@
+{
+  "schema_version": 1,
+  "lesson_id": "EN-PREA1-009",
+  "locales": {
+    "fa": {
+      "sections": {
+        "0": "امروز پرسش نام و پاسخ کوتاه آن را از راه شنیدن تشخیص می‌دهی. نام گفته‌شده را از میان گزینه‌ها پیدا کن.",
+        "2": "What's کوتاه‌شدهٔ What is است. کافی است پرسش کامل را به معنی پرسیدن نام بشناسی؛ قواعد دستور زبان هدف امروز نیست.",
+        "4": "به نام پس از is گوش کن، نه واژهٔ name در سؤال. نام‌های تمرین ساختگی هستند؛ اطلاعات شخصی لازم نیست.",
+        "5": "تا آماده شدن ضبط‌های انسانی، نمونه‌های متنی را بخوان. آزمون شنیداری فعلاً نمره ندارد."
+      },
+      "items": {
+        "P01": {
+          "instruction": "گوش کن و نامی را که شنیدی انتخاب کن.",
+          "feedback": "متن گفتار پس از پاسخ: A: What's your name? B: My name is Ada."
+        },
+        "P02": {
+          "instruction": "گوش کن و نامی را که شنیدی انتخاب کن.",
+          "feedback": "متن گفتار پس از پاسخ: A: What's your name? B: My name is Ben."
+        },
+        "P03": {
+          "instruction": "گوش کن و نامی را که شنیدی انتخاب کن.",
+          "feedback": "متن گفتار پس از پاسخ: A: What's your name? B: My name is Mia."
+        },
+        "P04": {
+          "instruction": "گوش کن و نامی را که شنیدی انتخاب کن.",
+          "feedback": "متن گفتار پس از پاسخ: A: What's your name? B: My name is Leo."
+        },
+        "P05": {
+          "instruction": "گوش کن: ۱ سلام، ۲ خداحافظی.",
+          "feedback": "متن گفتار پس از پاسخ: A: Goodbye! B: Goodbye!"
+        },
+        "A01": {
+          "instruction": "گوش کن و نامی را که شنیدی انتخاب کن.",
+          "feedback": "متن گفتار پس از پاسخ: A: What's your name? B: My name is Eva."
+        },
+        "A02": {
+          "instruction": "گوش کن و نامی را که شنیدی انتخاب کن.",
+          "feedback": "متن گفتار پس از پاسخ: A: What's your name? B: My name is Sam."
+        },
+        "A03": {
+          "instruction": "گوش کن و نامی را که شنیدی انتخاب کن.",
+          "feedback": "متن گفتار پس از پاسخ: A: What's your name? B: My name is Nina."
+        },
+        "A04": {
+          "instruction": "گوش کن و نامی را که شنیدی انتخاب کن.",
+          "feedback": "متن گفتار پس از پاسخ: A: What's your name? B: My name is Tom."
+        },
+        "A05": {
+          "instruction": "گوش کن و نامی را که شنیدی انتخاب کن.",
+          "feedback": "متن گفتار پس از پاسخ: A: What's your name? B: My name is Lina."
+        },
+        "A06": {
+          "instruction": "گوش کن و نامی را که شنیدی انتخاب کن.",
+          "feedback": "متن گفتار پس از پاسخ: A: What's your name? B: My name is Omar."
+        },
+        "A07": {
+          "instruction": "گوش کن: ۱ سلام، ۲ خداحافظی.",
+          "feedback": "متن گفتار پس از پاسخ: A: Hi! B: Hello!"
+        }
+      }
+    },
+    "en": {
+      "sections": {
+        "0": "Today recognize a name question and its short reply by ear. Identify the spoken name among options.",
+        "2": "What's is short for What is. Recognize the whole question as asking for a name; grammar is not today's goal.",
+        "4": "Listen for the name after is, not the word name in the question. Practice names are fictional; no personal information needed.",
+        "5": "Read the examples while human recordings are pending. The listening test is not scored yet."
+      },
+      "items": {
+        "P01": {
+          "instruction": "Listen and choose the name you hear.",
+          "feedback": "Transcript after answering: A: What's your name? B: My name is Ada."
+        },
+        "P02": {
+          "instruction": "Listen and choose the name you hear.",
+          "feedback": "Transcript after answering: A: What's your name? B: My name is Ben."
+        },
+        "P03": {
+          "instruction": "Listen and choose the name you hear.",
+          "feedback": "Transcript after answering: A: What's your name? B: My name is Mia."
+        },
+        "P04": {
+          "instruction": "Listen and choose the name you hear.",
+          "feedback": "Transcript after answering: A: What's your name? B: My name is Leo."
+        },
+        "P05": {
+          "instruction": "Listen: 1 = greeting, 2 = farewell.",
+          "feedback": "Transcript after answering: A: Goodbye! B: Goodbye!"
+        },
+        "A01": {
+          "instruction": "Listen and choose the name you hear.",
+          "feedback": "Transcript after answering: A: What's your name? B: My name is Eva."
+        },
+        "A02": {
+          "instruction": "Listen and choose the name you hear.",
+          "feedback": "Transcript after answering: A: What's your name? B: My name is Sam."
+        },
+        "A03": {
+          "instruction": "Listen and choose the name you hear.",
+          "feedback": "Transcript after answering: A: What's your name? B: My name is Nina."
+        },
+        "A04": {
+          "instruction": "Listen and choose the name you hear.",
+          "feedback": "Transcript after answering: A: What's your name? B: My name is Tom."
+        },
+        "A05": {
+          "instruction": "Listen and choose the name you hear.",
+          "feedback": "Transcript after answering: A: What's your name? B: My name is Lina."
+        },
+        "A06": {
+          "instruction": "Listen and choose the name you hear.",
+          "feedback": "Transcript after answering: A: What's your name? B: My name is Omar."
+        },
+        "A07": {
+          "instruction": "Listen: 1 = greeting, 2 = farewell.",
+          "feedback": "Transcript after answering: A: Hi! B: Hello!"
+        }
+      }
+    },
+    "tr": {
+      "sections": {
+        "0": "Bugün ad sorma ve kısa cevabı dinleyerek tanı. Söylenen adı seçeneklerden bul.",
+        "2": "What's, What is kısaltmasıdır. Sorunun ad sorduğunu tanı; dil bilgisi bugünün hedefi değil.",
+        "4": "Sorudaki name yerine is sonrasındaki adı dinle. Adlar hayalîdir; kişisel bilgi gerekmez.",
+        "5": "İnsan kayıtları hazır olana kadar örnekleri oku. Dinleme henüz puanlanmaz."
+      },
+      "items": {
+        "P01": {
+          "instruction": "Dinle ve duyduğun adı seç.",
+          "feedback": "Cevap sonrası metin: A: What's your name? B: My name is Ada."
+        },
+        "P02": {
+          "instruction": "Dinle ve duyduğun adı seç.",
+          "feedback": "Cevap sonrası metin: A: What's your name? B: My name is Ben."
+        },
+        "P03": {
+          "instruction": "Dinle ve duyduğun adı seç.",
+          "feedback": "Cevap sonrası metin: A: What's your name? B: My name is Mia."
+        },
+        "P04": {
+          "instruction": "Dinle ve duyduğun adı seç.",
+          "feedback": "Cevap sonrası metin: A: What's your name? B: My name is Leo."
+        },
+        "P05": {
+          "instruction": "Dinle: 1 = selam, 2 = veda.",
+          "feedback": "Cevap sonrası metin: A: Goodbye! B: Goodbye!"
+        },
+        "A01": {
+          "instruction": "Dinle ve duyduğun adı seç.",
+          "feedback": "Cevap sonrası metin: A: What's your name? B: My name is Eva."
+        },
+        "A02": {
+          "instruction": "Dinle ve duyduğun adı seç.",
+          "feedback": "Cevap sonrası metin: A: What's your name? B: My name is Sam."
+        },
+        "A03": {
+          "instruction": "Dinle ve duyduğun adı seç.",
+          "feedback": "Cevap sonrası metin: A: What's your name? B: My name is Nina."
+        },
+        "A04": {
+          "instruction": "Dinle ve duyduğun adı seç.",
+          "feedback": "Cevap sonrası metin: A: What's your name? B: My name is Tom."
+        },
+        "A05": {
+          "instruction": "Dinle ve duyduğun adı seç.",
+          "feedback": "Cevap sonrası metin: A: What's your name? B: My name is Lina."
+        },
+        "A06": {
+          "instruction": "Dinle ve duyduğun adı seç.",
+          "feedback": "Cevap sonrası metin: A: What's your name? B: My name is Omar."
+        },
+        "A07": {
+          "instruction": "Dinle: 1 = selam, 2 = veda.",
+          "feedback": "Cevap sonrası metin: A: Hi! B: Hello!"
+        }
+      }
+    },
+    "ru": {
+      "sections": {
+        "0": "Сегодня распознай на слух вопрос об имени и короткий ответ. Выбери услышанное имя.",
+        "2": "What's — сокращение What is. Распознай вопрос об имени; грамматика сегодня не цель.",
+        "4": "Слушай имя после is, а не слово name в вопросе. Имена вымышленные; личные данные не нужны.",
+        "5": "Пока записи не готовы, читай примеры. Аудирование пока не оценивается."
+      },
+      "items": {
+        "P01": {
+          "instruction": "Послушай и выбери услышанное имя.",
+          "feedback": "Текст после ответа: A: What's your name? B: My name is Ada."
+        },
+        "P02": {
+          "instruction": "Послушай и выбери услышанное имя.",
+          "feedback": "Текст после ответа: A: What's your name? B: My name is Ben."
+        },
+        "P03": {
+          "instruction": "Послушай и выбери услышанное имя.",
+          "feedback": "Текст после ответа: A: What's your name? B: My name is Mia."
+        },
+        "P04": {
+          "instruction": "Послушай и выбери услышанное имя.",
+          "feedback": "Текст после ответа: A: What's your name? B: My name is Leo."
+        },
+        "P05": {
+          "instruction": "Послушай: 1 = приветствие, 2 = прощание.",
+          "feedback": "Текст после ответа: A: Goodbye! B: Goodbye!"
+        },
+        "A01": {
+          "instruction": "Послушай и выбери услышанное имя.",
+          "feedback": "Текст после ответа: A: What's your name? B: My name is Eva."
+        },
+        "A02": {
+          "instruction": "Послушай и выбери услышанное имя.",
+          "feedback": "Текст после ответа: A: What's your name? B: My name is Sam."
+        },
+        "A03": {
+          "instruction": "Послушай и выбери услышанное имя.",
+          "feedback": "Текст после ответа: A: What's your name? B: My name is Nina."
+        },
+        "A04": {
+          "instruction": "Послушай и выбери услышанное имя.",
+          "feedback": "Текст после ответа: A: What's your name? B: My name is Tom."
+        },
+        "A05": {
+          "instruction": "Послушай и выбери услышанное имя.",
+          "feedback": "Текст после ответа: A: What's your name? B: My name is Lina."
+        },
+        "A06": {
+          "instruction": "Послушай и выбери услышанное имя.",
+          "feedback": "Текст после ответа: A: What's your name? B: My name is Omar."
+        },
+        "A07": {
+          "instruction": "Послушай: 1 = приветствие, 2 = прощание.",
+          "feedback": "Текст после ответа: A: Hi! B: Hello!"
+        }
+      }
+    },
+    "zh-Hans": {
+      "sections": {
+        "0": "今天通过听力识别询问名字及简短回答，从选项中选出听到的名字。",
+        "2": "What's 是 What is 的缩写。识别这是询问名字的问题即可，今天不学语法。",
+        "4": "注意 is 后的名字，而不是问题中的 name。练习名字为虚构，无需个人信息。",
+        "5": "真人录音完成前可阅读示例，听力暂不计分。"
+      },
+      "items": {
+        "P01": {
+          "instruction": "听录音并选择听到的名字。",
+          "feedback": "答题后文本：A: What's your name? B: My name is Ada."
+        },
+        "P02": {
+          "instruction": "听录音并选择听到的名字。",
+          "feedback": "答题后文本：A: What's your name? B: My name is Ben."
+        },
+        "P03": {
+          "instruction": "听录音并选择听到的名字。",
+          "feedback": "答题后文本：A: What's your name? B: My name is Mia."
+        },
+        "P04": {
+          "instruction": "听录音并选择听到的名字。",
+          "feedback": "答题后文本：A: What's your name? B: My name is Leo."
+        },
+        "P05": {
+          "instruction": "听录音：1 = 问候，2 = 告别。",
+          "feedback": "答题后文本：A: Goodbye! B: Goodbye!"
+        },
+        "A01": {
+          "instruction": "听录音并选择听到的名字。",
+          "feedback": "答题后文本：A: What's your name? B: My name is Eva."
+        },
+        "A02": {
+          "instruction": "听录音并选择听到的名字。",
+          "feedback": "答题后文本：A: What's your name? B: My name is Sam."
+        },
+        "A03": {
+          "instruction": "听录音并选择听到的名字。",
+          "feedback": "答题后文本：A: What's your name? B: My name is Nina."
+        },
+        "A04": {
+          "instruction": "听录音并选择听到的名字。",
+          "feedback": "答题后文本：A: What's your name? B: My name is Tom."
+        },
+        "A05": {
+          "instruction": "听录音并选择听到的名字。",
+          "feedback": "答题后文本：A: What's your name? B: My name is Lina."
+        },
+        "A06": {
+          "instruction": "听录音并选择听到的名字。",
+          "feedback": "答题后文本：A: What's your name? B: My name is Omar."
+        },
+        "A07": {
+          "instruction": "听录音：1 = 问候，2 = 告别。",
+          "feedback": "答题后文本：A: Hi! B: Hello!"
+        }
+      }
+    }
+  }
+}

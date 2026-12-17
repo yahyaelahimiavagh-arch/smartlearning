@@ -1,0 +1,640 @@
+{
+  "schema_version": 1,
+  "course_id": "en",
+  "lesson_id": "EN-PREA1-020",
+  "content_version": 1,
+  "assessment_version": 1,
+  "pass_percent": 85,
+  "essential_percent": 85,
+  "items": [
+    {
+      "item_id": "A01",
+      "objective_id": "EN-PREA1-REVIEW-EXIT",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل کوچک حرف وسط را انتخاب کن.",
+      "stimulus": "B E y",
+      "choices": [
+        "e",
+        "f",
+        "a"
+      ],
+      "answer": [
+        "e"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "پاسخ درست: e",
+      "error_codes": [
+        "meaning_recall",
+        "phrase_recall",
+        "number_recall",
+        "field_confusion",
+        "pronunciation_intelligibility"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A02",
+      "objective_id": "EN-PREA1-REVIEW-EXIT",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "گوش کن و حرف بزرگ را انتخاب کن.",
+      "stimulus": "D20-A02",
+      "choices": [
+        "U",
+        "A",
+        "O"
+      ],
+      "answer": [
+        "O"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن ضبط پس از پاسخ: O",
+      "error_codes": [
+        "meaning_recall",
+        "phrase_recall",
+        "number_recall",
+        "field_confusion",
+        "pronunciation_intelligibility"
+      ],
+      "role": "primary",
+      "media_ref": "audio/d20-a02.mp3"
+    },
+    {
+      "item_id": "A03",
+      "objective_id": "EN-PREA1-REVIEW-EXIT",
+      "objective_version": 1,
+      "type": "open_speaking",
+      "instruction": "با صدای بلند پاسخ مناسب بده.",
+      "stimulus": "Arrival · A: Hi!",
+      "choices": [],
+      "answer": [],
+      "rubric": [
+        "Appropriate greeting or farewell.",
+        "Intelligible response."
+      ],
+      "weight": 1,
+      "feedback": "نمونهٔ پاسخ؛ بدون نمرهٔ خودکار: Hi! / Hello!",
+      "error_codes": [
+        "meaning_recall",
+        "phrase_recall",
+        "number_recall",
+        "field_confusion",
+        "pronunciation_intelligibility"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A04",
+      "objective_id": "EN-PREA1-REVIEW-EXIT",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "گوش کن و نام را انتخاب کن.",
+      "stimulus": "D20-A04",
+      "choices": [
+        "Ada",
+        "Ben",
+        "Mia"
+      ],
+      "answer": [
+        "Mia"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن ضبط پس از پاسخ: A: What's your name? B: My name is Mia.",
+      "error_codes": [
+        "meaning_recall",
+        "phrase_recall",
+        "number_recall",
+        "field_confusion",
+        "pronunciation_intelligibility"
+      ],
+      "role": "primary",
+      "media_ref": "audio/d20-a04.mp3"
+    },
+    {
+      "item_id": "A05",
+      "objective_id": "EN-PREA1-REVIEW-EXIT",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "گوش کن و عدد را انتخاب کن.",
+      "stimulus": "D20-A05",
+      "choices": [
+        "10",
+        "6",
+        "8"
+      ],
+      "answer": [
+        "8"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن ضبط پس از پاسخ: eight",
+      "error_codes": [
+        "meaning_recall",
+        "phrase_recall",
+        "number_recall",
+        "field_confusion",
+        "pronunciation_intelligibility"
+      ],
+      "role": "primary",
+      "media_ref": "audio/d20-a05.mp3"
+    },
+    {
+      "item_id": "A06",
+      "objective_id": "EN-PREA1-REVIEW-EXIT",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "معنی تابلو: ۱ سرویس بهداشتی، ۲ خروج، ۳ توقف، ۴ باز است.",
+      "stimulus": "← EXIT",
+      "choices": [
+        "3",
+        "4",
+        "1",
+        "2"
+      ],
+      "answer": [
+        "2"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "پاسخ درست: 2",
+      "error_codes": [
+        "meaning_recall",
+        "phrase_recall",
+        "number_recall",
+        "field_confusion",
+        "pronunciation_intelligibility"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A07",
+      "objective_id": "EN-PREA1-REVIEW-EXIT",
+      "objective_version": 1,
+      "type": "open_speaking",
+      "instruction": "با کشور روی کارت جملهٔ معرفی را با صدای بلند بگو.",
+      "stimulus": "Role card A · Canada",
+      "choices": [],
+      "answer": [],
+      "rubric": [
+        "Uses I'm from and correct country.",
+        "Intelligible speech."
+      ],
+      "weight": 1,
+      "feedback": "نمونهٔ پاسخ؛ بدون نمرهٔ خودکار: I'm from Canada.",
+      "error_codes": [
+        "meaning_recall",
+        "phrase_recall",
+        "number_recall",
+        "field_confusion",
+        "pronunciation_intelligibility"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A08",
+      "objective_id": "EN-PREA1-REVIEW-EXIT",
+      "objective_version": 1,
+      "type": "open_writing",
+      "instruction": "با کارت ساختگی دو خانهٔ فرم را روی کاغذ یا در پاسخ متنی کامل کن.",
+      "stimulus": "Card: Ben · Japan\nCountry: ___\nName: ___",
+      "choices": [],
+      "answer": [],
+      "rubric": [
+        "Name and country in correct fields.",
+        "Letters present in order; distinguish capitalization errors.",
+        "Record copying separately from independent recall."
+      ],
+      "weight": 1,
+      "feedback": "نمونهٔ پاسخ؛ بدون نمرهٔ خودکار: Name: Ben\nCountry: Japan",
+      "error_codes": [
+        "meaning_recall",
+        "phrase_recall",
+        "number_recall",
+        "field_confusion",
+        "pronunciation_intelligibility"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A09",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل بزرگ حرف وسط را انتخاب کن.",
+      "stimulus": "m g Z",
+      "choices": [
+        "G",
+        "C",
+        "F"
+      ],
+      "answer": [
+        "G"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "پاسخ درست: G",
+      "error_codes": [
+        "letter_case",
+        "letter_confusion"
+      ],
+      "role": "review",
+      "media_ref": null
+    },
+    {
+      "item_id": "A10",
+      "objective_id": "EN-PREA1-LETTERS-2",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل کوچک حرف وسط را انتخاب کن.",
+      "stimulus": "x K B",
+      "choices": [
+        "k",
+        "l",
+        "h"
+      ],
+      "answer": [
+        "k"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "پاسخ درست: k",
+      "error_codes": [
+        "letter_case",
+        "letter_confusion"
+      ],
+      "role": "review",
+      "media_ref": null
+    },
+    {
+      "item_id": "A11",
+      "objective_id": "EN-PREA1-LETTERS-3",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل بزرگ حرف وسط را انتخاب کن.",
+      "stimulus": "v t H",
+      "choices": [
+        "U",
+        "S",
+        "T"
+      ],
+      "answer": [
+        "T"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "پاسخ درست: T",
+      "error_codes": [
+        "letter_case",
+        "letter_confusion"
+      ],
+      "role": "review",
+      "media_ref": null
+    },
+    {
+      "item_id": "A12",
+      "objective_id": "EN-PREA1-LETTERS-4",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل کوچک حرف وسط را انتخاب کن.",
+      "stimulus": "r W Q",
+      "choices": [
+        "v",
+        "w",
+        "x"
+      ],
+      "answer": [
+        "w"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "پاسخ درست: w",
+      "error_codes": [
+        "letter_case",
+        "letter_confusion"
+      ],
+      "role": "review",
+      "media_ref": null
+    },
+    {
+      "item_id": "A13",
+      "objective_id": "EN-PREA1-LETTER-SOUND",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "گوش کن و حرف بزرگ را انتخاب کن.",
+      "stimulus": "D20-A13",
+      "choices": [
+        "D",
+        "P",
+        "B"
+      ],
+      "answer": [
+        "P"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن ضبط پس از پاسخ: P",
+      "error_codes": [
+        "letter_name_match",
+        "sound_confusion"
+      ],
+      "role": "review",
+      "media_ref": "audio/d20-a13.mp3"
+    },
+    {
+      "item_id": "A14",
+      "objective_id": "EN-PREA1-GREETING-L",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "گوش کن: ۱ سلام، ۲ خداحافظی.",
+      "stimulus": "D20-A14",
+      "choices": [
+        "1",
+        "2"
+      ],
+      "answer": [
+        "2"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن ضبط پس از پاسخ: A: Goodbye! B: Goodbye!",
+      "error_codes": [
+        "meaning_recall",
+        "sound_confusion"
+      ],
+      "role": "review",
+      "media_ref": "audio/d20-a14.mp3"
+    },
+    {
+      "item_id": "A15",
+      "objective_id": "EN-PREA1-GREETING-SI",
+      "objective_version": 1,
+      "type": "open_speaking",
+      "instruction": "با صدای بلند پاسخ مناسب بده.",
+      "stimulus": "Departure · A: Goodbye!",
+      "choices": [],
+      "answer": [],
+      "rubric": [
+        "Appropriate greeting or farewell.",
+        "Intelligible response."
+      ],
+      "weight": 1,
+      "feedback": "نمونهٔ پاسخ؛ بدون نمرهٔ خودکار: Goodbye!",
+      "error_codes": [
+        "response_selection",
+        "pronunciation_intelligibility"
+      ],
+      "role": "review",
+      "media_ref": null
+    },
+    {
+      "item_id": "A16",
+      "objective_id": "EN-PREA1-NAME-L",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "گوش کن و نام را انتخاب کن.",
+      "stimulus": "D20-A16",
+      "choices": [
+        "Ada",
+        "Mia",
+        "Ben"
+      ],
+      "answer": [
+        "Ben"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن ضبط پس از پاسخ: A: What's your name? B: My name is Ben.",
+      "error_codes": [
+        "meaning_recall",
+        "detail_recognition"
+      ],
+      "role": "review",
+      "media_ref": "audio/d20-a16.mp3"
+    },
+    {
+      "item_id": "A17",
+      "objective_id": "EN-PREA1-NAME-SP",
+      "objective_version": 1,
+      "type": "open_speaking",
+      "instruction": "با نام روی کارت جملهٔ معرفی را بگو.",
+      "stimulus": "Name card · Eva",
+      "choices": [],
+      "answer": [],
+      "rubric": [
+        "Uses My name is and correct fictional name.",
+        "Intelligible speech."
+      ],
+      "weight": 1,
+      "feedback": "نمونهٔ پاسخ؛ بدون نمرهٔ خودکار: My name is Eva.",
+      "error_codes": [
+        "phrase_recall",
+        "pronunciation_intelligibility"
+      ],
+      "role": "review",
+      "media_ref": null
+    },
+    {
+      "item_id": "A18",
+      "objective_id": "EN-PREA1-NAME-SPELL",
+      "objective_version": 1,
+      "type": "open_speaking",
+      "instruction": "نام را با گفتن نام تک‌تک حروف هجی کن.",
+      "stimulus": "Name card · Bibi",
+      "choices": [],
+      "answer": [],
+      "rubric": [
+        "Says taught letter names in order including repeats.",
+        "Intelligible letters."
+      ],
+      "weight": 1,
+      "feedback": "نمونهٔ پاسخ؛ بدون نمرهٔ خودکار: B — I — B — I",
+      "error_codes": [
+        "letter_order",
+        "letter_name_match",
+        "pronunciation_intelligibility"
+      ],
+      "role": "review",
+      "media_ref": null
+    },
+    {
+      "item_id": "A19",
+      "objective_id": "EN-PREA1-NUMBERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "گوش کن و عدد را انتخاب کن.",
+      "stimulus": "D20-A19",
+      "choices": [
+        "2",
+        "4",
+        "0"
+      ],
+      "answer": [
+        "0"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن ضبط پس از پاسخ: zero",
+      "error_codes": [
+        "number_recall",
+        "sound_confusion"
+      ],
+      "role": "review",
+      "media_ref": "audio/d20-a19.mp3"
+    },
+    {
+      "item_id": "A20",
+      "objective_id": "EN-PREA1-NUMBERS-2",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "گوش کن و عدد را انتخاب کن.",
+      "stimulus": "D20-A20",
+      "choices": [
+        "9",
+        "6",
+        "7"
+      ],
+      "answer": [
+        "7"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن ضبط پس از پاسخ: seven",
+      "error_codes": [
+        "number_recall",
+        "sound_confusion"
+      ],
+      "role": "review",
+      "media_ref": "audio/d20-a20.mp3"
+    },
+    {
+      "item_id": "A21",
+      "objective_id": "EN-PREA1-LABELS",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "معنی تابلو: ۱ سرویس بهداشتی، ۲ خروج، ۳ توقف، ۴ باز است.",
+      "stimulus": "┌ WC ┐",
+      "choices": [
+        "2",
+        "3",
+        "4",
+        "1"
+      ],
+      "answer": [
+        "1"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "پاسخ درست: 1",
+      "error_codes": [
+        "meaning_recall",
+        "letter_confusion"
+      ],
+      "role": "review",
+      "media_ref": null
+    },
+    {
+      "item_id": "A22",
+      "objective_id": "EN-PREA1-ORIGIN-L",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "گوش کن و کشور را انتخاب کن.",
+      "stimulus": "D20-A22",
+      "choices": [
+        "Japan",
+        "Italy",
+        "Canada"
+      ],
+      "answer": [
+        "Italy"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن ضبط پس از پاسخ: A: Where are you from? B: I'm from Italy.",
+      "error_codes": [
+        "meaning_recall",
+        "detail_recognition"
+      ],
+      "role": "review",
+      "media_ref": "audio/d20-a22.mp3"
+    },
+    {
+      "item_id": "A23",
+      "objective_id": "EN-PREA1-ORIGIN-SP",
+      "objective_version": 1,
+      "type": "open_speaking",
+      "instruction": "با کشور روی کارت جملهٔ معرفی را با صدای بلند بگو.",
+      "stimulus": "Role card B · Japan",
+      "choices": [],
+      "answer": [],
+      "rubric": [
+        "Uses I'm from and correct country.",
+        "Intelligible speech."
+      ],
+      "weight": 1,
+      "feedback": "نمونهٔ پاسخ؛ بدون نمرهٔ خودکار: I'm from Japan.",
+      "error_codes": [
+        "phrase_recall",
+        "pronunciation_intelligibility"
+      ],
+      "role": "review",
+      "media_ref": null
+    },
+    {
+      "item_id": "A24",
+      "objective_id": "EN-PREA1-FORM-R",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شمارهٔ خانهٔ کشور را انتخاب کن.",
+      "stimulus": "1 [Country] ___\n2 [Name] ___",
+      "choices": [
+        "1",
+        "2"
+      ],
+      "answer": [
+        "1"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "پاسخ درست: 1",
+      "error_codes": [
+        "meaning_recall",
+        "field_confusion"
+      ],
+      "role": "review",
+      "media_ref": null
+    },
+    {
+      "item_id": "A25",
+      "objective_id": "EN-PREA1-FORM-W",
+      "objective_version": 1,
+      "type": "open_writing",
+      "instruction": "با کارت ساختگی دو خانهٔ فرم را روی کاغذ یا در پاسخ متنی کامل کن.",
+      "stimulus": "Card: Sam · Canada\nName: ___\nCountry: ___",
+      "choices": [],
+      "answer": [],
+      "rubric": [
+        "Name and country in correct fields.",
+        "Letters present in order; distinguish capitalization errors.",
+        "Record copying separately from independent recall."
+      ],
+      "weight": 1,
+      "feedback": "نمونهٔ پاسخ؛ بدون نمرهٔ خودکار: Name: Sam\nCountry: Canada",
+      "error_codes": [
+        "field_confusion",
+        "letter_order",
+        "spelling"
+      ],
+      "role": "review",
+      "media_ref": null
+    }
+  ]
+}

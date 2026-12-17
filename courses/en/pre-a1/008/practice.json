@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "course_id": "en",
+  "lesson_id": "EN-PREA1-008",
+  "content_version": 1,
+  "items": [
+    {
+      "item_id": "P01",
+      "objective_id": "EN-PREA1-GREETING-SI",
+      "objective_version": 1,
+      "type": "open_speaking",
+      "instruction": "با صدای بلند به طرف مقابل پاسخ بده.",
+      "stimulus": "At a door · A: Hello!",
+      "choices": [],
+      "answer": [],
+      "rubric": [
+        "Responds with Hello or Hi to greeting, Goodbye to farewell.",
+        "Speech is intelligible; accent imitation not required."
+      ],
+      "weight": 1,
+      "feedback": "نمونهٔ پاسخ: Hi! — این فعالیت بدون ارزیابی معتبر نمره ندارد.",
+      "error_codes": [
+        "response_selection",
+        "pronunciation_intelligibility"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "P02",
+      "objective_id": "EN-PREA1-GREETING-SI",
+      "objective_version": 1,
+      "type": "open_speaking",
+      "instruction": "با صدای بلند به طرف مقابل پاسخ بده.",
+      "stimulus": "End of class · A: Goodbye!",
+      "choices": [],
+      "answer": [],
+      "rubric": [
+        "Responds with Hello or Hi to greeting, Goodbye to farewell.",
+        "Speech is intelligible; accent imitation not required."
+      ],
+      "weight": 1,
+      "feedback": "نمونهٔ پاسخ: Goodbye! — این فعالیت بدون ارزیابی معتبر نمره ندارد.",
+      "error_codes": [
+        "response_selection",
+        "pronunciation_intelligibility"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "P03",
+      "objective_id": "EN-PREA1-GREETING-SI",
+      "objective_version": 1,
+      "type": "open_speaking",
+      "instruction": "با صدای بلند به طرف مقابل پاسخ بده.",
+      "stimulus": "At a desk · A: Hi!",
+      "choices": [],
+      "answer": [],
+      "rubric": [
+        "Responds with Hello or Hi to greeting, Goodbye to farewell.",
+        "Speech is intelligible; accent imitation not required."
+      ],
+      "weight": 1,
+      "feedback": "نمونهٔ پاسخ: Hello! — این فعالیت بدون ارزیابی معتبر نمره ندارد.",
+      "error_codes": [
+        "response_selection",
+        "pronunciation_intelligibility"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "P04",
+      "objective_id": "EN-PREA1-GREETING-L",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "گوش کن: ۱ سلام، ۲ خداحافظی.",
+      "stimulus": "D8-P04",
+      "choices": [
+        "1",
+        "2"
+      ],
+      "answer": [
+        "1"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن گفتار پس از پاسخ: A: Hello! B: Hi!",
+      "error_codes": [
+        "meaning_recall",
+        "sound_confusion"
+      ],
+      "role": "review",
+      "media_ref": "audio/d8-p04.mp3"
+    }
+  ]
+}

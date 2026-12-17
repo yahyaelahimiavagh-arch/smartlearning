@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "course_id": "en",
+  "lesson_id": "EN-PREA1-010",
+  "content_version": 1,
+  "sections": [
+    {
+      "kind": "explanation",
+      "lang": "fa",
+      "text": "امروز با عبارت ثابت My name is و یک نام ساختگی خودت را معرفی می‌کنی. این الگو را یک‌جا یاد بگیر."
+    },
+    {
+      "kind": "example",
+      "lang": "en",
+      "text": "My name is Lina."
+    },
+    {
+      "kind": "explanation",
+      "lang": "fa",
+      "text": "My name is ثابت می‌ماند و فقط نام آخر جمله تغییر می‌کند. وقتی کسی نامت را می‌پرسد، این جمله پاسخ کاملی است."
+    },
+    {
+      "kind": "example",
+      "lang": "en",
+      "text": "A: What's your name?\nB: My name is Omar."
+    },
+    {
+      "kind": "explanation",
+      "lang": "fa",
+      "text": "در این الگو is را حذف نکن. نام را پس از عبارت ثابت بگو؛ امروز فقط همین ساختار را تمرین می‌کنیم."
+    },
+    {
+      "kind": "instruction",
+      "lang": "fa",
+      "text": "جمله را یک بار آهسته و یک بار طبیعی بگو. از نام واقعی استفاده نکن؛ نمرهٔ گفتاری نیازمند ارزیابی معتبر است."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "course_id": "en",
+  "lesson_id": "EN-PREA1-017",
+  "content_version": 1,
+  "sections": [
+    {
+      "kind": "explanation",
+      "lang": "fa",
+      "text": "امروز با یک جملهٔ کوتاه می‌گویی اهل کدام کشور هستی. می‌توانی از نقش ساختگی استفاده کنی و نیازی به اطلاعات واقعی خودت نیست."
+    },
+    {
+      "kind": "example",
+      "lang": "en",
+      "text": "I'm from Canada.\nI'm from Japan.\nI'm from Italy."
+    },
+    {
+      "kind": "explanation",
+      "lang": "fa",
+      "text": "جمله سه بخش دارد: I'm، سپس from، و بعد نام کشور. هر بار فقط کشور را تغییر بده و دو بخش اول را ثابت نگه دار."
+    },
+    {
+      "kind": "example",
+      "lang": "en",
+      "text": "A: Hello!\nB: Hi!\nA: Where are you from?\nB: I'm from Japan."
+    },
+    {
+      "kind": "common_error",
+      "lang": "fa",
+      "text": "برای این الگو from را حذف نکن. پاسخ I'm Japan برای هدف امروز مناسب نیست؛ پاسخ موردنظر I'm from Japan است."
+    },
+    {
+      "kind": "instruction",
+      "lang": "fa",
+      "text": "سه کارت با نام کشورها آماده کن. کارت‌ها را جابه‌جا کن و هر بار جمله را با صدای بلند بگو. وضوح مهم است؛ تقلید لهجه لازم نیست و نمرهٔ خودکار نداریم."
+    }
+  ]
+}

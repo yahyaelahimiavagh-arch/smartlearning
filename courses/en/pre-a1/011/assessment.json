@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "course_id": "en",
+  "lesson_id": "EN-PREA1-011",
+  "content_version": 1,
+  "assessment_version": 1,
+  "pass_percent": 85,
+  "essential_percent": 85,
+  "items": [
+    {
+      "item_id": "A01",
+      "objective_id": "EN-PREA1-NAME-SPELL",
+      "objective_version": 1,
+      "type": "open_speaking",
+      "instruction": "نام را حرف‌به‌حرف با صدای بلند هجی کن.",
+      "stimulus": "Dee",
+      "choices": [],
+      "answer": [],
+      "rubric": [
+        "Pronounces letter names in the indicated order, including repetitions.",
+        "Intelligible letter names; no accent imitation."
+      ],
+      "weight": 1,
+      "feedback": "نمونهٔ پاسخ: D — E — E — این فعالیت بدون ارزیابی معتبر نمره ندارد.",
+      "error_codes": [
+        "letter_order",
+        "letter_name_match",
+        "pronunciation_intelligibility"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A02",
+      "objective_id": "EN-PREA1-NAME-SPELL",
+      "objective_version": 1,
+      "type": "open_speaking",
+      "instruction": "نام را حرف‌به‌حرف با صدای بلند هجی کن.",
+      "stimulus": "Ida",
+      "choices": [],
+      "answer": [],
+      "rubric": [
+        "Pronounces letter names in the indicated order, including repetitions.",
+        "Intelligible letter names; no accent imitation."
+      ],
+      "weight": 1,
+      "feedback": "نمونهٔ پاسخ: I — D — A — این فعالیت بدون ارزیابی معتبر نمره ندارد.",
+      "error_codes": [
+        "letter_order",
+        "letter_name_match",
+        "pronunciation_intelligibility"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A03",
+      "objective_id": "EN-PREA1-NAME-SPELL",
+      "objective_version": 1,
+      "type": "open_speaking",
+      "instruction": "نام را حرف‌به‌حرف با صدای بلند هجی کن.",
+      "stimulus": "Pia",
+      "choices": [],
+      "answer": [],
+      "rubric": [
+        "Pronounces letter names in the indicated order, including repetitions.",
+        "Intelligible letter names; no accent imitation."
+      ],
+      "weight": 1,
+      "feedback": "نمونهٔ پاسخ: P — I — A — این فعالیت بدون ارزیابی معتبر نمره ندارد.",
+      "error_codes": [
+        "letter_order",
+        "letter_name_match",
+        "pronunciation_intelligibility"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A04",
+      "objective_id": "EN-PREA1-NAME-SPELL",
+      "objective_version": 1,
+      "type": "open_speaking",
+      "instruction": "نام را حرف‌به‌حرف با صدای بلند هجی کن.",
+      "stimulus": "Bibi",
+      "choices": [],
+      "answer": [],
+      "rubric": [
+        "Pronounces letter names in the indicated order, including repetitions.",
+        "Intelligible letter names; no accent imitation."
+      ],
+      "weight": 1,
+      "feedback": "نمونهٔ پاسخ: B — I — B — I — این فعالیت بدون ارزیابی معتبر نمره ندارد.",
+      "error_codes": [
+        "letter_order",
+        "letter_name_match",
+        "pronunciation_intelligibility"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A05",
+      "objective_id": "EN-PREA1-LETTERS-4",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل بزرگ حرف وسط را انتخاب کن.",
+      "stimulus": "e  z  A",
+      "choices": [
+        "Z",
+        "E",
+        "A"
+      ],
+      "answer": [
+        "Z"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "نمونهٔ پاسخ: Z",
+      "error_codes": [
+        "letter_case",
+        "letter_confusion"
+      ],
+      "role": "review",
+      "media_ref": null
+    },
+    {
+      "item_id": "A06",
+      "objective_id": "EN-PREA1-LETTER-SOUND",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "گوش کن و حرف بزرگ را انتخاب کن.",
+      "stimulus": "D11-A06",
+      "choices": [
+        "I",
+        "O",
+        "U"
+      ],
+      "answer": [
+        "I"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن گفتار پس از پاسخ: I",
+      "error_codes": [
+        "letter_name_match",
+        "sound_confusion"
+      ],
+      "role": "review",
+      "media_ref": "audio/d11-a06.mp3"
+    },
+    {
+      "item_id": "A07",
+      "objective_id": "EN-PREA1-NAME-SP",
+      "objective_version": 1,
+      "type": "open_speaking",
+      "instruction": "با نام داده‌شده جملهٔ معرفی را بگو.",
+      "stimulus": "Introduce yourself · Ada",
+      "choices": [],
+      "answer": [],
+      "rubric": [
+        "Uses My name is followed by the indicated name.",
+        "Intelligible phrase and name."
+      ],
+      "weight": 1,
+      "feedback": "نمونهٔ پاسخ: My name is Ada. — این فعالیت بدون ارزیابی معتبر نمره ندارد.",
+      "error_codes": [
+        "phrase_recall",
+        "pronunciation_intelligibility"
+      ],
+      "role": "review",
+      "media_ref": null
+    }
+  ]
+}

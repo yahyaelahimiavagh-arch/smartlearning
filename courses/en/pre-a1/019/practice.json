@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "course_id": "en",
+  "lesson_id": "EN-PREA1-019",
+  "content_version": 1,
+  "items": [
+    {
+      "item_id": "P01",
+      "objective_id": "EN-PREA1-FORM-W",
+      "objective_version": 1,
+      "type": "open_writing",
+      "instruction": "فرم را با اطلاعات ساختگی کارت روی کاغذ یا در پاسخ متنی کامل کن.",
+      "stimulus": "Card: Mia · Canada\nName: ___\nCountry: ___",
+      "choices": [],
+      "answer": [],
+      "rubric": [
+        "Correct name in Name and country in Country.",
+        "Required letters present in correct order; minor capitalization variation distinguished from spelling.",
+        "Record copying from cue separately from independent recall; no automatic mastery."
+      ],
+      "weight": 1,
+      "feedback": "نمونهٔ پاسخ؛ بدون نمرهٔ خودکار: Name: Mia\nCountry: Canada",
+      "error_codes": [
+        "field_confusion",
+        "letter_order",
+        "spelling"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "P02",
+      "objective_id": "EN-PREA1-FORM-W",
+      "objective_version": 1,
+      "type": "open_writing",
+      "instruction": "فرم را با اطلاعات ساختگی کارت روی کاغذ یا در پاسخ متنی کامل کن.",
+      "stimulus": "Card: Leo · Japan\nCountry: ___\nName: ___",
+      "choices": [],
+      "answer": [],
+      "rubric": [
+        "Correct name in Name and country in Country.",
+        "Required letters present in correct order; minor capitalization variation distinguished from spelling.",
+        "Record copying from cue separately from independent recall; no automatic mastery."
+      ],
+      "weight": 1,
+      "feedback": "نمونهٔ پاسخ؛ بدون نمرهٔ خودکار: Name: Leo\nCountry: Japan",
+      "error_codes": [
+        "field_confusion",
+        "letter_order",
+        "spelling"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "P03",
+      "objective_id": "EN-PREA1-FORM-R",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شمارهٔ خانهٔ نام را انتخاب کن.",
+      "stimulus": "1. Country ___\n2. Name ___",
+      "choices": [
+        "1",
+        "2"
+      ],
+      "answer": [
+        "2"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "پاسخ درست: 2",
+      "error_codes": [
+        "meaning_recall",
+        "field_confusion"
+      ],
+      "role": "review",
+      "media_ref": null
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "course_id": "en",
+  "lesson_id": "EN-PREA1-008",
+  "content_version": 1,
+  "level": "Pre-A1",
+  "sequence": 8,
+  "focus": "speaking",
+  "title": "Responding to greetings",
+  "primary_objective_id": "EN-PREA1-GREETING-SI",
+  "prerequisites": [
+    "EN-PREA1-GREETING-L"
+  ],
+  "reuses": [
+    "EN-PREA1-LETTER-SOUND",
+    "EN-PREA1-GREETING-L"
+  ],
+  "assessment_version": 1,
+  "estimated_minutes": 25,
+  "content_ref": "content.json",
+  "practice_ref": "practice.json",
+  "assessment_ref": "assessment.json",
+  "ai_prompt_ref": "prompts.json"
+}

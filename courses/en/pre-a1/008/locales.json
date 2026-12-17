@@ -1,0 +1,236 @@
+{
+  "schema_version": 1,
+  "lesson_id": "EN-PREA1-008",
+  "locales": {
+    "fa": {
+      "sections": {
+        "0": "امروز خودت به سلام و خداحافظی پاسخ می‌دهی. یک واژهٔ کوتاه و مناسب کافی است؛ هدف ساخت جملهٔ طولانی نیست.",
+        "2": "در شروع ملاقات Hello یا Hi بگو. لازم نیست دقیقاً همان کلمهٔ طرف مقابل را تکرار کنی. هر دو پاسخ مناسب‌اند.",
+        "4": "Goodbye برای پایان گفتگو است، نه شروع آن. به موقعیت دقت کن؛ پاسخ باید با شروع یا پایان دیدار هماهنگ باشد.",
+        "5": "اول پاسخ را بلند بگو، سپس با نمونه مقایسه کن. بدون ارزیاب معتبر، این فقط تمرین گفتاری است."
+      },
+      "items": {
+        "P01": {
+          "instruction": "با صدای بلند به طرف مقابل پاسخ بده.",
+          "feedback": "نمونهٔ پاسخ: Hi! — این فعالیت بدون ارزیابی معتبر نمره ندارد."
+        },
+        "P02": {
+          "instruction": "با صدای بلند به طرف مقابل پاسخ بده.",
+          "feedback": "نمونهٔ پاسخ: Goodbye! — این فعالیت بدون ارزیابی معتبر نمره ندارد."
+        },
+        "P03": {
+          "instruction": "با صدای بلند به طرف مقابل پاسخ بده.",
+          "feedback": "نمونهٔ پاسخ: Hello! — این فعالیت بدون ارزیابی معتبر نمره ندارد."
+        },
+        "P04": {
+          "instruction": "گوش کن: ۱ سلام، ۲ خداحافظی.",
+          "feedback": "متن گفتار پس از پاسخ: A: Hello! B: Hi!"
+        },
+        "A01": {
+          "instruction": "با صدای بلند به طرف مقابل پاسخ بده.",
+          "feedback": "نمونهٔ پاسخ: Hello! — این فعالیت بدون ارزیابی معتبر نمره ندارد."
+        },
+        "A02": {
+          "instruction": "با صدای بلند به طرف مقابل پاسخ بده.",
+          "feedback": "نمونهٔ پاسخ: Goodbye! — این فعالیت بدون ارزیابی معتبر نمره ندارد."
+        },
+        "A03": {
+          "instruction": "با صدای بلند به طرف مقابل پاسخ بده.",
+          "feedback": "نمونهٔ پاسخ: Hi! — این فعالیت بدون ارزیابی معتبر نمره ندارد."
+        },
+        "A04": {
+          "instruction": "با صدای بلند به طرف مقابل پاسخ بده.",
+          "feedback": "نمونهٔ پاسخ: Goodbye! — این فعالیت بدون ارزیابی معتبر نمره ندارد."
+        },
+        "A05": {
+          "instruction": "گوش کن: ۱ سلام، ۲ خداحافظی.",
+          "feedback": "متن گفتار پس از پاسخ: A: Goodbye! B: Goodbye!"
+        }
+      }
+    },
+    "en": {
+      "sections": {
+        "0": "Today respond to greetings and farewells. A short appropriate reply is enough; long sentences are not the goal.",
+        "2": "At the beginning of a meeting, say Hello or Hi. You need not repeat the exact word; both work.",
+        "4": "Goodbye closes an exchange rather than opening it. Match the reply to the situation.",
+        "5": "Say your reply before comparing with the model. Without a valid evaluator, this is speaking practice only."
+      },
+      "items": {
+        "P01": {
+          "instruction": "Reply aloud to the other speaker.",
+          "feedback": "Model response: Hi! — No score without valid skill evaluation."
+        },
+        "P02": {
+          "instruction": "Reply aloud to the other speaker.",
+          "feedback": "Model response: Goodbye! — No score without valid skill evaluation."
+        },
+        "P03": {
+          "instruction": "Reply aloud to the other speaker.",
+          "feedback": "Model response: Hello! — No score without valid skill evaluation."
+        },
+        "P04": {
+          "instruction": "Listen: 1 = greeting, 2 = farewell.",
+          "feedback": "Transcript after answering: A: Hello! B: Hi!"
+        },
+        "A01": {
+          "instruction": "Reply aloud to the other speaker.",
+          "feedback": "Model response: Hello! — No score without valid skill evaluation."
+        },
+        "A02": {
+          "instruction": "Reply aloud to the other speaker.",
+          "feedback": "Model response: Goodbye! — No score without valid skill evaluation."
+        },
+        "A03": {
+          "instruction": "Reply aloud to the other speaker.",
+          "feedback": "Model response: Hi! — No score without valid skill evaluation."
+        },
+        "A04": {
+          "instruction": "Reply aloud to the other speaker.",
+          "feedback": "Model response: Goodbye! — No score without valid skill evaluation."
+        },
+        "A05": {
+          "instruction": "Listen: 1 = greeting, 2 = farewell.",
+          "feedback": "Transcript after answering: A: Goodbye! B: Goodbye!"
+        }
+      }
+    },
+    "tr": {
+      "sections": {
+        "0": "Bugün selam ve vedaya cevap ver. Kısa ve uygun bir cevap yeterli; uzun cümle hedef değil.",
+        "2": "Karşılaşınca Hello veya Hi de. Aynı kelimeyi tekrar etmen gerekmez; ikisi de uygun.",
+        "4": "Goodbye konuşmayı bitirir, başlatmaz. Cevabı duruma uygun seç.",
+        "5": "Önce sesli cevap ver, sonra örnekle karşılaştır. Geçerli değerlendirici yoksa yalnızca alıştırmadır."
+      },
+      "items": {
+        "P01": {
+          "instruction": "Karşıdaki kişiye sesli cevap ver.",
+          "feedback": "Örnek cevap: Hi! — Geçerli değerlendirme olmadan puan verilmez."
+        },
+        "P02": {
+          "instruction": "Karşıdaki kişiye sesli cevap ver.",
+          "feedback": "Örnek cevap: Goodbye! — Geçerli değerlendirme olmadan puan verilmez."
+        },
+        "P03": {
+          "instruction": "Karşıdaki kişiye sesli cevap ver.",
+          "feedback": "Örnek cevap: Hello! — Geçerli değerlendirme olmadan puan verilmez."
+        },
+        "P04": {
+          "instruction": "Dinle: 1 = selam, 2 = veda.",
+          "feedback": "Cevap sonrası metin: A: Hello! B: Hi!"
+        },
+        "A01": {
+          "instruction": "Karşıdaki kişiye sesli cevap ver.",
+          "feedback": "Örnek cevap: Hello! — Geçerli değerlendirme olmadan puan verilmez."
+        },
+        "A02": {
+          "instruction": "Karşıdaki kişiye sesli cevap ver.",
+          "feedback": "Örnek cevap: Goodbye! — Geçerli değerlendirme olmadan puan verilmez."
+        },
+        "A03": {
+          "instruction": "Karşıdaki kişiye sesli cevap ver.",
+          "feedback": "Örnek cevap: Hi! — Geçerli değerlendirme olmadan puan verilmez."
+        },
+        "A04": {
+          "instruction": "Karşıdaki kişiye sesli cevap ver.",
+          "feedback": "Örnek cevap: Goodbye! — Geçerli değerlendirme olmadan puan verilmez."
+        },
+        "A05": {
+          "instruction": "Dinle: 1 = selam, 2 = veda.",
+          "feedback": "Cevap sonrası metin: A: Goodbye! B: Goodbye!"
+        }
+      }
+    },
+    "ru": {
+      "sections": {
+        "0": "Сегодня отвечай на приветствия и прощания. Достаточно короткой подходящей реплики.",
+        "2": "При встрече скажи Hello или Hi. Не обязательно повторять то же слово: оба подходят.",
+        "4": "Goodbye завершает разговор, а не начинает его. Выбирай ответ по ситуации.",
+        "5": "Сначала ответь вслух, затем сравни с образцом. Без оценивания это только практика."
+      },
+      "items": {
+        "P01": {
+          "instruction": "Ответь собеседнику вслух.",
+          "feedback": "Пример ответа: Hi! — Без достоверной оценки балл не начисляется."
+        },
+        "P02": {
+          "instruction": "Ответь собеседнику вслух.",
+          "feedback": "Пример ответа: Goodbye! — Без достоверной оценки балл не начисляется."
+        },
+        "P03": {
+          "instruction": "Ответь собеседнику вслух.",
+          "feedback": "Пример ответа: Hello! — Без достоверной оценки балл не начисляется."
+        },
+        "P04": {
+          "instruction": "Послушай: 1 = приветствие, 2 = прощание.",
+          "feedback": "Текст после ответа: A: Hello! B: Hi!"
+        },
+        "A01": {
+          "instruction": "Ответь собеседнику вслух.",
+          "feedback": "Пример ответа: Hello! — Без достоверной оценки балл не начисляется."
+        },
+        "A02": {
+          "instruction": "Ответь собеседнику вслух.",
+          "feedback": "Пример ответа: Goodbye! — Без достоверной оценки балл не начисляется."
+        },
+        "A03": {
+          "instruction": "Ответь собеседнику вслух.",
+          "feedback": "Пример ответа: Hi! — Без достоверной оценки балл не начисляется."
+        },
+        "A04": {
+          "instruction": "Ответь собеседнику вслух.",
+          "feedback": "Пример ответа: Goodbye! — Без достоверной оценки балл не начисляется."
+        },
+        "A05": {
+          "instruction": "Послушай: 1 = приветствие, 2 = прощание.",
+          "feedback": "Текст после ответа: A: Goodbye! B: Goodbye!"
+        }
+      }
+    },
+    "zh-Hans": {
+      "sections": {
+        "0": "今天练习回应问候和告别。简短得体即可，不必说长句。",
+        "2": "见面时说 Hello 或 Hi。不必完全重复对方的词，两者都合适。",
+        "4": "Goodbye 用于结束对话，而不是开场。根据情境回应。",
+        "5": "先大声作答，再与示例比较。没有有效评估时仅为口语练习。"
+      },
+      "items": {
+        "P01": {
+          "instruction": "大声回应对方。",
+          "feedback": "示例回答：Hi! — 没有有效技能评估，不计分。"
+        },
+        "P02": {
+          "instruction": "大声回应对方。",
+          "feedback": "示例回答：Goodbye! — 没有有效技能评估，不计分。"
+        },
+        "P03": {
+          "instruction": "大声回应对方。",
+          "feedback": "示例回答：Hello! — 没有有效技能评估，不计分。"
+        },
+        "P04": {
+          "instruction": "听录音：1 = 问候，2 = 告别。",
+          "feedback": "答题后文本：A: Hello! B: Hi!"
+        },
+        "A01": {
+          "instruction": "大声回应对方。",
+          "feedback": "示例回答：Hello! — 没有有效技能评估，不计分。"
+        },
+        "A02": {
+          "instruction": "大声回应对方。",
+          "feedback": "示例回答：Goodbye! — 没有有效技能评估，不计分。"
+        },
+        "A03": {
+          "instruction": "大声回应对方。",
+          "feedback": "示例回答：Hi! — 没有有效技能评估，不计分。"
+        },
+        "A04": {
+          "instruction": "大声回应对方。",
+          "feedback": "示例回答：Goodbye! — 没有有效技能评估，不计分。"
+        },
+        "A05": {
+          "instruction": "听录音：1 = 问候，2 = 告别。",
+          "feedback": "答题后文本：A: Goodbye! B: Goodbye!"
+        }
+      }
+    }
+  }
+}

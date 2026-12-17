@@ -1,0 +1,296 @@
+{
+  "schema_version": 1,
+  "lesson_id": "EN-PREA1-018",
+  "locales": {
+    "fa": {
+      "sections": {
+        "0": "امروز دو خانهٔ یک فرم ساده را می‌خوانی. Name یعنی نام و Country یعنی کشور. هدف تشخیص جای درست اطلاعات است، نه وارد کردن اطلاعات واقعی.",
+        "2": "خط خالی کنار هر عنوان به همان عنوان تعلق دارد. اگر ترتیب خانه‌ها تغییر کند، به خود کلمه نگاه کن؛ همیشه خانهٔ اول نام نیست.",
+        "4": "Ada در خانهٔ Name و Japan در خانهٔ Country قرار می‌گیرد. شکل بزرگ NAME و COUNTRY همان معنی را دارد.",
+        "6": "بدون نگاه به نمونه، شمارهٔ خانهٔ خواسته‌شده را پیدا کن. برای تمرین از فرم ساختگی استفاده کن."
+      },
+      "items": {
+        "P01": {
+          "instruction": "شمارهٔ خانهٔ نام را انتخاب کن.",
+          "feedback": "پاسخ درست: 1"
+        },
+        "P02": {
+          "instruction": "شمارهٔ خانهٔ کشور را انتخاب کن.",
+          "feedback": "پاسخ درست: 1"
+        },
+        "P03": {
+          "instruction": "شمارهٔ خانهٔ نام را انتخاب کن.",
+          "feedback": "پاسخ درست: 2"
+        },
+        "P04": {
+          "instruction": "شمارهٔ خانهٔ کشور را انتخاب کن.",
+          "feedback": "پاسخ درست: 2"
+        },
+        "P05": {
+          "instruction": "معنی تابلو: ۱ سرویس بهداشتی، ۲ خروج، ۳ توقف، ۴ باز است.",
+          "feedback": "پاسخ درست: 2"
+        },
+        "A01": {
+          "instruction": "شمارهٔ خانهٔ کشور را انتخاب کن.",
+          "feedback": "پاسخ درست: 2"
+        },
+        "A02": {
+          "instruction": "شمارهٔ خانهٔ نام را انتخاب کن.",
+          "feedback": "پاسخ درست: 2"
+        },
+        "A03": {
+          "instruction": "شمارهٔ خانهٔ کشور را انتخاب کن.",
+          "feedback": "پاسخ درست: 1"
+        },
+        "A04": {
+          "instruction": "شمارهٔ خانهٔ نام را انتخاب کن.",
+          "feedback": "پاسخ درست: 1"
+        },
+        "A05": {
+          "instruction": "شمارهٔ خانهٔ نام را انتخاب کن.",
+          "feedback": "پاسخ درست: 1"
+        },
+        "A06": {
+          "instruction": "شمارهٔ خانهٔ کشور را انتخاب کن.",
+          "feedback": "پاسخ درست: 1"
+        },
+        "A07": {
+          "instruction": "معنی تابلو: ۱ سرویس بهداشتی، ۲ خروج، ۳ توقف، ۴ باز است.",
+          "feedback": "پاسخ درست: 4"
+        }
+      }
+    },
+    "en": {
+      "sections": {
+        "0": "Today read two fields on a simple form. Name is a person's name and Country is a country. Locate the correct field; real details are not needed.",
+        "2": "The blank belongs to its label. If the order changes, read the label itself; the first field is not always Name.",
+        "4": "Ada belongs in Name and Japan in Country. Uppercase NAME and COUNTRY have the same meanings.",
+        "6": "Without looking at the model, find the requested field number. Practise with fictional forms."
+      },
+      "items": {
+        "P01": {
+          "instruction": "Choose the number of the name field.",
+          "feedback": "Correct answer: 1"
+        },
+        "P02": {
+          "instruction": "Choose the number of the country field.",
+          "feedback": "Correct answer: 1"
+        },
+        "P03": {
+          "instruction": "Choose the number of the name field.",
+          "feedback": "Correct answer: 2"
+        },
+        "P04": {
+          "instruction": "Choose the number of the country field.",
+          "feedback": "Correct answer: 2"
+        },
+        "P05": {
+          "instruction": "Sign meaning: 1 toilet, 2 exit, 3 stop, 4 open.",
+          "feedback": "Correct answer: 2"
+        },
+        "A01": {
+          "instruction": "Choose the number of the country field.",
+          "feedback": "Correct answer: 2"
+        },
+        "A02": {
+          "instruction": "Choose the number of the name field.",
+          "feedback": "Correct answer: 2"
+        },
+        "A03": {
+          "instruction": "Choose the number of the country field.",
+          "feedback": "Correct answer: 1"
+        },
+        "A04": {
+          "instruction": "Choose the number of the name field.",
+          "feedback": "Correct answer: 1"
+        },
+        "A05": {
+          "instruction": "Choose the number of the name field.",
+          "feedback": "Correct answer: 1"
+        },
+        "A06": {
+          "instruction": "Choose the number of the country field.",
+          "feedback": "Correct answer: 1"
+        },
+        "A07": {
+          "instruction": "Sign meaning: 1 toilet, 2 exit, 3 stop, 4 open.",
+          "feedback": "Correct answer: 4"
+        }
+      }
+    },
+    "tr": {
+      "sections": {
+        "0": "Bugün basit bir formun iki alanını oku. Name ad, Country ülke demektir. Doğru alanı bul; gerçek bilgi gerekmez.",
+        "2": "Boşluk kendi etiketine aittir. Sıra değişirse etiketin kendisini oku; ilk alan her zaman Name değildir.",
+        "4": "Ada Name, Japan Country alanına aittir. Büyük harfli NAME ve COUNTRY aynı anlama gelir.",
+        "6": "Örneğe bakmadan istenen alanın numarasını bul. Kurgusal formlarla çalış."
+      },
+      "items": {
+        "P01": {
+          "instruction": "Ad alanının numarasını seç.",
+          "feedback": "Doğru yanıt: 1"
+        },
+        "P02": {
+          "instruction": "Ülke alanının numarasını seç.",
+          "feedback": "Doğru yanıt: 1"
+        },
+        "P03": {
+          "instruction": "Ad alanının numarasını seç.",
+          "feedback": "Doğru yanıt: 2"
+        },
+        "P04": {
+          "instruction": "Ülke alanının numarasını seç.",
+          "feedback": "Doğru yanıt: 2"
+        },
+        "P05": {
+          "instruction": "Levha anlamı: 1 tuvalet, 2 çıkış, 3 dur, 4 açık.",
+          "feedback": "Doğru yanıt: 2"
+        },
+        "A01": {
+          "instruction": "Ülke alanının numarasını seç.",
+          "feedback": "Doğru yanıt: 2"
+        },
+        "A02": {
+          "instruction": "Ad alanının numarasını seç.",
+          "feedback": "Doğru yanıt: 2"
+        },
+        "A03": {
+          "instruction": "Ülke alanının numarasını seç.",
+          "feedback": "Doğru yanıt: 1"
+        },
+        "A04": {
+          "instruction": "Ad alanının numarasını seç.",
+          "feedback": "Doğru yanıt: 1"
+        },
+        "A05": {
+          "instruction": "Ad alanının numarasını seç.",
+          "feedback": "Doğru yanıt: 1"
+        },
+        "A06": {
+          "instruction": "Ülke alanının numarasını seç.",
+          "feedback": "Doğru yanıt: 1"
+        },
+        "A07": {
+          "instruction": "Levha anlamı: 1 tuvalet, 2 çıkış, 3 dur, 4 açık.",
+          "feedback": "Doğru yanıt: 4"
+        }
+      }
+    },
+    "ru": {
+      "sections": {
+        "0": "Сегодня прочитай два поля простой формы. Name — имя, Country — страна. Найди нужное поле; реальные данные не нужны.",
+        "2": "Пустая строка относится к своему заголовку. При смене порядка читай заголовок: Name не всегда первое поле.",
+        "4": "Ada относится к Name, Japan — к Country. Заглавные NAME и COUNTRY имеют те же значения.",
+        "6": "Не глядя на пример, найди номер нужного поля. Используй вымышленные формы."
+      },
+      "items": {
+        "P01": {
+          "instruction": "Выбери номер поля имени.",
+          "feedback": "Правильный ответ: 1"
+        },
+        "P02": {
+          "instruction": "Выбери номер поля страны.",
+          "feedback": "Правильный ответ: 1"
+        },
+        "P03": {
+          "instruction": "Выбери номер поля имени.",
+          "feedback": "Правильный ответ: 2"
+        },
+        "P04": {
+          "instruction": "Выбери номер поля страны.",
+          "feedback": "Правильный ответ: 2"
+        },
+        "P05": {
+          "instruction": "Значение: 1 туалет, 2 выход, 3 остановись, 4 открыто.",
+          "feedback": "Правильный ответ: 2"
+        },
+        "A01": {
+          "instruction": "Выбери номер поля страны.",
+          "feedback": "Правильный ответ: 2"
+        },
+        "A02": {
+          "instruction": "Выбери номер поля имени.",
+          "feedback": "Правильный ответ: 2"
+        },
+        "A03": {
+          "instruction": "Выбери номер поля страны.",
+          "feedback": "Правильный ответ: 1"
+        },
+        "A04": {
+          "instruction": "Выбери номер поля имени.",
+          "feedback": "Правильный ответ: 1"
+        },
+        "A05": {
+          "instruction": "Выбери номер поля имени.",
+          "feedback": "Правильный ответ: 1"
+        },
+        "A06": {
+          "instruction": "Выбери номер поля страны.",
+          "feedback": "Правильный ответ: 1"
+        },
+        "A07": {
+          "instruction": "Значение: 1 туалет, 2 выход, 3 остановись, 4 открыто.",
+          "feedback": "Правильный ответ: 4"
+        }
+      }
+    },
+    "zh-Hans": {
+      "sections": {
+        "0": "今天阅读简单表格中的两栏。Name 表示姓名，Country 表示国家。找到正确栏位，无需真实信息。",
+        "2": "空白属于对应的标签。顺序改变时阅读标签本身；第一栏不一定是 Name。",
+        "4": "Ada 属于 Name，Japan 属于 Country。大写 NAME 和 COUNTRY 含义不变。",
+        "6": "不看示例，找到要求的栏位编号。使用虚构表格练习。"
+      },
+      "items": {
+        "P01": {
+          "instruction": "选择姓名栏的编号。",
+          "feedback": "正确答案：1"
+        },
+        "P02": {
+          "instruction": "选择国家栏的编号。",
+          "feedback": "正确答案：1"
+        },
+        "P03": {
+          "instruction": "选择姓名栏的编号。",
+          "feedback": "正确答案：2"
+        },
+        "P04": {
+          "instruction": "选择国家栏的编号。",
+          "feedback": "正确答案：2"
+        },
+        "P05": {
+          "instruction": "标志含义：1 洗手间，2 出口，3 停止，4 营业中。",
+          "feedback": "正确答案：2"
+        },
+        "A01": {
+          "instruction": "选择国家栏的编号。",
+          "feedback": "正确答案：2"
+        },
+        "A02": {
+          "instruction": "选择姓名栏的编号。",
+          "feedback": "正确答案：2"
+        },
+        "A03": {
+          "instruction": "选择国家栏的编号。",
+          "feedback": "正确答案：1"
+        },
+        "A04": {
+          "instruction": "选择姓名栏的编号。",
+          "feedback": "正确答案：1"
+        },
+        "A05": {
+          "instruction": "选择姓名栏的编号。",
+          "feedback": "正确答案：1"
+        },
+        "A06": {
+          "instruction": "选择国家栏的编号。",
+          "feedback": "正确答案：1"
+        },
+        "A07": {
+          "instruction": "标志含义：1 洗手间，2 出口，3 停止，4 营业中。",
+          "feedback": "正确答案：4"
+        }
+      }
+    }
+  }
+}

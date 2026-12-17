@@ -1,0 +1,356 @@
+{
+  "schema_version": 1,
+  "lesson_id": "EN-PREA1-012",
+  "locales": {
+    "fa": {
+      "sections": {
+        "0": "امروز نام انگلیسی اعداد صفر تا پنج را می‌شناسی و به رقم آن‌ها وصل می‌کنی. هدف شنیدن و تشخیص است، نه حل مسئله یا املای واژه.",
+        "2": "صفر یعنی هیچ موردی وجود ندارد؛ one برای یک مورد و two برای دو مورد است. رقم‌ها را از چپ به راست بخوان و واژهٔ انگلیسی مربوط را پیدا کن.",
+        "4": "two و three را با هم اشتباه نگیر؛ two عدد ۲ و three عدد ۳ است. شکل نوشته‌شده تنها کمک آموزشی است و در آزمون شنیداری نباید جواب را از متن بخوانی.",
+        "5": "رقم‌های ۴، ۰، ۲، ۵، ۱، ۳ را روی کاغذ بنویس و بدون نگاه به جدول نامشان را مرور کن. تا ضبط انسانی آماده شود، آزمون شنیداری نمره ندارد."
+      },
+      "items": {
+        "P01": {
+          "instruction": "به ضبط گوش کن و رقم شنیده‌شده را انتخاب کن.",
+          "feedback": "متن گفتار پس از پاسخ: zero"
+        },
+        "P02": {
+          "instruction": "به ضبط گوش کن و رقم شنیده‌شده را انتخاب کن.",
+          "feedback": "متن گفتار پس از پاسخ: three"
+        },
+        "P03": {
+          "instruction": "به ضبط گوش کن و رقم شنیده‌شده را انتخاب کن.",
+          "feedback": "متن گفتار پس از پاسخ: one"
+        },
+        "P04": {
+          "instruction": "به ضبط گوش کن و رقم شنیده‌شده را انتخاب کن.",
+          "feedback": "متن گفتار پس از پاسخ: five"
+        },
+        "P05": {
+          "instruction": "به ضبط گوش کن و رقم شنیده‌شده را انتخاب کن.",
+          "feedback": "متن گفتار پس از پاسخ: two"
+        },
+        "P06": {
+          "instruction": "به ضبط گوش کن و رقم شنیده‌شده را انتخاب کن.",
+          "feedback": "متن گفتار پس از پاسخ: four"
+        },
+        "P07": {
+          "instruction": "گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+          "feedback": "متن گفتار پس از پاسخ: A: Hi! B: Hello!"
+        },
+        "A01": {
+          "instruction": "به ضبط گوش کن و رقم شنیده‌شده را انتخاب کن.",
+          "feedback": "متن گفتار پس از پاسخ: four"
+        },
+        "A02": {
+          "instruction": "به ضبط گوش کن و رقم شنیده‌شده را انتخاب کن.",
+          "feedback": "متن گفتار پس از پاسخ: two"
+        },
+        "A03": {
+          "instruction": "به ضبط گوش کن و رقم شنیده‌شده را انتخاب کن.",
+          "feedback": "متن گفتار پس از پاسخ: zero"
+        },
+        "A04": {
+          "instruction": "به ضبط گوش کن و رقم شنیده‌شده را انتخاب کن.",
+          "feedback": "متن گفتار پس از پاسخ: five"
+        },
+        "A05": {
+          "instruction": "به ضبط گوش کن و رقم شنیده‌شده را انتخاب کن.",
+          "feedback": "متن گفتار پس از پاسخ: three"
+        },
+        "A06": {
+          "instruction": "به ضبط گوش کن و رقم شنیده‌شده را انتخاب کن.",
+          "feedback": "متن گفتار پس از پاسخ: one"
+        },
+        "A07": {
+          "instruction": "گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+          "feedback": "متن گفتار پس از پاسخ: A: Goodbye! B: Goodbye!"
+        },
+        "A08": {
+          "instruction": "گوش کن و نام را انتخاب کن.",
+          "feedback": "متن گفتار پس از پاسخ: A: What's your name? B: My name is Ben."
+        }
+      }
+    },
+    "en": {
+      "sections": {
+        "0": "Today learn the English names of numbers zero to five and connect them to digits. The goal is recognition by ear, not arithmetic or spelling.",
+        "2": "Zero means no items; one means a single item and two means a pair. Read the digits left to right and recall the English word.",
+        "4": "Do not confuse two with three: two is 2 and three is 3. The written word is a study aid; do not read the answer during a listening test.",
+        "5": "Write the digits 4, 0, 2, 5, 1, 3 and recall their names without looking at the table. Listening remains unscored until human recordings are ready."
+      },
+      "items": {
+        "P01": {
+          "instruction": "Listen to the recording and choose the digit you hear.",
+          "feedback": "Transcript after answering: zero"
+        },
+        "P02": {
+          "instruction": "Listen to the recording and choose the digit you hear.",
+          "feedback": "Transcript after answering: three"
+        },
+        "P03": {
+          "instruction": "Listen to the recording and choose the digit you hear.",
+          "feedback": "Transcript after answering: one"
+        },
+        "P04": {
+          "instruction": "Listen to the recording and choose the digit you hear.",
+          "feedback": "Transcript after answering: five"
+        },
+        "P05": {
+          "instruction": "Listen to the recording and choose the digit you hear.",
+          "feedback": "Transcript after answering: two"
+        },
+        "P06": {
+          "instruction": "Listen to the recording and choose the digit you hear.",
+          "feedback": "Transcript after answering: four"
+        },
+        "A01": {
+          "instruction": "Listen to the recording and choose the digit you hear.",
+          "feedback": "Transcript after answering: four"
+        },
+        "A02": {
+          "instruction": "Listen to the recording and choose the digit you hear.",
+          "feedback": "Transcript after answering: two"
+        },
+        "A03": {
+          "instruction": "Listen to the recording and choose the digit you hear.",
+          "feedback": "Transcript after answering: zero"
+        },
+        "A04": {
+          "instruction": "Listen to the recording and choose the digit you hear.",
+          "feedback": "Transcript after answering: five"
+        },
+        "A05": {
+          "instruction": "Listen to the recording and choose the digit you hear.",
+          "feedback": "Transcript after answering: three"
+        },
+        "A06": {
+          "instruction": "Listen to the recording and choose the digit you hear.",
+          "feedback": "Transcript after answering: one"
+        },
+        "P07": {
+          "instruction": "Listen: 1 = greeting, 2 = farewell.",
+          "feedback": "Transcript after answering: A: Hi! B: Hello!"
+        },
+        "A07": {
+          "instruction": "Listen: 1 = greeting, 2 = farewell.",
+          "feedback": "Transcript after answering: A: Goodbye! B: Goodbye!"
+        },
+        "A08": {
+          "instruction": "Listen and choose the name.",
+          "feedback": "Transcript after answering: A: What's your name? B: My name is Ben."
+        }
+      }
+    },
+    "tr": {
+      "sections": {
+        "0": "Bugün sıfırdan beşe kadar sayıların İngilizce adlarını rakamlarla eşleştir. Amaç işlem yapmak veya yazım değil, duyarak tanımaktır.",
+        "2": "Zero hiç nesne olmadığını, one tek bir nesneyi, two iki nesneyi ifade eder. Rakamları soldan sağa oku ve İngilizce karşılıklarını hatırla.",
+        "4": "Two ve three sözcüklerini karıştırma: two 2, three 3 demektir. Yazılı biçim öğrenme desteğidir; dinleme sınavında cevabı metinden okuma.",
+        "5": "4, 0, 2, 5, 1, 3 rakamlarını yaz ve tabloya bakmadan adlarını hatırla. İnsan sesi kayıtları hazır olana kadar dinleme puanlanmaz."
+      },
+      "items": {
+        "P01": {
+          "instruction": "Kaydı dinle ve duyduğun rakamı seç.",
+          "feedback": "Yanıttan sonra kayıt metni: zero"
+        },
+        "P02": {
+          "instruction": "Kaydı dinle ve duyduğun rakamı seç.",
+          "feedback": "Yanıttan sonra kayıt metni: three"
+        },
+        "P03": {
+          "instruction": "Kaydı dinle ve duyduğun rakamı seç.",
+          "feedback": "Yanıttan sonra kayıt metni: one"
+        },
+        "P04": {
+          "instruction": "Kaydı dinle ve duyduğun rakamı seç.",
+          "feedback": "Yanıttan sonra kayıt metni: five"
+        },
+        "P05": {
+          "instruction": "Kaydı dinle ve duyduğun rakamı seç.",
+          "feedback": "Yanıttan sonra kayıt metni: two"
+        },
+        "P06": {
+          "instruction": "Kaydı dinle ve duyduğun rakamı seç.",
+          "feedback": "Yanıttan sonra kayıt metni: four"
+        },
+        "A01": {
+          "instruction": "Kaydı dinle ve duyduğun rakamı seç.",
+          "feedback": "Yanıttan sonra kayıt metni: four"
+        },
+        "A02": {
+          "instruction": "Kaydı dinle ve duyduğun rakamı seç.",
+          "feedback": "Yanıttan sonra kayıt metni: two"
+        },
+        "A03": {
+          "instruction": "Kaydı dinle ve duyduğun rakamı seç.",
+          "feedback": "Yanıttan sonra kayıt metni: zero"
+        },
+        "A04": {
+          "instruction": "Kaydı dinle ve duyduğun rakamı seç.",
+          "feedback": "Yanıttan sonra kayıt metni: five"
+        },
+        "A05": {
+          "instruction": "Kaydı dinle ve duyduğun rakamı seç.",
+          "feedback": "Yanıttan sonra kayıt metni: three"
+        },
+        "A06": {
+          "instruction": "Kaydı dinle ve duyduğun rakamı seç.",
+          "feedback": "Yanıttan sonra kayıt metni: one"
+        },
+        "P07": {
+          "instruction": "Dinle: 1 = selamlaşma, 2 = vedalaşma.",
+          "feedback": "Yanıttan sonra kayıt metni: A: Hi! B: Hello!"
+        },
+        "A07": {
+          "instruction": "Dinle: 1 = selamlaşma, 2 = vedalaşma.",
+          "feedback": "Yanıttan sonra kayıt metni: A: Goodbye! B: Goodbye!"
+        },
+        "A08": {
+          "instruction": "Dinle ve adı seç.",
+          "feedback": "Yanıttan sonra kayıt metni: A: What's your name? B: My name is Ben."
+        }
+      }
+    },
+    "ru": {
+      "sections": {
+        "0": "Сегодня познакомься с английскими названиями чисел от нуля до пяти и сопоставь их с цифрами. Цель — распознавание на слух, а не вычисления или правописание.",
+        "2": "Zero означает отсутствие предметов, one — один предмет, two — два. Читай цифры слева направо и вспоминай английское слово.",
+        "4": "Не путай two и three: two — 2, three — 3. Написание помогает учиться, но во время аудирования нельзя читать ответ.",
+        "5": "Запиши цифры 4, 0, 2, 5, 1, 3 и вспомни их названия без таблицы. Аудирование не оценивается до появления записей человеческого голоса."
+      },
+      "items": {
+        "P01": {
+          "instruction": "Прослушай запись и выбери услышанное число.",
+          "feedback": "Текст записи после ответа: zero"
+        },
+        "P02": {
+          "instruction": "Прослушай запись и выбери услышанное число.",
+          "feedback": "Текст записи после ответа: three"
+        },
+        "P03": {
+          "instruction": "Прослушай запись и выбери услышанное число.",
+          "feedback": "Текст записи после ответа: one"
+        },
+        "P04": {
+          "instruction": "Прослушай запись и выбери услышанное число.",
+          "feedback": "Текст записи после ответа: five"
+        },
+        "P05": {
+          "instruction": "Прослушай запись и выбери услышанное число.",
+          "feedback": "Текст записи после ответа: two"
+        },
+        "P06": {
+          "instruction": "Прослушай запись и выбери услышанное число.",
+          "feedback": "Текст записи после ответа: four"
+        },
+        "A01": {
+          "instruction": "Прослушай запись и выбери услышанное число.",
+          "feedback": "Текст записи после ответа: four"
+        },
+        "A02": {
+          "instruction": "Прослушай запись и выбери услышанное число.",
+          "feedback": "Текст записи после ответа: two"
+        },
+        "A03": {
+          "instruction": "Прослушай запись и выбери услышанное число.",
+          "feedback": "Текст записи после ответа: zero"
+        },
+        "A04": {
+          "instruction": "Прослушай запись и выбери услышанное число.",
+          "feedback": "Текст записи после ответа: five"
+        },
+        "A05": {
+          "instruction": "Прослушай запись и выбери услышанное число.",
+          "feedback": "Текст записи после ответа: three"
+        },
+        "A06": {
+          "instruction": "Прослушай запись и выбери услышанное число.",
+          "feedback": "Текст записи после ответа: one"
+        },
+        "P07": {
+          "instruction": "Послушай: 1 — приветствие, 2 — прощание.",
+          "feedback": "Текст записи после ответа: A: Hi! B: Hello!"
+        },
+        "A07": {
+          "instruction": "Послушай: 1 — приветствие, 2 — прощание.",
+          "feedback": "Текст записи после ответа: A: Goodbye! B: Goodbye!"
+        },
+        "A08": {
+          "instruction": "Послушай и выбери имя.",
+          "feedback": "Текст записи после ответа: A: What's your name? B: My name is Ben."
+        }
+      }
+    },
+    "zh-Hans": {
+      "sections": {
+        "0": "今天学习零到五的英文名称，并与数字对应。目标是听辨，而不是计算或拼写。",
+        "2": "Zero 表示没有物品，one 表示一个，two 表示两个。从左到右看数字，回忆对应的英文单词。",
+        "4": "不要混淆 two 和 three：two 是 2，three 是 3。书面形式仅用于学习，听力测试时不要阅读答案。",
+        "5": "写下 4、0、2、5、1、3，不看表格回忆英文名称。真人录音准备好之前，听力不计分。"
+      },
+      "items": {
+        "P01": {
+          "instruction": "听录音，选择你听到的数字。",
+          "feedback": "回答后显示录音文本：zero"
+        },
+        "P02": {
+          "instruction": "听录音，选择你听到的数字。",
+          "feedback": "回答后显示录音文本：three"
+        },
+        "P03": {
+          "instruction": "听录音，选择你听到的数字。",
+          "feedback": "回答后显示录音文本：one"
+        },
+        "P04": {
+          "instruction": "听录音，选择你听到的数字。",
+          "feedback": "回答后显示录音文本：five"
+        },
+        "P05": {
+          "instruction": "听录音，选择你听到的数字。",
+          "feedback": "回答后显示录音文本：two"
+        },
+        "P06": {
+          "instruction": "听录音，选择你听到的数字。",
+          "feedback": "回答后显示录音文本：four"
+        },
+        "A01": {
+          "instruction": "听录音，选择你听到的数字。",
+          "feedback": "回答后显示录音文本：four"
+        },
+        "A02": {
+          "instruction": "听录音，选择你听到的数字。",
+          "feedback": "回答后显示录音文本：two"
+        },
+        "A03": {
+          "instruction": "听录音，选择你听到的数字。",
+          "feedback": "回答后显示录音文本：zero"
+        },
+        "A04": {
+          "instruction": "听录音，选择你听到的数字。",
+          "feedback": "回答后显示录音文本：five"
+        },
+        "A05": {
+          "instruction": "听录音，选择你听到的数字。",
+          "feedback": "回答后显示录音文本：three"
+        },
+        "A06": {
+          "instruction": "听录音，选择你听到的数字。",
+          "feedback": "回答后显示录音文本：one"
+        },
+        "P07": {
+          "instruction": "听录音：1 = 问候，2 = 告别。",
+          "feedback": "回答后显示录音文本：A: Hi! B: Hello!"
+        },
+        "A07": {
+          "instruction": "听录音：1 = 问候，2 = 告别。",
+          "feedback": "回答后显示录音文本：A: Goodbye! B: Goodbye!"
+        },
+        "A08": {
+          "instruction": "听录音并选择名字。",
+          "feedback": "回答后显示录音文本：A: What's your name? B: My name is Ben."
+        }
+      }
+    }
+  }
+}

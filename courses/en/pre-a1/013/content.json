@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "course_id": "en",
+  "lesson_id": "EN-PREA1-013",
+  "content_version": 1,
+  "sections": [
+    {
+      "kind": "explanation",
+      "lang": "fa",
+      "text": "امروز نام اعداد شش تا ده را یاد می‌گیری؛ اعداد صفر تا پنج همچنان در مرور می‌آیند. با شنیدن هر واژه، رقم درست را تشخیص بده."
+    },
+    {
+      "kind": "example",
+      "lang": "en",
+      "text": "6 — six · 7 — seven · 8 — eight"
+    },
+    {
+      "kind": "explanation",
+      "lang": "fa",
+      "text": "six و seven دو عدد پشت سر هم هستند؛ eight عدد بعد از seven است. واژهٔ eight را با رقم ۸ به خاطر بسپار، نه با حرف اول آن."
+    },
+    {
+      "kind": "example",
+      "lang": "en",
+      "text": "9 — nine · 10 — ten"
+    },
+    {
+      "kind": "common_error",
+      "lang": "fa",
+      "text": "ten یک عدد است که با دو رقم ۱ و ۰ نوشته می‌شود، اما یک واژه دارد. nine یعنی ۹، نه ۱۰؛ از ترتیب عددها برای بررسی حافظه استفاده کن."
+    },
+    {
+      "kind": "instruction",
+      "lang": "fa",
+      "text": "بدون دیدن جدول، نام‌های ۸، ۶، ۱۰، ۷، ۹ و سپس ۲ و ۵ را مرور کن. تا ضبط انسانی آماده شود، تمرین متنی جایگزین شواهد شنیداری نیست."
+    }
+  ]
+}

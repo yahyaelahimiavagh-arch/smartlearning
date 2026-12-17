@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "course_id": "en",
+  "lesson_id": "EN-PREA1-017",
+  "content_version": 1,
+  "items": [
+    {
+      "item_id": "P01",
+      "objective_id": "EN-PREA1-ORIGIN-SP",
+      "objective_version": 1,
+      "type": "open_speaking",
+      "instruction": "با کشور روی کارت جملهٔ معرفی را با صدای بلند بگو.",
+      "stimulus": "Card 1 · Canada",
+      "choices": [],
+      "answer": [],
+      "rubric": [
+        "Uses I'm from followed by the indicated country.",
+        "Intelligible phrase and country; no accent imitation."
+      ],
+      "weight": 1,
+      "feedback": "نمونهٔ پاسخ (بدون نمرهٔ خودکار): I'm from Canada.",
+      "error_codes": [
+        "phrase_recall",
+        "pronunciation_intelligibility"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "P02",
+      "objective_id": "EN-PREA1-ORIGIN-SP",
+      "objective_version": 1,
+      "type": "open_speaking",
+      "instruction": "با کشور روی کارت جملهٔ معرفی را با صدای بلند بگو.",
+      "stimulus": "Card 2 · Japan",
+      "choices": [],
+      "answer": [],
+      "rubric": [
+        "Uses I'm from followed by the indicated country.",
+        "Intelligible phrase and country; no accent imitation."
+      ],
+      "weight": 1,
+      "feedback": "نمونهٔ پاسخ (بدون نمرهٔ خودکار): I'm from Japan.",
+      "error_codes": [
+        "phrase_recall",
+        "pronunciation_intelligibility"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "P03",
+      "objective_id": "EN-PREA1-ORIGIN-SP",
+      "objective_version": 1,
+      "type": "open_speaking",
+      "instruction": "با کشور روی کارت جملهٔ معرفی را با صدای بلند بگو.",
+      "stimulus": "Card 3 · Italy",
+      "choices": [],
+      "answer": [],
+      "rubric": [
+        "Uses I'm from followed by the indicated country.",
+        "Intelligible phrase and country; no accent imitation."
+      ],
+      "weight": 1,
+      "feedback": "نمونهٔ پاسخ (بدون نمرهٔ خودکار): I'm from Italy.",
+      "error_codes": [
+        "phrase_recall",
+        "pronunciation_intelligibility"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "P04",
+      "objective_id": "EN-PREA1-NAME-SP",
+      "objective_version": 1,
+      "type": "open_speaking",
+      "instruction": "با نام روی کارت خودت را معرفی کن.",
+      "stimulus": "Name card · Ada",
+      "choices": [],
+      "answer": [],
+      "rubric": [
+        "Uses My name is followed by the indicated fictional name.",
+        "Intelligible speech."
+      ],
+      "weight": 1,
+      "feedback": "نمونهٔ پاسخ (بدون نمرهٔ خودکار): My name is Ada.",
+      "error_codes": [
+        "phrase_recall",
+        "pronunciation_intelligibility"
+      ],
+      "role": "review",
+      "media_ref": null
+    },
+    {
+      "item_id": "P05",
+      "objective_id": "EN-PREA1-GREETING-SI",
+      "objective_version": 1,
+      "type": "open_speaking",
+      "instruction": "با صدای بلند پاسخ مناسب بده.",
+      "stimulus": "A: Hi!",
+      "choices": [],
+      "answer": [],
+      "rubric": [
+        "Appropriate greeting or farewell.",
+        "Intelligible speech."
+      ],
+      "weight": 1,
+      "feedback": "نمونهٔ پاسخ (بدون نمرهٔ خودکار): Hi! / Hello!",
+      "error_codes": [
+        "response_selection",
+        "pronunciation_intelligibility"
+      ],
+      "role": "review",
+      "media_ref": null
+    }
+  ]
+}

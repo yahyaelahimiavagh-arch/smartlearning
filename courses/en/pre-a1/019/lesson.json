@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "course_id": "en",
+  "lesson_id": "EN-PREA1-019",
+  "content_version": 1,
+  "level": "Pre-A1",
+  "sequence": 19,
+  "focus": "writing",
+  "title": "Completing a simple form",
+  "primary_objective_id": "EN-PREA1-FORM-W",
+  "prerequisites": [
+    "EN-PREA1-FORM-R"
+  ],
+  "reuses": [
+    "EN-PREA1-LETTERS-4",
+    "EN-PREA1-NAME-SP",
+    "EN-PREA1-ORIGIN-SP",
+    "EN-PREA1-FORM-R"
+  ],
+  "assessment_version": 1,
+  "estimated_minutes": 25,
+  "content_ref": "content.json",
+  "practice_ref": "practice.json",
+  "assessment_ref": "assessment.json",
+  "ai_prompt_ref": "prompts.json"
+}

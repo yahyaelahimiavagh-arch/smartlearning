@@ -1,0 +1,416 @@
+{
+  "schema_version": 1,
+  "lesson_id": "EN-PREA1-014",
+  "locales": {
+    "fa": {
+      "sections": {
+        "0": "امروز درس جدید نداریم. سلام و خداحافظی، پرسیدن و گفتن نام، هجی نام و اعداد صفر تا ده را از حافظه بازیابی کن.",
+        "2": "اول به موقعیت توجه کن: هنگام دیدار Hello یا Hi و هنگام رفتن Goodbye مناسب است. بعد برای معرفی نام از My name is استفاده کن.",
+        "4": "نام را هجی کردن با خواندن نام متفاوت است. هنگام هجی، نام تک‌تک حروف را بگو؛ در تمرین شنیداری نیز رقم را بر اساس صدا انتخاب کن، نه متن.",
+        "5": "پاسخ‌ها را پیش از دیدن نمونه بگو. تا ضبط و ارزیابی معتبر آماده شود، این مرور فقط تمرین است و تسلط شنیداری یا گفتاری ثبت نمی‌شود."
+      },
+      "items": {
+        "P01": {
+          "instruction": "گوش کن: ۱ سلام، ۲ خداحافظی.",
+          "feedback": "متن ضبط پس از پاسخ: A: Hi! B: Hello!"
+        },
+        "P02": {
+          "instruction": "با نام روی کارت خودت را معرفی کن.",
+          "feedback": "نمونهٔ پاسخ (بدون نمرهٔ خودکار): My name is Leo."
+        },
+        "P03": {
+          "instruction": "گوش کن و عدد را انتخاب کن.",
+          "feedback": "متن ضبط پس از پاسخ: eight"
+        },
+        "P04": {
+          "instruction": "نام را با گفتن نام هر حرف هجی کن.",
+          "feedback": "نمونهٔ پاسخ (بدون نمرهٔ خودکار): B — O — B"
+        },
+        "P05": {
+          "instruction": "گوش کن و عدد را انتخاب کن.",
+          "feedback": "متن ضبط پس از پاسخ: two"
+        },
+        "P06": {
+          "instruction": "گوش کن و عدد را انتخاب کن.",
+          "feedback": "متن ضبط پس از پاسخ: six"
+        },
+        "A01": {
+          "instruction": "گوش کن: ۱ سلام، ۲ خداحافظی.",
+          "feedback": "متن ضبط پس از پاسخ: A: Goodbye! B: Goodbye!"
+        },
+        "A02": {
+          "instruction": "با صدای بلند پاسخ مناسب بده.",
+          "feedback": "نمونهٔ پاسخ (بدون نمرهٔ خودکار): Hi! / Hello!"
+        },
+        "A03": {
+          "instruction": "با نام روی کارت خودت را معرفی کن.",
+          "feedback": "نمونهٔ پاسخ (بدون نمرهٔ خودکار): My name is Eva."
+        },
+        "A04": {
+          "instruction": "گوش کن و عدد را انتخاب کن.",
+          "feedback": "متن ضبط پس از پاسخ: four"
+        },
+        "A05": {
+          "instruction": "گوش کن و عدد را انتخاب کن.",
+          "feedback": "متن ضبط پس از پاسخ: nine"
+        },
+        "A06": {
+          "instruction": "گوش کن: ۱ سلام، ۲ خداحافظی.",
+          "feedback": "متن ضبط پس از پاسخ: A: Hi! B: Hello!"
+        },
+        "A07": {
+          "instruction": "با صدای بلند پاسخ مناسب بده.",
+          "feedback": "نمونهٔ پاسخ (بدون نمرهٔ خودکار): Goodbye!"
+        },
+        "A08": {
+          "instruction": "گوش کن و نام را انتخاب کن.",
+          "feedback": "متن ضبط پس از پاسخ: A: What's your name? B: My name is Mia."
+        },
+        "A09": {
+          "instruction": "با نام روی کارت خودت را معرفی کن.",
+          "feedback": "نمونهٔ پاسخ (بدون نمرهٔ خودکار): My name is Sam."
+        },
+        "A10": {
+          "instruction": "نام را با گفتن نام هر حرف هجی کن.",
+          "feedback": "نمونهٔ پاسخ (بدون نمرهٔ خودکار): P — E — P — E"
+        },
+        "A11": {
+          "instruction": "گوش کن و عدد را انتخاب کن.",
+          "feedback": "متن ضبط پس از پاسخ: one"
+        },
+        "A12": {
+          "instruction": "گوش کن و عدد را انتخاب کن.",
+          "feedback": "متن ضبط پس از پاسخ: ten"
+        }
+      }
+    },
+    "en": {
+      "sections": {
+        "0": "Today there is no new material. Retrieve greetings, asking and giving names, spelling names, and numbers zero to ten from memory.",
+        "2": "First identify the situation: Hello or Hi when meeting, Goodbye when leaving. Then use My name is to introduce a name.",
+        "4": "Spelling a name differs from saying it as a word. Say each letter name separately; in listening choose the numeral from the sound, not a transcript.",
+        "5": "Answer before viewing models. Until recordings and valid evaluation are ready, this review is practice only, not evidence of listening or speaking mastery."
+      },
+      "items": {
+        "P01": {
+          "instruction": "Listen: 1 greeting, 2 farewell.",
+          "feedback": "Transcript after answering: A: Hi! B: Hello!"
+        },
+        "P02": {
+          "instruction": "Introduce yourself using the name on the card.",
+          "feedback": "Model response (no automatic score): My name is Leo."
+        },
+        "P03": {
+          "instruction": "Listen and choose the number.",
+          "feedback": "Transcript after answering: eight"
+        },
+        "P04": {
+          "instruction": "Spell the name by saying each letter name.",
+          "feedback": "Model response (no automatic score): B — O — B"
+        },
+        "P05": {
+          "instruction": "Listen and choose the number.",
+          "feedback": "Transcript after answering: two"
+        },
+        "P06": {
+          "instruction": "Listen and choose the number.",
+          "feedback": "Transcript after answering: six"
+        },
+        "A01": {
+          "instruction": "Listen: 1 greeting, 2 farewell.",
+          "feedback": "Transcript after answering: A: Goodbye! B: Goodbye!"
+        },
+        "A02": {
+          "instruction": "Say an appropriate reply aloud.",
+          "feedback": "Model response (no automatic score): Hi! / Hello!"
+        },
+        "A03": {
+          "instruction": "Introduce yourself using the name on the card.",
+          "feedback": "Model response (no automatic score): My name is Eva."
+        },
+        "A04": {
+          "instruction": "Listen and choose the number.",
+          "feedback": "Transcript after answering: four"
+        },
+        "A05": {
+          "instruction": "Listen and choose the number.",
+          "feedback": "Transcript after answering: nine"
+        },
+        "A06": {
+          "instruction": "Listen: 1 greeting, 2 farewell.",
+          "feedback": "Transcript after answering: A: Hi! B: Hello!"
+        },
+        "A07": {
+          "instruction": "Say an appropriate reply aloud.",
+          "feedback": "Model response (no automatic score): Goodbye!"
+        },
+        "A08": {
+          "instruction": "Listen and choose the name.",
+          "feedback": "Transcript after answering: A: What's your name? B: My name is Mia."
+        },
+        "A09": {
+          "instruction": "Introduce yourself using the name on the card.",
+          "feedback": "Model response (no automatic score): My name is Sam."
+        },
+        "A10": {
+          "instruction": "Spell the name by saying each letter name.",
+          "feedback": "Model response (no automatic score): P — E — P — E"
+        },
+        "A11": {
+          "instruction": "Listen and choose the number.",
+          "feedback": "Transcript after answering: one"
+        },
+        "A12": {
+          "instruction": "Listen and choose the number.",
+          "feedback": "Transcript after answering: ten"
+        }
+      }
+    },
+    "tr": {
+      "sections": {
+        "0": "Bugün yeni konu yok. Selamlaşma, ad sorma ve söyleme, adı heceleme ve sıfırdan ona kadar sayıları hafızadan hatırla.",
+        "2": "Önce duruma dikkat et: karşılaşınca Hello veya Hi, ayrılırken Goodbye uygundur. Ardından adını söylemek için My name is kullan.",
+        "4": "Adı hecelemek, adı bir sözcük olarak söylemekten farklıdır. Her harfin adını ayrı söyle; dinlemede sayıyı metinden değil sesten seç.",
+        "5": "Örnekleri görmeden yanıtla. Kayıtlar ve geçerli değerlendirme hazır olana kadar bu tekrar yalnızca alıştırmadır; dinleme veya konuşma yeterliği kaydedilmez."
+      },
+      "items": {
+        "P01": {
+          "instruction": "Dinle: 1 selamlaşma, 2 vedalaşma.",
+          "feedback": "Yanıttan sonra kayıt metni: A: Hi! B: Hello!"
+        },
+        "P02": {
+          "instruction": "Karttaki adı kullanarak kendini tanıt.",
+          "feedback": "Örnek yanıt (otomatik puan yok): My name is Leo."
+        },
+        "P03": {
+          "instruction": "Dinle ve sayıyı seç.",
+          "feedback": "Yanıttan sonra kayıt metni: eight"
+        },
+        "P04": {
+          "instruction": "Her harfin adını söyleyerek adı hecele.",
+          "feedback": "Örnek yanıt (otomatik puan yok): B — O — B"
+        },
+        "P05": {
+          "instruction": "Dinle ve sayıyı seç.",
+          "feedback": "Yanıttan sonra kayıt metni: two"
+        },
+        "P06": {
+          "instruction": "Dinle ve sayıyı seç.",
+          "feedback": "Yanıttan sonra kayıt metni: six"
+        },
+        "A01": {
+          "instruction": "Dinle: 1 selamlaşma, 2 vedalaşma.",
+          "feedback": "Yanıttan sonra kayıt metni: A: Goodbye! B: Goodbye!"
+        },
+        "A02": {
+          "instruction": "Uygun yanıtı sesli söyle.",
+          "feedback": "Örnek yanıt (otomatik puan yok): Hi! / Hello!"
+        },
+        "A03": {
+          "instruction": "Karttaki adı kullanarak kendini tanıt.",
+          "feedback": "Örnek yanıt (otomatik puan yok): My name is Eva."
+        },
+        "A04": {
+          "instruction": "Dinle ve sayıyı seç.",
+          "feedback": "Yanıttan sonra kayıt metni: four"
+        },
+        "A05": {
+          "instruction": "Dinle ve sayıyı seç.",
+          "feedback": "Yanıttan sonra kayıt metni: nine"
+        },
+        "A06": {
+          "instruction": "Dinle: 1 selamlaşma, 2 vedalaşma.",
+          "feedback": "Yanıttan sonra kayıt metni: A: Hi! B: Hello!"
+        },
+        "A07": {
+          "instruction": "Uygun yanıtı sesli söyle.",
+          "feedback": "Örnek yanıt (otomatik puan yok): Goodbye!"
+        },
+        "A08": {
+          "instruction": "Dinle ve adı seç.",
+          "feedback": "Yanıttan sonra kayıt metni: A: What's your name? B: My name is Mia."
+        },
+        "A09": {
+          "instruction": "Karttaki adı kullanarak kendini tanıt.",
+          "feedback": "Örnek yanıt (otomatik puan yok): My name is Sam."
+        },
+        "A10": {
+          "instruction": "Her harfin adını söyleyerek adı hecele.",
+          "feedback": "Örnek yanıt (otomatik puan yok): P — E — P — E"
+        },
+        "A11": {
+          "instruction": "Dinle ve sayıyı seç.",
+          "feedback": "Yanıttan sonra kayıt metni: one"
+        },
+        "A12": {
+          "instruction": "Dinle ve sayıyı seç.",
+          "feedback": "Yanıttan sonra kayıt metni: ten"
+        }
+      }
+    },
+    "ru": {
+      "sections": {
+        "0": "Сегодня нового материала нет. Вспомни приветствия, вопросы об имени и ответы, произнесение имени по буквам и числа от нуля до десяти.",
+        "2": "Сначала определи ситуацию: при встрече Hello или Hi, при расставании Goodbye. Для представления используй My name is.",
+        "4": "Произнести имя по буквам — не то же самое, что сказать имя целиком. Называй каждую букву отдельно; число при аудировании выбирай по звуку, а не по тексту.",
+        "5": "Отвечай до просмотра примеров. Пока нет записей и надёжной оценки, это только практика, а не подтверждение навыков аудирования и говорения."
+      },
+      "items": {
+        "P01": {
+          "instruction": "Послушай: 1 приветствие, 2 прощание.",
+          "feedback": "Текст записи после ответа: A: Hi! B: Hello!"
+        },
+        "P02": {
+          "instruction": "Представься, используя имя на карточке.",
+          "feedback": "Пример ответа (без автоматической оценки): My name is Leo."
+        },
+        "P03": {
+          "instruction": "Послушай и выбери число.",
+          "feedback": "Текст записи после ответа: eight"
+        },
+        "P04": {
+          "instruction": "Произнеси название каждой буквы имени по порядку.",
+          "feedback": "Пример ответа (без автоматической оценки): B — O — B"
+        },
+        "P05": {
+          "instruction": "Послушай и выбери число.",
+          "feedback": "Текст записи после ответа: two"
+        },
+        "P06": {
+          "instruction": "Послушай и выбери число.",
+          "feedback": "Текст записи после ответа: six"
+        },
+        "A01": {
+          "instruction": "Послушай: 1 приветствие, 2 прощание.",
+          "feedback": "Текст записи после ответа: A: Goodbye! B: Goodbye!"
+        },
+        "A02": {
+          "instruction": "Произнеси подходящий ответ вслух.",
+          "feedback": "Пример ответа (без автоматической оценки): Hi! / Hello!"
+        },
+        "A03": {
+          "instruction": "Представься, используя имя на карточке.",
+          "feedback": "Пример ответа (без автоматической оценки): My name is Eva."
+        },
+        "A04": {
+          "instruction": "Послушай и выбери число.",
+          "feedback": "Текст записи после ответа: four"
+        },
+        "A05": {
+          "instruction": "Послушай и выбери число.",
+          "feedback": "Текст записи после ответа: nine"
+        },
+        "A06": {
+          "instruction": "Послушай: 1 приветствие, 2 прощание.",
+          "feedback": "Текст записи после ответа: A: Hi! B: Hello!"
+        },
+        "A07": {
+          "instruction": "Произнеси подходящий ответ вслух.",
+          "feedback": "Пример ответа (без автоматической оценки): Goodbye!"
+        },
+        "A08": {
+          "instruction": "Послушай и выбери имя.",
+          "feedback": "Текст записи после ответа: A: What's your name? B: My name is Mia."
+        },
+        "A09": {
+          "instruction": "Представься, используя имя на карточке.",
+          "feedback": "Пример ответа (без автоматической оценки): My name is Sam."
+        },
+        "A10": {
+          "instruction": "Произнеси название каждой буквы имени по порядку.",
+          "feedback": "Пример ответа (без автоматической оценки): P — E — P — E"
+        },
+        "A11": {
+          "instruction": "Послушай и выбери число.",
+          "feedback": "Текст записи после ответа: one"
+        },
+        "A12": {
+          "instruction": "Послушай и выбери число.",
+          "feedback": "Текст записи после ответа: ten"
+        }
+      }
+    },
+    "zh-Hans": {
+      "sections": {
+        "0": "今天没有新内容。回忆问候、询问和介绍名字、逐字母拼读名字以及零到十。",
+        "2": "先判断情境：见面说 Hello 或 Hi，离开时说 Goodbye。介绍名字用 My name is。",
+        "4": "逐字母拼读名字与直接读出名字不同。分别说出字母名称；听力练习根据声音选择数字，而不是看文本。",
+        "5": "先回答再查看示例。在录音和有效评价准备好之前，本复习仅供练习，不证明听说能力。"
+      },
+      "items": {
+        "P01": {
+          "instruction": "听录音：1 问候，2 告别。",
+          "feedback": "回答后显示录音文本：A: Hi! B: Hello!"
+        },
+        "P02": {
+          "instruction": "用卡片上的名字介绍自己。",
+          "feedback": "参考回答（不自动评分）：My name is Leo."
+        },
+        "P03": {
+          "instruction": "听录音并选择数字。",
+          "feedback": "回答后显示录音文本：eight"
+        },
+        "P04": {
+          "instruction": "逐个说出字母名称来拼读名字。",
+          "feedback": "参考回答（不自动评分）：B — O — B"
+        },
+        "P05": {
+          "instruction": "听录音并选择数字。",
+          "feedback": "回答后显示录音文本：two"
+        },
+        "P06": {
+          "instruction": "听录音并选择数字。",
+          "feedback": "回答后显示录音文本：six"
+        },
+        "A01": {
+          "instruction": "听录音：1 问候，2 告别。",
+          "feedback": "回答后显示录音文本：A: Goodbye! B: Goodbye!"
+        },
+        "A02": {
+          "instruction": "大声说出恰当的回答。",
+          "feedback": "参考回答（不自动评分）：Hi! / Hello!"
+        },
+        "A03": {
+          "instruction": "用卡片上的名字介绍自己。",
+          "feedback": "参考回答（不自动评分）：My name is Eva."
+        },
+        "A04": {
+          "instruction": "听录音并选择数字。",
+          "feedback": "回答后显示录音文本：four"
+        },
+        "A05": {
+          "instruction": "听录音并选择数字。",
+          "feedback": "回答后显示录音文本：nine"
+        },
+        "A06": {
+          "instruction": "听录音：1 问候，2 告别。",
+          "feedback": "回答后显示录音文本：A: Hi! B: Hello!"
+        },
+        "A07": {
+          "instruction": "大声说出恰当的回答。",
+          "feedback": "参考回答（不自动评分）：Goodbye!"
+        },
+        "A08": {
+          "instruction": "听录音并选择名字。",
+          "feedback": "回答后显示录音文本：A: What's your name? B: My name is Mia."
+        },
+        "A09": {
+          "instruction": "用卡片上的名字介绍自己。",
+          "feedback": "参考回答（不自动评分）：My name is Sam."
+        },
+        "A10": {
+          "instruction": "逐个说出字母名称来拼读名字。",
+          "feedback": "参考回答（不自动评分）：P — E — P — E"
+        },
+        "A11": {
+          "instruction": "听录音并选择数字。",
+          "feedback": "回答后显示录音文本：one"
+        },
+        "A12": {
+          "instruction": "听录音并选择数字。",
+          "feedback": "回答后显示录音文本：ten"
+        }
+      }
+    }
+  }
+}

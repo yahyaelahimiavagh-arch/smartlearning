@@ -1,0 +1,316 @@
+{
+  "schema_version": 1,
+  "lesson_id": "EN-PREA1-013",
+  "locales": {
+    "fa": {
+      "sections": {
+        "0": "امروز نام اعداد شش تا ده را یاد می‌گیری؛ اعداد صفر تا پنج همچنان در مرور می‌آیند. با شنیدن هر واژه، رقم درست را تشخیص بده.",
+        "2": "six و seven دو عدد پشت سر هم هستند؛ eight عدد بعد از seven است. واژهٔ eight را با رقم ۸ به خاطر بسپار، نه با حرف اول آن.",
+        "4": "ten یک عدد است که با دو رقم ۱ و ۰ نوشته می‌شود، اما یک واژه دارد. nine یعنی ۹، نه ۱۰؛ از ترتیب عددها برای بررسی حافظه استفاده کن.",
+        "5": "بدون دیدن جدول، نام‌های ۸، ۶، ۱۰، ۷، ۹ و سپس ۲ و ۵ را مرور کن. تا ضبط انسانی آماده شود، تمرین متنی جایگزین شواهد شنیداری نیست."
+      },
+      "items": {
+        "P01": {
+          "instruction": "به ضبط گوش کن و عدد شنیده‌شده را انتخاب کن.",
+          "feedback": "متن گفتار پس از پاسخ: six"
+        },
+        "P02": {
+          "instruction": "به ضبط گوش کن و عدد شنیده‌شده را انتخاب کن.",
+          "feedback": "متن گفتار پس از پاسخ: nine"
+        },
+        "P03": {
+          "instruction": "به ضبط گوش کن و عدد شنیده‌شده را انتخاب کن.",
+          "feedback": "متن گفتار پس از پاسخ: seven"
+        },
+        "P04": {
+          "instruction": "به ضبط گوش کن و عدد شنیده‌شده را انتخاب کن.",
+          "feedback": "متن گفتار پس از پاسخ: ten"
+        },
+        "P05": {
+          "instruction": "به ضبط گوش کن و عدد شنیده‌شده را انتخاب کن.",
+          "feedback": "متن گفتار پس از پاسخ: eight"
+        },
+        "P06": {
+          "instruction": "به ضبط گوش کن و عدد شنیده‌شده را انتخاب کن.",
+          "feedback": "متن گفتار پس از پاسخ: two"
+        },
+        "A01": {
+          "instruction": "به ضبط گوش کن و عدد شنیده‌شده را انتخاب کن.",
+          "feedback": "متن گفتار پس از پاسخ: eight"
+        },
+        "A02": {
+          "instruction": "به ضبط گوش کن و عدد شنیده‌شده را انتخاب کن.",
+          "feedback": "متن گفتار پس از پاسخ: ten"
+        },
+        "A03": {
+          "instruction": "به ضبط گوش کن و عدد شنیده‌شده را انتخاب کن.",
+          "feedback": "متن گفتار پس از پاسخ: six"
+        },
+        "A04": {
+          "instruction": "به ضبط گوش کن و عدد شنیده‌شده را انتخاب کن.",
+          "feedback": "متن گفتار پس از پاسخ: nine"
+        },
+        "A05": {
+          "instruction": "به ضبط گوش کن و عدد شنیده‌شده را انتخاب کن.",
+          "feedback": "متن گفتار پس از پاسخ: seven"
+        },
+        "A06": {
+          "instruction": "به ضبط گوش کن و عدد شنیده‌شده را انتخاب کن.",
+          "feedback": "متن گفتار پس از پاسخ: five"
+        },
+        "A07": {
+          "instruction": "به ضبط گوش کن و عدد شنیده‌شده را انتخاب کن.",
+          "feedback": "متن گفتار پس از پاسخ: zero"
+        }
+      }
+    },
+    "en": {
+      "sections": {
+        "0": "Today learn the names of six through ten; zero through five return in review. Identify the correct numeral when you hear each word.",
+        "2": "Six and seven are consecutive numbers; eight comes after seven. Associate eight with the numeral 8, not its first letter.",
+        "4": "Ten is one number written with two digits, 1 and 0, but has one word. Nine means 9, not 10; use the sequence to check recall.",
+        "5": "Without looking at the table, recall the names of 8, 6, 10, 7, 9, then 2 and 5. Text practice does not replace listening evidence while human recordings are pending."
+      },
+      "items": {
+        "P01": {
+          "instruction": "Listen to the recording and choose the number you hear.",
+          "feedback": "Transcript after answering: six"
+        },
+        "P02": {
+          "instruction": "Listen to the recording and choose the number you hear.",
+          "feedback": "Transcript after answering: nine"
+        },
+        "P03": {
+          "instruction": "Listen to the recording and choose the number you hear.",
+          "feedback": "Transcript after answering: seven"
+        },
+        "P04": {
+          "instruction": "Listen to the recording and choose the number you hear.",
+          "feedback": "Transcript after answering: ten"
+        },
+        "P05": {
+          "instruction": "Listen to the recording and choose the number you hear.",
+          "feedback": "Transcript after answering: eight"
+        },
+        "A01": {
+          "instruction": "Listen to the recording and choose the number you hear.",
+          "feedback": "Transcript after answering: eight"
+        },
+        "A02": {
+          "instruction": "Listen to the recording and choose the number you hear.",
+          "feedback": "Transcript after answering: ten"
+        },
+        "A03": {
+          "instruction": "Listen to the recording and choose the number you hear.",
+          "feedback": "Transcript after answering: six"
+        },
+        "A04": {
+          "instruction": "Listen to the recording and choose the number you hear.",
+          "feedback": "Transcript after answering: nine"
+        },
+        "A05": {
+          "instruction": "Listen to the recording and choose the number you hear.",
+          "feedback": "Transcript after answering: seven"
+        },
+        "P06": {
+          "instruction": "Listen to the recording and choose the number you hear.",
+          "feedback": "Transcript after answering: two"
+        },
+        "A06": {
+          "instruction": "Listen to the recording and choose the number you hear.",
+          "feedback": "Transcript after answering: five"
+        },
+        "A07": {
+          "instruction": "Listen to the recording and choose the number you hear.",
+          "feedback": "Transcript after answering: zero"
+        }
+      }
+    },
+    "tr": {
+      "sections": {
+        "0": "Bugün altıdan ona kadar sayıların adlarını öğren; sıfırdan beşe kadar sayılar tekrarda yer alır. Her sözcüğü duyduğunda doğru sayıyı seç.",
+        "2": "Six ve seven ardışık sayılardır; eight, seven'dan sonra gelir. Eight sözcüğünü ilk harfiyle değil, 8 sayısıyla eşleştir.",
+        "4": "Ten, 1 ve 0 ile yazılan tek bir sayıdır ve tek sözcüktür. Nine 9 demektir, 10 değil; hatırlamak için sayı sırasını kullan.",
+        "5": "Tabloya bakmadan 8, 6, 10, 7, 9, ardından 2 ve 5 sayılarını hatırla. İnsan sesi kayıtları hazır olana kadar metin çalışması dinleme kanıtı sayılmaz."
+      },
+      "items": {
+        "P01": {
+          "instruction": "Kaydı dinle ve duyduğun sayıyı seç.",
+          "feedback": "Yanıttan sonra kayıt metni: six"
+        },
+        "P02": {
+          "instruction": "Kaydı dinle ve duyduğun sayıyı seç.",
+          "feedback": "Yanıttan sonra kayıt metni: nine"
+        },
+        "P03": {
+          "instruction": "Kaydı dinle ve duyduğun sayıyı seç.",
+          "feedback": "Yanıttan sonra kayıt metni: seven"
+        },
+        "P04": {
+          "instruction": "Kaydı dinle ve duyduğun sayıyı seç.",
+          "feedback": "Yanıttan sonra kayıt metni: ten"
+        },
+        "P05": {
+          "instruction": "Kaydı dinle ve duyduğun sayıyı seç.",
+          "feedback": "Yanıttan sonra kayıt metni: eight"
+        },
+        "A01": {
+          "instruction": "Kaydı dinle ve duyduğun sayıyı seç.",
+          "feedback": "Yanıttan sonra kayıt metni: eight"
+        },
+        "A02": {
+          "instruction": "Kaydı dinle ve duyduğun sayıyı seç.",
+          "feedback": "Yanıttan sonra kayıt metni: ten"
+        },
+        "A03": {
+          "instruction": "Kaydı dinle ve duyduğun sayıyı seç.",
+          "feedback": "Yanıttan sonra kayıt metni: six"
+        },
+        "A04": {
+          "instruction": "Kaydı dinle ve duyduğun sayıyı seç.",
+          "feedback": "Yanıttan sonra kayıt metni: nine"
+        },
+        "A05": {
+          "instruction": "Kaydı dinle ve duyduğun sayıyı seç.",
+          "feedback": "Yanıttan sonra kayıt metni: seven"
+        },
+        "P06": {
+          "instruction": "Kaydı dinle ve duyduğun sayıyı seç.",
+          "feedback": "Yanıttan sonra kayıt metni: two"
+        },
+        "A06": {
+          "instruction": "Kaydı dinle ve duyduğun sayıyı seç.",
+          "feedback": "Yanıttan sonra kayıt metni: five"
+        },
+        "A07": {
+          "instruction": "Kaydı dinle ve duyduğun sayıyı seç.",
+          "feedback": "Yanıttan sonra kayıt metni: zero"
+        }
+      }
+    },
+    "ru": {
+      "sections": {
+        "0": "Сегодня выучи названия чисел от шести до десяти; числа от нуля до пяти повторяются. Услышав слово, выбирай правильное число.",
+        "2": "Six и seven — соседние числа; eight следует за seven. Связывай eight с цифрой 8, а не с первой буквой.",
+        "4": "Ten — одно число, записанное двумя цифрами 1 и 0, и одно слово. Nine означает 9, а не 10; используй порядок чисел для проверки памяти.",
+        "5": "Не глядя на таблицу, вспомни названия 8, 6, 10, 7, 9, затем 2 и 5. Пока нет записей человеческого голоса, текстовая практика не заменяет аудирование."
+      },
+      "items": {
+        "P01": {
+          "instruction": "Прослушай запись и выбери услышанное число.",
+          "feedback": "Текст записи после ответа: six"
+        },
+        "P02": {
+          "instruction": "Прослушай запись и выбери услышанное число.",
+          "feedback": "Текст записи после ответа: nine"
+        },
+        "P03": {
+          "instruction": "Прослушай запись и выбери услышанное число.",
+          "feedback": "Текст записи после ответа: seven"
+        },
+        "P04": {
+          "instruction": "Прослушай запись и выбери услышанное число.",
+          "feedback": "Текст записи после ответа: ten"
+        },
+        "P05": {
+          "instruction": "Прослушай запись и выбери услышанное число.",
+          "feedback": "Текст записи после ответа: eight"
+        },
+        "A01": {
+          "instruction": "Прослушай запись и выбери услышанное число.",
+          "feedback": "Текст записи после ответа: eight"
+        },
+        "A02": {
+          "instruction": "Прослушай запись и выбери услышанное число.",
+          "feedback": "Текст записи после ответа: ten"
+        },
+        "A03": {
+          "instruction": "Прослушай запись и выбери услышанное число.",
+          "feedback": "Текст записи после ответа: six"
+        },
+        "A04": {
+          "instruction": "Прослушай запись и выбери услышанное число.",
+          "feedback": "Текст записи после ответа: nine"
+        },
+        "A05": {
+          "instruction": "Прослушай запись и выбери услышанное число.",
+          "feedback": "Текст записи после ответа: seven"
+        },
+        "P06": {
+          "instruction": "Прослушай запись и выбери услышанное число.",
+          "feedback": "Текст записи после ответа: two"
+        },
+        "A06": {
+          "instruction": "Прослушай запись и выбери услышанное число.",
+          "feedback": "Текст записи после ответа: five"
+        },
+        "A07": {
+          "instruction": "Прослушай запись и выбери услышанное число.",
+          "feedback": "Текст записи после ответа: zero"
+        }
+      }
+    },
+    "zh-Hans": {
+      "sections": {
+        "0": "今天学习六到十的英文名称，并复习零到五。听到单词时，找出对应的数字。",
+        "2": "Six 和 seven 是相邻的数，eight 在 seven 之后。把 eight 与数字 8 对应，而不是记它的首字母。",
+        "4": "Ten 是一个数，用 1 和 0 两个数字书写，但只有一个单词。Nine 是 9，不是 10；用数字顺序检查记忆。",
+        "5": "不看表格，回忆 8、6、10、7、9，再回忆 2 和 5 的英文名称。真人录音准备好之前，文字练习不能作为听力证据。"
+      },
+      "items": {
+        "P01": {
+          "instruction": "听录音，选择你听到的数。",
+          "feedback": "回答后显示录音文本：six"
+        },
+        "P02": {
+          "instruction": "听录音，选择你听到的数。",
+          "feedback": "回答后显示录音文本：nine"
+        },
+        "P03": {
+          "instruction": "听录音，选择你听到的数。",
+          "feedback": "回答后显示录音文本：seven"
+        },
+        "P04": {
+          "instruction": "听录音，选择你听到的数。",
+          "feedback": "回答后显示录音文本：ten"
+        },
+        "P05": {
+          "instruction": "听录音，选择你听到的数。",
+          "feedback": "回答后显示录音文本：eight"
+        },
+        "A01": {
+          "instruction": "听录音，选择你听到的数。",
+          "feedback": "回答后显示录音文本：eight"
+        },
+        "A02": {
+          "instruction": "听录音，选择你听到的数。",
+          "feedback": "回答后显示录音文本：ten"
+        },
+        "A03": {
+          "instruction": "听录音，选择你听到的数。",
+          "feedback": "回答后显示录音文本：six"
+        },
+        "A04": {
+          "instruction": "听录音，选择你听到的数。",
+          "feedback": "回答后显示录音文本：nine"
+        },
+        "A05": {
+          "instruction": "听录音，选择你听到的数。",
+          "feedback": "回答后显示录音文本：seven"
+        },
+        "P06": {
+          "instruction": "听录音，选择你听到的数。",
+          "feedback": "回答后显示录音文本：two"
+        },
+        "A06": {
+          "instruction": "听录音，选择你听到的数。",
+          "feedback": "回答后显示录音文本：five"
+        },
+        "A07": {
+          "instruction": "听录音，选择你听到的数。",
+          "feedback": "回答后显示录音文本：zero"
+        }
+      }
+    }
+  }
+}

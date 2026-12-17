@@ -1,0 +1,316 @@
+{
+  "schema_version": 1,
+  "lesson_id": "EN-PREA1-016",
+  "locales": {
+    "fa": {
+      "sections": {
+        "0": "امروز پرسش دربارهٔ کشور و پاسخ کوتاه آن را از راه شنیدن تشخیص می‌دهی. فقط سه نام کشور Canada، Japan و Italy هدف این درس هستند.",
+        "2": "Where are you from? یعنی اهل کجا هستی؟ در پاسخ I'm from، نام کشور پس از from می‌آید. I'm شکل کوتاه I am است؛ فعلاً الگو را یکجا یاد بگیر.",
+        "4": "پرسش What's your name? دربارهٔ نام است؛ Where are you from? دربارهٔ محل یا کشور است. در پاسخ شنیداری به آخر جمله گوش کن، نه فقط واژهٔ from.",
+        "5": "سه کشور را از حافظه مرور کن. مثال‌ها برای آموزش متنی هستند؛ تا ضبط انسانی آماده شود، آزمون شنیداری امتیاز ندارد."
+      },
+      "items": {
+        "P01": {
+          "instruction": "گوش کن و کشور را انتخاب کن.",
+          "feedback": "متن ضبط پس از پاسخ: A: Where are you from? B: I'm from Canada."
+        },
+        "P02": {
+          "instruction": "گوش کن و کشور را انتخاب کن.",
+          "feedback": "متن ضبط پس از پاسخ: A: Where are you from? B: I'm from Japan."
+        },
+        "P03": {
+          "instruction": "گوش کن و کشور را انتخاب کن.",
+          "feedback": "متن ضبط پس از پاسخ: A: Where are you from? B: I'm from Italy."
+        },
+        "P04": {
+          "instruction": "گوش کن و نام را انتخاب کن.",
+          "feedback": "متن ضبط پس از پاسخ: A: What's your name? B: My name is Ada."
+        },
+        "P05": {
+          "instruction": "گوش کن: ۱ سلام، ۲ خداحافظی.",
+          "feedback": "متن ضبط پس از پاسخ: A: Hi! B: Hello!"
+        },
+        "A01": {
+          "instruction": "گوش کن و کشور را انتخاب کن.",
+          "feedback": "متن ضبط پس از پاسخ: A: Where are you from? B: I'm from Japan."
+        },
+        "A02": {
+          "instruction": "گوش کن و کشور را انتخاب کن.",
+          "feedback": "متن ضبط پس از پاسخ: A: Where are you from? B: I'm from Italy."
+        },
+        "A03": {
+          "instruction": "گوش کن و کشور را انتخاب کن.",
+          "feedback": "متن ضبط پس از پاسخ: A: Where are you from? B: I'm from Canada."
+        },
+        "A04": {
+          "instruction": "گوش کن و کشور را انتخاب کن.",
+          "feedback": "متن ضبط پس از پاسخ: A: Where are you from? B: I'm from Italy."
+        },
+        "A05": {
+          "instruction": "گوش کن و کشور را انتخاب کن.",
+          "feedback": "متن ضبط پس از پاسخ: A: Where are you from? B: I'm from Japan."
+        },
+        "A06": {
+          "instruction": "گوش کن و کشور را انتخاب کن.",
+          "feedback": "متن ضبط پس از پاسخ: A: Where are you from? B: I'm from Canada."
+        },
+        "A07": {
+          "instruction": "گوش کن و نام را انتخاب کن.",
+          "feedback": "متن ضبط پس از پاسخ: A: What's your name? B: My name is Mia."
+        },
+        "A08": {
+          "instruction": "گوش کن: ۱ سلام، ۲ خداحافظی.",
+          "feedback": "متن ضبط پس از پاسخ: A: Goodbye! B: Goodbye!"
+        }
+      }
+    },
+    "en": {
+      "sections": {
+        "0": "Today recognize a question about country of origin and its short reply by ear. Only Canada, Japan and Italy are today's target country names.",
+        "2": "Where are you from? asks about origin. In the reply I'm from, the country follows from. I'm is short for I am; learn the whole pattern for now.",
+        "4": "What's your name? asks for a name; Where are you from? asks about origin. Listen for the end of the reply, not just the word from.",
+        "5": "Recall the three country names. These examples are reading support; listening is unscored until human recordings are ready."
+      },
+      "items": {
+        "P01": {
+          "instruction": "Listen and choose the country.",
+          "feedback": "Transcript after answering: A: Where are you from? B: I'm from Canada."
+        },
+        "P02": {
+          "instruction": "Listen and choose the country.",
+          "feedback": "Transcript after answering: A: Where are you from? B: I'm from Japan."
+        },
+        "P03": {
+          "instruction": "Listen and choose the country.",
+          "feedback": "Transcript after answering: A: Where are you from? B: I'm from Italy."
+        },
+        "P04": {
+          "instruction": "Listen and choose the name.",
+          "feedback": "Transcript after answering: A: What's your name? B: My name is Ada."
+        },
+        "P05": {
+          "instruction": "Listen: 1 greeting, 2 farewell.",
+          "feedback": "Transcript after answering: A: Hi! B: Hello!"
+        },
+        "A01": {
+          "instruction": "Listen and choose the country.",
+          "feedback": "Transcript after answering: A: Where are you from? B: I'm from Japan."
+        },
+        "A02": {
+          "instruction": "Listen and choose the country.",
+          "feedback": "Transcript after answering: A: Where are you from? B: I'm from Italy."
+        },
+        "A03": {
+          "instruction": "Listen and choose the country.",
+          "feedback": "Transcript after answering: A: Where are you from? B: I'm from Canada."
+        },
+        "A04": {
+          "instruction": "Listen and choose the country.",
+          "feedback": "Transcript after answering: A: Where are you from? B: I'm from Italy."
+        },
+        "A05": {
+          "instruction": "Listen and choose the country.",
+          "feedback": "Transcript after answering: A: Where are you from? B: I'm from Japan."
+        },
+        "A06": {
+          "instruction": "Listen and choose the country.",
+          "feedback": "Transcript after answering: A: Where are you from? B: I'm from Canada."
+        },
+        "A07": {
+          "instruction": "Listen and choose the name.",
+          "feedback": "Transcript after answering: A: What's your name? B: My name is Mia."
+        },
+        "A08": {
+          "instruction": "Listen: 1 greeting, 2 farewell.",
+          "feedback": "Transcript after answering: A: Goodbye! B: Goodbye!"
+        }
+      }
+    },
+    "tr": {
+      "sections": {
+        "0": "Bugün nereli olduğunu soran soruyu ve kısa yanıtını dinleyerek tanı. Bugünkü hedef ülke adları yalnızca Canada, Japan ve Italy.",
+        "2": "Where are you from? nereli olduğunu sorar. I'm from yanıtında ülke adı from'dan sonra gelir. I'm, I am'in kısaltmasıdır; şimdilik kalıbı bütün olarak öğren.",
+        "4": "What's your name? adı sorar; Where are you from? kökeni sorar. Yalnızca from sözcüğünü değil, yanıtın sonunu dinle.",
+        "5": "Üç ülke adını hatırla. Örnekler okuma desteğidir; insan sesi kayıtları hazır olana kadar dinleme puanlanmaz."
+      },
+      "items": {
+        "P01": {
+          "instruction": "Dinle ve ülkeyi seç.",
+          "feedback": "Yanıttan sonra kayıt metni: A: Where are you from? B: I'm from Canada."
+        },
+        "P02": {
+          "instruction": "Dinle ve ülkeyi seç.",
+          "feedback": "Yanıttan sonra kayıt metni: A: Where are you from? B: I'm from Japan."
+        },
+        "P03": {
+          "instruction": "Dinle ve ülkeyi seç.",
+          "feedback": "Yanıttan sonra kayıt metni: A: Where are you from? B: I'm from Italy."
+        },
+        "P04": {
+          "instruction": "Dinle ve adı seç.",
+          "feedback": "Yanıttan sonra kayıt metni: A: What's your name? B: My name is Ada."
+        },
+        "P05": {
+          "instruction": "Dinle: 1 selamlaşma, 2 vedalaşma.",
+          "feedback": "Yanıttan sonra kayıt metni: A: Hi! B: Hello!"
+        },
+        "A01": {
+          "instruction": "Dinle ve ülkeyi seç.",
+          "feedback": "Yanıttan sonra kayıt metni: A: Where are you from? B: I'm from Japan."
+        },
+        "A02": {
+          "instruction": "Dinle ve ülkeyi seç.",
+          "feedback": "Yanıttan sonra kayıt metni: A: Where are you from? B: I'm from Italy."
+        },
+        "A03": {
+          "instruction": "Dinle ve ülkeyi seç.",
+          "feedback": "Yanıttan sonra kayıt metni: A: Where are you from? B: I'm from Canada."
+        },
+        "A04": {
+          "instruction": "Dinle ve ülkeyi seç.",
+          "feedback": "Yanıttan sonra kayıt metni: A: Where are you from? B: I'm from Italy."
+        },
+        "A05": {
+          "instruction": "Dinle ve ülkeyi seç.",
+          "feedback": "Yanıttan sonra kayıt metni: A: Where are you from? B: I'm from Japan."
+        },
+        "A06": {
+          "instruction": "Dinle ve ülkeyi seç.",
+          "feedback": "Yanıttan sonra kayıt metni: A: Where are you from? B: I'm from Canada."
+        },
+        "A07": {
+          "instruction": "Dinle ve adı seç.",
+          "feedback": "Yanıttan sonra kayıt metni: A: What's your name? B: My name is Mia."
+        },
+        "A08": {
+          "instruction": "Dinle: 1 selamlaşma, 2 vedalaşma.",
+          "feedback": "Yanıttan sonra kayıt metni: A: Goodbye! B: Goodbye!"
+        }
+      }
+    },
+    "ru": {
+      "sections": {
+        "0": "Сегодня распознавай на слух вопрос о стране происхождения и короткий ответ. Целевые названия стран: Canada, Japan и Italy.",
+        "2": "Where are you from? — вопрос о происхождении. В ответе I'm from название страны следует после from. I'm — сокращение I am; пока запомни выражение целиком.",
+        "4": "What's your name? спрашивает имя; Where are you from? — происхождение. Слушай конец ответа, а не только слово from.",
+        "5": "Вспомни названия трёх стран. Примеры помогают при чтении; аудирование не оценивается до появления записей человеческого голоса."
+      },
+      "items": {
+        "P01": {
+          "instruction": "Послушай и выбери страну.",
+          "feedback": "Текст записи после ответа: A: Where are you from? B: I'm from Canada."
+        },
+        "P02": {
+          "instruction": "Послушай и выбери страну.",
+          "feedback": "Текст записи после ответа: A: Where are you from? B: I'm from Japan."
+        },
+        "P03": {
+          "instruction": "Послушай и выбери страну.",
+          "feedback": "Текст записи после ответа: A: Where are you from? B: I'm from Italy."
+        },
+        "P04": {
+          "instruction": "Послушай и выбери имя.",
+          "feedback": "Текст записи после ответа: A: What's your name? B: My name is Ada."
+        },
+        "P05": {
+          "instruction": "Послушай: 1 приветствие, 2 прощание.",
+          "feedback": "Текст записи после ответа: A: Hi! B: Hello!"
+        },
+        "A01": {
+          "instruction": "Послушай и выбери страну.",
+          "feedback": "Текст записи после ответа: A: Where are you from? B: I'm from Japan."
+        },
+        "A02": {
+          "instruction": "Послушай и выбери страну.",
+          "feedback": "Текст записи после ответа: A: Where are you from? B: I'm from Italy."
+        },
+        "A03": {
+          "instruction": "Послушай и выбери страну.",
+          "feedback": "Текст записи после ответа: A: Where are you from? B: I'm from Canada."
+        },
+        "A04": {
+          "instruction": "Послушай и выбери страну.",
+          "feedback": "Текст записи после ответа: A: Where are you from? B: I'm from Italy."
+        },
+        "A05": {
+          "instruction": "Послушай и выбери страну.",
+          "feedback": "Текст записи после ответа: A: Where are you from? B: I'm from Japan."
+        },
+        "A06": {
+          "instruction": "Послушай и выбери страну.",
+          "feedback": "Текст записи после ответа: A: Where are you from? B: I'm from Canada."
+        },
+        "A07": {
+          "instruction": "Послушай и выбери имя.",
+          "feedback": "Текст записи после ответа: A: What's your name? B: My name is Mia."
+        },
+        "A08": {
+          "instruction": "Послушай: 1 приветствие, 2 прощание.",
+          "feedback": "Текст записи после ответа: A: Goodbye! B: Goodbye!"
+        }
+      }
+    },
+    "zh-Hans": {
+      "sections": {
+        "0": "今天通过听力识别询问来自哪个国家的问题及简短回答。目标国家仅有 Canada、Japan 和 Italy。",
+        "2": "Where are you from? 询问来自哪里。回答 I'm from 时，国家名在 from 后面。I'm 是 I am 的缩写；先整体记住句型。",
+        "4": "What's your name? 问名字；Where are you from? 问来自哪里。听回答的末尾，不要只听 from。",
+        "5": "回忆三个国家名。示例用于文字学习；真人录音准备好之前，听力不计分。"
+      },
+      "items": {
+        "P01": {
+          "instruction": "听录音并选择国家。",
+          "feedback": "回答后显示录音文本：A: Where are you from? B: I'm from Canada."
+        },
+        "P02": {
+          "instruction": "听录音并选择国家。",
+          "feedback": "回答后显示录音文本：A: Where are you from? B: I'm from Japan."
+        },
+        "P03": {
+          "instruction": "听录音并选择国家。",
+          "feedback": "回答后显示录音文本：A: Where are you from? B: I'm from Italy."
+        },
+        "P04": {
+          "instruction": "听录音并选择名字。",
+          "feedback": "回答后显示录音文本：A: What's your name? B: My name is Ada."
+        },
+        "P05": {
+          "instruction": "听录音：1 问候，2 告别。",
+          "feedback": "回答后显示录音文本：A: Hi! B: Hello!"
+        },
+        "A01": {
+          "instruction": "听录音并选择国家。",
+          "feedback": "回答后显示录音文本：A: Where are you from? B: I'm from Japan."
+        },
+        "A02": {
+          "instruction": "听录音并选择国家。",
+          "feedback": "回答后显示录音文本：A: Where are you from? B: I'm from Italy."
+        },
+        "A03": {
+          "instruction": "听录音并选择国家。",
+          "feedback": "回答后显示录音文本：A: Where are you from? B: I'm from Canada."
+        },
+        "A04": {
+          "instruction": "听录音并选择国家。",
+          "feedback": "回答后显示录音文本：A: Where are you from? B: I'm from Italy."
+        },
+        "A05": {
+          "instruction": "听录音并选择国家。",
+          "feedback": "回答后显示录音文本：A: Where are you from? B: I'm from Japan."
+        },
+        "A06": {
+          "instruction": "听录音并选择国家。",
+          "feedback": "回答后显示录音文本：A: Where are you from? B: I'm from Canada."
+        },
+        "A07": {
+          "instruction": "听录音并选择名字。",
+          "feedback": "回答后显示录音文本：A: What's your name? B: My name is Mia."
+        },
+        "A08": {
+          "instruction": "听录音：1 问候，2 告别。",
+          "feedback": "回答后显示录音文本：A: Goodbye! B: Goodbye!"
+        }
+      }
+    }
+  }
+}

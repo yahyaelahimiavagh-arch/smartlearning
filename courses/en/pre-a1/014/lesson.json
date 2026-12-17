@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "course_id": "en",
+  "lesson_id": "EN-PREA1-014",
+  "content_version": 1,
+  "level": "Pre-A1",
+  "sequence": 14,
+  "focus": "review",
+  "title": "Week two retrieval",
+  "primary_objective_id": "EN-PREA1-REVIEW-2",
+  "prerequisites": [
+    "EN-PREA1-GREETING-SI",
+    "EN-PREA1-NAME-SP",
+    "EN-PREA1-NUMBERS-2"
+  ],
+  "reuses": [
+    "EN-PREA1-GREETING-L",
+    "EN-PREA1-GREETING-SI",
+    "EN-PREA1-NAME-L",
+    "EN-PREA1-NAME-SP",
+    "EN-PREA1-NAME-SPELL",
+    "EN-PREA1-NUMBERS-1",
+    "EN-PREA1-NUMBERS-2"
+  ],
+  "assessment_version": 1,
+  "estimated_minutes": 35,
+  "content_ref": "content.json",
+  "practice_ref": "practice.json",
+  "assessment_ref": "assessment.json",
+  "ai_prompt_ref": "prompts.json"
+}

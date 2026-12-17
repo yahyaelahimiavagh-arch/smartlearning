@@ -44,7 +44,8 @@ try{
  check(await ev("document.querySelector('meta[name=smartlearning-release-sha]').content")===sha,"Wrong release");
  const bundle=await ev("fetch(new URL(document.querySelector('script[type=module]').src.replace(/app[.]js$/,'bundle.json'))).then(r=>r.json())");
  let checks=0,clips=0;const verify=(x,m)=>{check(x,m);checks++};
- verify(bundle.bundles.length>=7&&bundle.bundles.length<=bundle.plannedLessonCount,"Contiguous preview bundles");
+ verify(bundle.bundles.length===20&&bundle.plannedLessonCount===20,"All twenty preview bundles");
+ verify(bundle.bundles.every((b,i)=>b.lesson.sequence===i+1),"Contiguous preview bundles");
  const choose=async(day)=>{await set("lesson-select",String(day),"change");await until(()=>ev("document.getElementById('lesson-eyebrow').textContent.endsWith('"+String(day).padStart(2,"0")+"')"),"select day "+day)};
  const languages=["fa","en","tr","ru","zh-Hans"];
  for(const day of bundle.bundles){
@@ -66,27 +67,35 @@ try{
   else if(q.type==="short_answer")await ev("(()=>{const i=document.querySelector("+JSON.stringify(selector+" input")+");i.value="+JSON.stringify(q.answer[0])+";i.dispatchEvent(new Event('input',{bubbles:true}))})()");
   else throw Error("Unexpected question "+q.type);
  };
- let skipped=0,blocked=0;
- for(const day of bundle.bundles.slice(0,7)){
-  const n=day.lesson.sequence;await choose(n);const pending=day.assessment.items.some(q=>q.media_ref!==null);
+ const readyDays=new Set([1,2,3,4,15,18]);
+ const blockedObjectives=new Set(bundle.bundles.filter(day=>!readyDays.has(day.lesson.sequence)).map(day=>day.lesson.primary_objective_id));
+ let skipped=0,blocked=0,openPractice=0,readyExams=0;
+ for(const day of bundle.bundles){
+  const n=day.lesson.sequence;await choose(n);const pending=!readyDays.has(n);
   verify(await ev("document.getElementById('start').disabled")===pending,"exam readiness "+n);
   verify(await ev("document.getElementById('ai').hidden")===pending,"AI readiness "+n);
   for(const q of day.practice.items){
    if(q.media_ref){verify(await ev("document.querySelectorAll('#practice-item audio,#practice-item input,#practice-item button').length===0"),"no audio or answer controls");verify((await txt("practice-next")).includes("Skip listening"),"skip label");await click("practice-next");skipped++;continue}
+   if(q.type.startsWith("open_")){
+    verify(await ev("document.querySelectorAll('#practice-item input[type=checkbox]').length===1 && document.querySelectorAll('#practice-item .question li').length>0"),"open practice rubric "+n+" "+q.item_id);
+    await ev("document.querySelector('#practice-item input[type=checkbox]').click()");await ev("document.querySelector('#practice-item .question > button.secondary').click()");
+    verify(await ev("document.querySelector('#practice-item .feedback').textContent.length>0 && !document.querySelector('#practice-item .feedback').classList.contains('good') && !document.querySelector('#practice-item .feedback').classList.contains('bad')"),"open practice unscored "+n+" "+q.item_id);await click("practice-next");openPractice++;continue;
+   }
    await answer("#practice-item",q);await ev("document.querySelector('#practice-item .question > button.secondary').click()");
    verify(await ev("document.querySelector('#practice-item .feedback').classList.contains('good')"),"practice key "+n+" "+q.item_id);await click("practice-next");
   }
   verify(await ev("!document.getElementById('practice-done').hidden"),"practice end "+n);
-  if(pending){await ev("document.getElementById('start').dispatchEvent(new Event('click'));document.getElementById('exam-next').dispatchEvent(new Event('click'));document.getElementById('copy').dispatchEvent(new Event('click'));document.getElementById('import-report').dispatchEvent(new Event('click'));true");verify(await ev("document.getElementById('exam').hidden&&document.getElementById('result').hidden&&document.getElementById('prompt').hidden"),"blocked programmatic entry");verify((await txt("exam-intro")).includes("pending"),"explicit pending");blocked++;continue}
-  await click("start");verify(await ev("document.getElementById('lesson-select').disabled"),"exam navigation lock");
+  if(pending){await ev("document.getElementById('start').dispatchEvent(new Event('click'));document.getElementById('exam-next').dispatchEvent(new Event('click'));document.getElementById('copy').dispatchEvent(new Event('click'));document.getElementById('import-report').dispatchEvent(new Event('click'));true");verify(await ev("document.getElementById('exam').hidden&&document.getElementById('result').hidden&&document.getElementById('prompt').hidden"),"blocked programmatic entry");verify((await txt("exam-intro"))===bundle.locales.en.ui[n<=7?"pendingExam":"pendingSkill"],"explicit pending reason "+n);verify((await txt("media-status"))===bundle.locales.en.ui[n<=7?"mediaPending":"pendingSkill"],"explicit pending media/skill status "+n);blocked++;continue}
+  readyExams++;await click("start");verify(await ev("document.getElementById('lesson-select').disabled"),"exam navigation lock");
   for(const q of day.assessment.items){await answer("#exam-item",q);await click("exam-next")}
   await until(()=>ev("!document.getElementById('result').hidden"),"result "+n);
   verify((await txt("score")).includes("100%"),"ready assessment score "+n);verify(await ev("document.querySelectorAll('#review details').length>0 && document.querySelectorAll('#review details[open]').length===0 && document.querySelectorAll('#review .answer-line bdi').length>0"),"compact correct answers");verify((await txt("save-status")).includes("saved"),"assessment saved");await click("back");
  }
- verify(skipped===20&&blocked===3,"deferred coverage "+skipped+"/"+blocked);
+ verify(skipped===52&&blocked===14&&readyExams===6,"deferred coverage "+skipped+"/"+blocked+"/"+readyExams);
+ verify(openPractice===bundle.bundles.flatMap(d=>d.practice.items).filter(q=>q.type.startsWith("open_")&&!q.media_ref).length&&openPractice>0,"open practice coverage "+openPractice);
  await click("export");const backup=JSON.parse(await until(()=>val("backup"),"export ready results"));
- verify(backup.progress.attempts.length===4&&new Set(backup.progress.attempts.map(a=>a.lesson_id)).size===4,"ready-only attempts");
- verify(backup.progress.mastery.every(m=>!["EN-PREA1-LETTER-SOUND","EN-PREA1-GREETING-L","EN-PREA1-REVIEW-1"].includes(m.objective_id)),"no listening mastery");
+ verify(backup.progress.attempts.length===readyDays.size&&new Set(backup.progress.attempts.map(a=>a.lesson_id)).size===readyDays.size&&backup.progress.attempts.every(a=>readyDays.has(bundle.bundles.find(d=>d.lesson.lesson_id===a.lesson_id)?.lesson.sequence)),"ready-only attempts");
+ verify(backup.progress.mastery.every(m=>!blockedObjectives.has(m.objective_id))&&backup.progress.attempts.every(a=>a.results.every(x=>!blockedObjectives.has(x.objective_id)))&&backup.progress.reviews.every(x=>!blockedObjectives.has(x.objective_id))&&backup.taught.every(x=>!blockedObjectives.has(x.objective_id)),"no pending skill evidence");
  verify(await ev("document.querySelectorAll('audio').length===0 && performance.getEntriesByType('resource').every(r=>!/[.]mp3(?:$|[?])/.test(r.name))"),"no synthetic media requested");
  if(!live)verify(await ev("fetch(new URL('c5p01.mp3',document.querySelector('script[type=module]').src)).then(r=>r.status===404)"),"no synthetic asset served");
  await choose(5);await set("locale","fa","change");verify(await ev("document.getElementById('start').disabled && document.querySelectorAll('audio').length===0"),"language change cannot unlock");
@@ -101,7 +110,7 @@ try{
  const origin2=await ev("performance.timeOrigin");await rpc("Page.reload",{ignoreCache:true});await until(()=>ev("performance.timeOrigin>"+origin2+" && document.documentElement.dataset.ready==='true'"),"invalid preference fallback");
  verify((await txt("lesson-eyebrow")).endsWith("01"),"unknown saved lesson falls back");
  await set("locale","en","change");await click("start");const first=bundle.bundles[0].assessment.items[0];for(const [i,q] of bundle.bundles[0].assessment.items.entries()){if(i===0){const wrong=q.choices.find(x=>x!==q.answer[0]);await answer("#exam-item",{...q,answer:[wrong]})}else await answer("#exam-item",q);await click("exam-next")}await until(()=>ev("!document.getElementById('result').hidden"),"wrong-answer result");verify(await ev("document.querySelectorAll('#review details[open]').length===1&&document.querySelector('#review details[open] .answer-line.good bdi').textContent==="+JSON.stringify(first.answer[0])),"mistakes open with correct answer");verify(await ev("document.querySelector('#review details[open] .answer-line.bad bdi').textContent!==document.querySelector('#review details[open] .answer-line.good bdi').textContent"),"separate user response");
- console.log("P11_PRODUCT_PREVIEW_OK "+(live?"live":"fixture")+" sha="+sha+" checks="+checks+" lessons=7 locales=5 readyExams=4 pendingExams=3 skippedPractice="+skipped);
+ console.log("P11_PRODUCT_PREVIEW_OK "+(live?"live":"fixture")+" sha="+sha+" checks="+checks+" lessons="+bundle.bundles.length+" locales=5 readyExams="+readyExams+" pendingExams="+blocked+" skippedPractice="+skipped+" openPractice="+openPractice);
 }finally{
  if(ws)ws.close();if(browser){browser.kill("SIGTERM");await Promise.race([once(browser,"exit").catch(()=>{}),sleep(2000)])}
  if(server.listening)await new Promise(r=>server.close(r));rmSync(profile,{recursive:true,force:true,maxRetries:3});

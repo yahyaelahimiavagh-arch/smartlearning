@@ -1,0 +1,256 @@
+{
+  "schema_version": 1,
+  "lesson_id": "EN-PREA1-010",
+  "locales": {
+    "fa": {
+      "sections": {
+        "0": "امروز با عبارت ثابت My name is و یک نام ساختگی خودت را معرفی می‌کنی. این الگو را یک‌جا یاد بگیر.",
+        "2": "My name is ثابت می‌ماند و فقط نام آخر جمله تغییر می‌کند. وقتی کسی نامت را می‌پرسد، این جمله پاسخ کاملی است.",
+        "4": "در این الگو is را حذف نکن. نام را پس از عبارت ثابت بگو؛ امروز فقط همین ساختار را تمرین می‌کنیم.",
+        "5": "جمله را یک بار آهسته و یک بار طبیعی بگو. از نام واقعی استفاده نکن؛ نمرهٔ گفتاری نیازمند ارزیابی معتبر است."
+      },
+      "items": {
+        "P01": {
+          "instruction": "با نام داده‌شده جملهٔ معرفی را بگو.",
+          "feedback": "نمونهٔ پاسخ: My name is Ada. — این فعالیت بدون ارزیابی معتبر نمره ندارد."
+        },
+        "P02": {
+          "instruction": "با نام داده‌شده جملهٔ معرفی را بگو.",
+          "feedback": "نمونهٔ پاسخ: My name is Leo. — این فعالیت بدون ارزیابی معتبر نمره ندارد."
+        },
+        "P03": {
+          "instruction": "با نام داده‌شده جملهٔ معرفی را بگو.",
+          "feedback": "نمونهٔ پاسخ: My name is Mia. — این فعالیت بدون ارزیابی معتبر نمره ندارد."
+        },
+        "P04": {
+          "instruction": "با صدای بلند به طرف مقابل پاسخ بده.",
+          "feedback": "نمونهٔ پاسخ: Hi! — این فعالیت بدون ارزیابی معتبر نمره ندارد."
+        },
+        "A01": {
+          "instruction": "با نام داده‌شده جملهٔ معرفی را بگو.",
+          "feedback": "نمونهٔ پاسخ: My name is Nina. — این فعالیت بدون ارزیابی معتبر نمره ندارد."
+        },
+        "A02": {
+          "instruction": "با نام داده‌شده جملهٔ معرفی را بگو.",
+          "feedback": "نمونهٔ پاسخ: My name is Tom. — این فعالیت بدون ارزیابی معتبر نمره ندارد."
+        },
+        "A03": {
+          "instruction": "با نام داده‌شده جملهٔ معرفی را بگو.",
+          "feedback": "نمونهٔ پاسخ: My name is Eva. — این فعالیت بدون ارزیابی معتبر نمره ندارد."
+        },
+        "A04": {
+          "instruction": "با نام داده‌شده جملهٔ معرفی را بگو.",
+          "feedback": "نمونهٔ پاسخ: My name is Sam. — این فعالیت بدون ارزیابی معتبر نمره ندارد."
+        },
+        "A05": {
+          "instruction": "گوش کن و نامی را که شنیدی انتخاب کن.",
+          "feedback": "متن گفتار پس از پاسخ: A: What's your name? B: My name is Omar."
+        },
+        "A06": {
+          "instruction": "با صدای بلند به طرف مقابل پاسخ بده.",
+          "feedback": "نمونهٔ پاسخ: Goodbye! — این فعالیت بدون ارزیابی معتبر نمره ندارد."
+        }
+      }
+    },
+    "en": {
+      "sections": {
+        "0": "Today introduce yourself with the fixed phrase My name is and a fictional name. Learn the pattern as a whole.",
+        "2": "Keep My name is fixed and change only the final name. It is a complete reply to a name question.",
+        "4": "Do not omit is in this pattern. Say the name after the fixed phrase; today practice only this structure.",
+        "5": "Say the sentence slowly once, then naturally. Use a fictional name; speaking scores require valid evaluation."
+      },
+      "items": {
+        "P01": {
+          "instruction": "Introduce yourself aloud using the given name.",
+          "feedback": "Model response: My name is Ada. — No score without valid skill evaluation."
+        },
+        "P02": {
+          "instruction": "Introduce yourself aloud using the given name.",
+          "feedback": "Model response: My name is Leo. — No score without valid skill evaluation."
+        },
+        "P03": {
+          "instruction": "Introduce yourself aloud using the given name.",
+          "feedback": "Model response: My name is Mia. — No score without valid skill evaluation."
+        },
+        "P04": {
+          "instruction": "Reply aloud to the other speaker.",
+          "feedback": "Model response: Hi! — No score without valid skill evaluation."
+        },
+        "A01": {
+          "instruction": "Introduce yourself aloud using the given name.",
+          "feedback": "Model response: My name is Nina. — No score without valid skill evaluation."
+        },
+        "A02": {
+          "instruction": "Introduce yourself aloud using the given name.",
+          "feedback": "Model response: My name is Tom. — No score without valid skill evaluation."
+        },
+        "A03": {
+          "instruction": "Introduce yourself aloud using the given name.",
+          "feedback": "Model response: My name is Eva. — No score without valid skill evaluation."
+        },
+        "A04": {
+          "instruction": "Introduce yourself aloud using the given name.",
+          "feedback": "Model response: My name is Sam. — No score without valid skill evaluation."
+        },
+        "A05": {
+          "instruction": "Listen and choose the name you hear.",
+          "feedback": "Transcript after answering: A: What's your name? B: My name is Omar."
+        },
+        "A06": {
+          "instruction": "Reply aloud to the other speaker.",
+          "feedback": "Model response: Goodbye! — No score without valid skill evaluation."
+        }
+      }
+    },
+    "tr": {
+      "sections": {
+        "0": "Bugün My name is kalıbıyla hayalî ad kullanarak kendini tanıt. Kalıbı bütün olarak öğren.",
+        "2": "My name is sabit; yalnızca sondaki ad değişir. Adın sorulduğunda tam bir cevaptır.",
+        "4": "Bu kalıpta is sözcüğünü atlama. Adı kalıptan sonra söyle; bugün yalnızca bu yapıyı çalış.",
+        "5": "Cümleyi önce yavaş, sonra doğal hızda söyle. Hayalî ad kullan; puan için geçerli değerlendirme gerekir."
+      },
+      "items": {
+        "P01": {
+          "instruction": "Verilen adla kendini sesli tanıt.",
+          "feedback": "Örnek cevap: My name is Ada. — Geçerli değerlendirme olmadan puan verilmez."
+        },
+        "P02": {
+          "instruction": "Verilen adla kendini sesli tanıt.",
+          "feedback": "Örnek cevap: My name is Leo. — Geçerli değerlendirme olmadan puan verilmez."
+        },
+        "P03": {
+          "instruction": "Verilen adla kendini sesli tanıt.",
+          "feedback": "Örnek cevap: My name is Mia. — Geçerli değerlendirme olmadan puan verilmez."
+        },
+        "P04": {
+          "instruction": "Karşıdaki kişiye sesli cevap ver.",
+          "feedback": "Örnek cevap: Hi! — Geçerli değerlendirme olmadan puan verilmez."
+        },
+        "A01": {
+          "instruction": "Verilen adla kendini sesli tanıt.",
+          "feedback": "Örnek cevap: My name is Nina. — Geçerli değerlendirme olmadan puan verilmez."
+        },
+        "A02": {
+          "instruction": "Verilen adla kendini sesli tanıt.",
+          "feedback": "Örnek cevap: My name is Tom. — Geçerli değerlendirme olmadan puan verilmez."
+        },
+        "A03": {
+          "instruction": "Verilen adla kendini sesli tanıt.",
+          "feedback": "Örnek cevap: My name is Eva. — Geçerli değerlendirme olmadan puan verilmez."
+        },
+        "A04": {
+          "instruction": "Verilen adla kendini sesli tanıt.",
+          "feedback": "Örnek cevap: My name is Sam. — Geçerli değerlendirme olmadan puan verilmez."
+        },
+        "A05": {
+          "instruction": "Dinle ve duyduğun adı seç.",
+          "feedback": "Cevap sonrası metin: A: What's your name? B: My name is Omar."
+        },
+        "A06": {
+          "instruction": "Karşıdaki kişiye sesli cevap ver.",
+          "feedback": "Örnek cevap: Goodbye! — Geçerli değerlendirme olmadan puan verilmez."
+        }
+      }
+    },
+    "ru": {
+      "sections": {
+        "0": "Сегодня представься с фразой My name is и вымышленным именем. Запомни шаблон целиком.",
+        "2": "My name is остаётся неизменным; меняется только имя. Это полный ответ на вопрос об имени.",
+        "4": "Не пропускай is. Произнеси имя после фразы; сегодня тренируй только этот шаблон.",
+        "5": "Произнеси фразу медленно, затем естественно. Используй вымышленное имя; для балла нужна оценка."
+      },
+      "items": {
+        "P01": {
+          "instruction": "Представься вслух с указанным именем.",
+          "feedback": "Пример ответа: My name is Ada. — Без достоверной оценки балл не начисляется."
+        },
+        "P02": {
+          "instruction": "Представься вслух с указанным именем.",
+          "feedback": "Пример ответа: My name is Leo. — Без достоверной оценки балл не начисляется."
+        },
+        "P03": {
+          "instruction": "Представься вслух с указанным именем.",
+          "feedback": "Пример ответа: My name is Mia. — Без достоверной оценки балл не начисляется."
+        },
+        "P04": {
+          "instruction": "Ответь собеседнику вслух.",
+          "feedback": "Пример ответа: Hi! — Без достоверной оценки балл не начисляется."
+        },
+        "A01": {
+          "instruction": "Представься вслух с указанным именем.",
+          "feedback": "Пример ответа: My name is Nina. — Без достоверной оценки балл не начисляется."
+        },
+        "A02": {
+          "instruction": "Представься вслух с указанным именем.",
+          "feedback": "Пример ответа: My name is Tom. — Без достоверной оценки балл не начисляется."
+        },
+        "A03": {
+          "instruction": "Представься вслух с указанным именем.",
+          "feedback": "Пример ответа: My name is Eva. — Без достоверной оценки балл не начисляется."
+        },
+        "A04": {
+          "instruction": "Представься вслух с указанным именем.",
+          "feedback": "Пример ответа: My name is Sam. — Без достоверной оценки балл не начисляется."
+        },
+        "A05": {
+          "instruction": "Послушай и выбери услышанное имя.",
+          "feedback": "Текст после ответа: A: What's your name? B: My name is Omar."
+        },
+        "A06": {
+          "instruction": "Ответь собеседнику вслух.",
+          "feedback": "Пример ответа: Goodbye! — Без достоверной оценки балл не начисляется."
+        }
+      }
+    },
+    "zh-Hans": {
+      "sections": {
+        "0": "今天用固定句型 My name is 加虚构名字自我介绍，整体学习这一句型。",
+        "2": "My name is 保持不变，只替换最后的名字。这是询问名字时的完整回答。",
+        "4": "不要省略 is。名字放在固定短语之后，今天只练这一结构。",
+        "5": "先慢说一次，再自然说一次。使用虚构名字；口语成绩需要有效评估。"
+      },
+      "items": {
+        "P01": {
+          "instruction": "用给出的名字大声自我介绍。",
+          "feedback": "示例回答：My name is Ada. — 没有有效技能评估，不计分。"
+        },
+        "P02": {
+          "instruction": "用给出的名字大声自我介绍。",
+          "feedback": "示例回答：My name is Leo. — 没有有效技能评估，不计分。"
+        },
+        "P03": {
+          "instruction": "用给出的名字大声自我介绍。",
+          "feedback": "示例回答：My name is Mia. — 没有有效技能评估，不计分。"
+        },
+        "P04": {
+          "instruction": "大声回应对方。",
+          "feedback": "示例回答：Hi! — 没有有效技能评估，不计分。"
+        },
+        "A01": {
+          "instruction": "用给出的名字大声自我介绍。",
+          "feedback": "示例回答：My name is Nina. — 没有有效技能评估，不计分。"
+        },
+        "A02": {
+          "instruction": "用给出的名字大声自我介绍。",
+          "feedback": "示例回答：My name is Tom. — 没有有效技能评估，不计分。"
+        },
+        "A03": {
+          "instruction": "用给出的名字大声自我介绍。",
+          "feedback": "示例回答：My name is Eva. — 没有有效技能评估，不计分。"
+        },
+        "A04": {
+          "instruction": "用给出的名字大声自我介绍。",
+          "feedback": "示例回答：My name is Sam. — 没有有效技能评估，不计分。"
+        },
+        "A05": {
+          "instruction": "听录音并选择听到的名字。",
+          "feedback": "答题后文本：A: What's your name? B: My name is Omar."
+        },
+        "A06": {
+          "instruction": "大声回应对方。",
+          "feedback": "示例回答：Goodbye! — 没有有效技能评估，不计分。"
+        }
+      }
+    }
+  }
+}
