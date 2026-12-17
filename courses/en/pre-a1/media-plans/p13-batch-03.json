@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "status": "pending_human_recordings_not_delivered",
+  "records": [
+    {
+      "lesson_id": "EN-PREA1-014",
+      "item_id": "P01",
+      "partition": "practice",
+      "path": "courses/en/pre-a1/014/audio/d14-p01.mp3",
+      "transcript": "A: Hi! B: Hello!",
+      "status": "pending_human_recording",
+      "recording_identity": null
+    },
+    {
+      "lesson_id": "EN-PREA1-014",
+      "item_id": "P03",
+      "partition": "practice",
+      "path": "courses/en/pre-a1/014/audio/d14-p03.mp3",
+      "transcript": "eight",
+      "status": "pending_human_recording",
+      "recording_identity": null
+    },
+    {
+      "lesson_id": "EN-PREA1-014",
+      "item_id": "P05",
+      "partition": "practice",
+      "path": "courses/en/pre-a1/014/audio/d14-p05.mp3",
+      "transcript": "two",
+      "status": "pending_human_recording",
+      "recording_identity": null
+    },
+    {
+      "lesson_id": "EN-PREA1-014",
+      "item_id": "P06",
+      "partition": "practice",
+      "path": "courses/en/pre-a1/014/audio/d14-p06.mp3",
+      "transcript": "six",
+      "status": "pending_human_recording",
+      "recording_identity": null
+    },
+    {
+      "lesson_id": "EN-PREA1-014",
+      "item_id": "A01",
+      "partition": "assessment",
+      "path": "courses/en/pre-a1/014/audio/d14-a01.mp3",
+      "transcript": "A: Goodbye! B: Goodbye!",
+      "status": "pending_human_recording",
+      "recording_identity": null
+    },
+    {
+      "lesson_id": "EN-PREA1-014",
+      "item_id": "A04",
+      "partition": "assessment",
+      "path": "courses/en/pre-a1/014/audio/d14-a04.mp3",
+      "transcript": "four",
+      "status": "pending_human_recording",
+      "recording_identity": null
+    },
+    {
+      "lesson_id": "EN-PREA1-014",
+      "item_id": "A05",
+      "partition": "assessment",
+      "path": "courses/en/pre-a1/014/audio/d14-a05.mp3",
+      "transcript": "nine",
+      "status": "pending_human_recording",
+      "recording_identity": null
+    },
+    {
+      "lesson_id": "EN-PREA1-014",
+      "item_id": "A06",
+      "partition": "assessment",
+      "path": "courses/en/pre-a1/014/audio/d14-a06.mp3",
+      "transcript": "A: Hi! B: Hello!",
+      "status": "pending_human_recording",
+      "recording_identity": null
+    },
+    {
+      "lesson_id": "EN-PREA1-014",
+      "item_id": "A08",
+      "partition": "assessment",
+      "path": "courses/en/pre-a1/014/audio/d14-a08.mp3",
+      "transcript": "A: What's your name? B: My name is Mia.",
+      "status": "pending_human_recording",
+      "recording_identity": null
+    },
+    {
+      "lesson_id": "EN-PREA1-014",
+      "item_id": "A11",
+      "partition": "assessment",
+      "path": "courses/en/pre-a1/014/audio/d14-a11.mp3",
+      "transcript": "one",
+      "status": "pending_human_recording",
+      "recording_identity": null
+    },
+    {
+      "lesson_id": "EN-PREA1-014",
+      "item_id": "A12",
+      "partition": "assessment",
+      "path": "courses/en/pre-a1/014/audio/d14-a12.mp3",
+      "transcript": "ten",
+      "status": "pending_human_recording",
+      "recording_identity": null
+    }
+  ]
+}

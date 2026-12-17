@@ -1,0 +1,300 @@
+{
+  "schema_version": 1,
+  "course_id": "en",
+  "lesson_id": "EN-PREA1-014",
+  "content_version": 1,
+  "assessment_version": 1,
+  "pass_percent": 85,
+  "essential_percent": 85,
+  "items": [
+    {
+      "item_id": "A01",
+      "objective_id": "EN-PREA1-REVIEW-2",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "گوش کن: ۱ سلام، ۲ خداحافظی.",
+      "stimulus": "D14-A01",
+      "choices": [
+        "1",
+        "2"
+      ],
+      "answer": [
+        "2"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن ضبط پس از پاسخ: A: Goodbye! B: Goodbye!",
+      "error_codes": [
+        "phrase_recall",
+        "number_recall",
+        "response_selection"
+      ],
+      "role": "primary",
+      "media_ref": "audio/d14-a01.mp3"
+    },
+    {
+      "item_id": "A02",
+      "objective_id": "EN-PREA1-REVIEW-2",
+      "objective_version": 1,
+      "type": "open_speaking",
+      "instruction": "با صدای بلند پاسخ مناسب بده.",
+      "stimulus": "Meeting · A: Hello!",
+      "choices": [],
+      "answer": [],
+      "rubric": [
+        "Responds to greeting or farewell appropriately.",
+        "Speech is intelligible; accent imitation not required."
+      ],
+      "weight": 1,
+      "feedback": "نمونهٔ پاسخ (بدون نمرهٔ خودکار): Hi! / Hello!",
+      "error_codes": [
+        "phrase_recall",
+        "number_recall",
+        "response_selection"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A03",
+      "objective_id": "EN-PREA1-REVIEW-2",
+      "objective_version": 1,
+      "type": "open_speaking",
+      "instruction": "با نام روی کارت خودت را معرفی کن.",
+      "stimulus": "Name card · Eva",
+      "choices": [],
+      "answer": [],
+      "rubric": [
+        "Uses My name is followed by the indicated fictional name.",
+        "Speech is intelligible."
+      ],
+      "weight": 1,
+      "feedback": "نمونهٔ پاسخ (بدون نمرهٔ خودکار): My name is Eva.",
+      "error_codes": [
+        "phrase_recall",
+        "number_recall",
+        "response_selection"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A04",
+      "objective_id": "EN-PREA1-REVIEW-2",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "گوش کن و عدد را انتخاب کن.",
+      "stimulus": "D14-A04",
+      "choices": [
+        "7",
+        "4",
+        "0"
+      ],
+      "answer": [
+        "4"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن ضبط پس از پاسخ: four",
+      "error_codes": [
+        "phrase_recall",
+        "number_recall",
+        "response_selection"
+      ],
+      "role": "primary",
+      "media_ref": "audio/d14-a04.mp3"
+    },
+    {
+      "item_id": "A05",
+      "objective_id": "EN-PREA1-REVIEW-2",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "گوش کن و عدد را انتخاب کن.",
+      "stimulus": "D14-A05",
+      "choices": [
+        "1",
+        "9",
+        "5"
+      ],
+      "answer": [
+        "9"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن ضبط پس از پاسخ: nine",
+      "error_codes": [
+        "phrase_recall",
+        "number_recall",
+        "response_selection"
+      ],
+      "role": "primary",
+      "media_ref": "audio/d14-a05.mp3"
+    },
+    {
+      "item_id": "A06",
+      "objective_id": "EN-PREA1-GREETING-L",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "گوش کن: ۱ سلام، ۲ خداحافظی.",
+      "stimulus": "D14-A06",
+      "choices": [
+        "1",
+        "2"
+      ],
+      "answer": [
+        "1"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن ضبط پس از پاسخ: A: Hi! B: Hello!",
+      "error_codes": [
+        "meaning_recall",
+        "sound_confusion"
+      ],
+      "role": "review",
+      "media_ref": "audio/d14-a06.mp3"
+    },
+    {
+      "item_id": "A07",
+      "objective_id": "EN-PREA1-GREETING-SI",
+      "objective_version": 1,
+      "type": "open_speaking",
+      "instruction": "با صدای بلند پاسخ مناسب بده.",
+      "stimulus": "Leaving · A: Goodbye!",
+      "choices": [],
+      "answer": [],
+      "rubric": [
+        "Responds to greeting or farewell appropriately.",
+        "Speech is intelligible; accent imitation not required."
+      ],
+      "weight": 1,
+      "feedback": "نمونهٔ پاسخ (بدون نمرهٔ خودکار): Goodbye!",
+      "error_codes": [
+        "response_selection",
+        "pronunciation_intelligibility"
+      ],
+      "role": "review",
+      "media_ref": null
+    },
+    {
+      "item_id": "A08",
+      "objective_id": "EN-PREA1-NAME-L",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "گوش کن و نام را انتخاب کن.",
+      "stimulus": "D14-A08",
+      "choices": [
+        "Mia",
+        "Ada",
+        "Ben"
+      ],
+      "answer": [
+        "Mia"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن ضبط پس از پاسخ: A: What's your name? B: My name is Mia.",
+      "error_codes": [
+        "meaning_recall",
+        "detail_recognition"
+      ],
+      "role": "review",
+      "media_ref": "audio/d14-a08.mp3"
+    },
+    {
+      "item_id": "A09",
+      "objective_id": "EN-PREA1-NAME-SP",
+      "objective_version": 1,
+      "type": "open_speaking",
+      "instruction": "با نام روی کارت خودت را معرفی کن.",
+      "stimulus": "Name card · Sam",
+      "choices": [],
+      "answer": [],
+      "rubric": [
+        "Uses My name is followed by the indicated fictional name.",
+        "Speech is intelligible."
+      ],
+      "weight": 1,
+      "feedback": "نمونهٔ پاسخ (بدون نمرهٔ خودکار): My name is Sam.",
+      "error_codes": [
+        "phrase_recall",
+        "pronunciation_intelligibility"
+      ],
+      "role": "review",
+      "media_ref": null
+    },
+    {
+      "item_id": "A10",
+      "objective_id": "EN-PREA1-NAME-SPELL",
+      "objective_version": 1,
+      "type": "open_speaking",
+      "instruction": "نام را با گفتن نام هر حرف هجی کن.",
+      "stimulus": "Name card · Pepe",
+      "choices": [],
+      "answer": [],
+      "rubric": [
+        "Says each taught letter name in the correct order, including repeats.",
+        "Speech is intelligible."
+      ],
+      "weight": 1,
+      "feedback": "نمونهٔ پاسخ (بدون نمرهٔ خودکار): P — E — P — E",
+      "error_codes": [
+        "letter_order",
+        "letter_name_match",
+        "pronunciation_intelligibility"
+      ],
+      "role": "review",
+      "media_ref": null
+    },
+    {
+      "item_id": "A11",
+      "objective_id": "EN-PREA1-NUMBERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "گوش کن و عدد را انتخاب کن.",
+      "stimulus": "D14-A11",
+      "choices": [
+        "4",
+        "1",
+        "8"
+      ],
+      "answer": [
+        "1"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن ضبط پس از پاسخ: one",
+      "error_codes": [
+        "number_recall",
+        "sound_confusion"
+      ],
+      "role": "review",
+      "media_ref": "audio/d14-a11.mp3"
+    },
+    {
+      "item_id": "A12",
+      "objective_id": "EN-PREA1-NUMBERS-2",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "گوش کن و عدد را انتخاب کن.",
+      "stimulus": "D14-A12",
+      "choices": [
+        "2",
+        "10",
+        "6"
+      ],
+      "answer": [
+        "10"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن ضبط پس از پاسخ: ten",
+      "error_codes": [
+        "number_recall",
+        "sound_confusion"
+      ],
+      "role": "review",
+      "media_ref": "audio/d14-a12.mp3"
+    }
+  ]
+}

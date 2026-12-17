@@ -1,0 +1,294 @@
+{
+  "schema_version": 1,
+  "course_id": "en",
+  "lesson_id": "EN-PREA1-015",
+  "content_version": 1,
+  "assessment_version": 1,
+  "pass_percent": 85,
+  "essential_percent": 85,
+  "items": [
+    {
+      "item_id": "A01",
+      "objective_id": "EN-PREA1-LABELS",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "معنی تابلو را انتخاب کن: ۱ سرویس بهداشتی، ۲ خروج، ۳ توقف، ۴ باز است.",
+      "stimulus": "[ EXIT ] →",
+      "choices": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": [
+        "2"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "پاسخ درست: EXIT → 2",
+      "error_codes": [
+        "meaning_recall",
+        "letter_confusion"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A02",
+      "objective_id": "EN-PREA1-LABELS",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "معنی تابلو را انتخاب کن: ۱ سرویس بهداشتی، ۲ خروج، ۳ توقف، ۴ باز است.",
+      "stimulus": "○ stop ○",
+      "choices": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": [
+        "3"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "پاسخ درست: stop → 3",
+      "error_codes": [
+        "meaning_recall",
+        "letter_confusion"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A03",
+      "objective_id": "EN-PREA1-LABELS",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "معنی تابلو را انتخاب کن: ۱ سرویس بهداشتی، ۲ خروج، ۳ توقف، ۴ باز است.",
+      "stimulus": "← WC",
+      "choices": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": [
+        "1"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "پاسخ درست: WC → 1",
+      "error_codes": [
+        "meaning_recall",
+        "letter_confusion"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A04",
+      "objective_id": "EN-PREA1-LABELS",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "معنی تابلو را انتخاب کن: ۱ سرویس بهداشتی، ۲ خروج، ۳ توقف، ۴ باز است.",
+      "stimulus": "[ open ]",
+      "choices": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": [
+        "4"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "پاسخ درست: open → 4",
+      "error_codes": [
+        "meaning_recall",
+        "letter_confusion"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A05",
+      "objective_id": "EN-PREA1-LABELS",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "معنی تابلو را انتخاب کن: ۱ سرویس بهداشتی، ۲ خروج، ۳ توقف، ۴ باز است.",
+      "stimulus": "• exit •",
+      "choices": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": [
+        "2"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "پاسخ درست: exit → 2",
+      "error_codes": [
+        "meaning_recall",
+        "letter_confusion"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A06",
+      "objective_id": "EN-PREA1-LABELS",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "معنی تابلو را انتخاب کن: ۱ سرویس بهداشتی، ۲ خروج، ۳ توقف، ۴ باز است.",
+      "stimulus": "— STOP —",
+      "choices": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": [
+        "3"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "پاسخ درست: STOP → 3",
+      "error_codes": [
+        "meaning_recall",
+        "letter_confusion"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A07",
+      "objective_id": "EN-PREA1-LABELS",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "معنی تابلو را انتخاب کن: ۱ سرویس بهداشتی، ۲ خروج، ۳ توقف، ۴ باز است.",
+      "stimulus": "┌ OPEN ┐",
+      "choices": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": [
+        "4"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "پاسخ درست: OPEN → 4",
+      "error_codes": [
+        "meaning_recall",
+        "letter_confusion"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A08",
+      "objective_id": "EN-PREA1-LABELS",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "معنی تابلو را انتخاب کن: ۱ سرویس بهداشتی، ۲ خروج، ۳ توقف، ۴ باز است.",
+      "stimulus": "[WC]",
+      "choices": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": [
+        "1"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "پاسخ درست: WC → 1",
+      "error_codes": [
+        "meaning_recall",
+        "letter_confusion"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A09",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل بزرگ حرف وسط را انتخاب کن.",
+      "stimulus": "q b Z",
+      "choices": [
+        "D",
+        "B",
+        "C"
+      ],
+      "answer": [
+        "B"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "پاسخ درست: B",
+      "error_codes": [
+        "letter_case",
+        "letter_confusion"
+      ],
+      "role": "review",
+      "media_ref": null
+    },
+    {
+      "item_id": "A10",
+      "objective_id": "EN-PREA1-LETTERS-3",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل کوچک حرف وسط را انتخاب کن.",
+      "stimulus": "a P G",
+      "choices": [
+        "q",
+        "p",
+        "o"
+      ],
+      "answer": [
+        "p"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "پاسخ درست: p",
+      "error_codes": [
+        "letter_case",
+        "letter_confusion"
+      ],
+      "role": "review",
+      "media_ref": null
+    },
+    {
+      "item_id": "A11",
+      "objective_id": "EN-PREA1-LETTERS-4",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل بزرگ حرف وسط را انتخاب کن.",
+      "stimulus": "f w K",
+      "choices": [
+        "V",
+        "W",
+        "X"
+      ],
+      "answer": [
+        "W"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "پاسخ درست: W",
+      "error_codes": [
+        "letter_case",
+        "letter_confusion"
+      ],
+      "role": "review",
+      "media_ref": null
+    }
+  ]
+}

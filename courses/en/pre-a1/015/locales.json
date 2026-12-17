@@ -1,0 +1,306 @@
+{
+  "schema_version": 1,
+  "lesson_id": "EN-PREA1-015",
+  "locales": {
+    "en": {
+      "sections": {
+        "0": "Today read four short public signs. You do not need to make long sentences; connect the written sign to its meaning.",
+        "2": "WC on a sign means toilet; EXIT means a way out. An arrow beside EXIT shows direction without changing the word's meaning.",
+        "4": "STOP means stop; OPEN on a shop door means it is open. Learn only these sign meanings today.",
+        "6": "Uppercase and lowercase can change appearance, not meaning. Do not confuse OPEN with EXIT: one indicates an open place, the other a way out.",
+        "7": "Recall each sign's meaning without the table, then identify its letters left to right. Practise these four words on real signs when you see them."
+      },
+      "items": {
+        "P01": {
+          "instruction": "Choose the sign's meaning: 1 toilet, 2 exit, 3 stop, 4 open.",
+          "feedback": "Correct answer: WC → 1"
+        },
+        "P02": {
+          "instruction": "Choose the sign's meaning: 1 toilet, 2 exit, 3 stop, 4 open.",
+          "feedback": "Correct answer: EXIT → 2"
+        },
+        "P03": {
+          "instruction": "Choose the sign's meaning: 1 toilet, 2 exit, 3 stop, 4 open.",
+          "feedback": "Correct answer: stop → 3"
+        },
+        "P04": {
+          "instruction": "Choose the sign's meaning: 1 toilet, 2 exit, 3 stop, 4 open.",
+          "feedback": "Correct answer: OPEN → 4"
+        },
+        "P05": {
+          "instruction": "Choose the lowercase form of the middle letter.",
+          "feedback": "Correct answer: c"
+        },
+        "A01": {
+          "instruction": "Choose the sign's meaning: 1 toilet, 2 exit, 3 stop, 4 open.",
+          "feedback": "Correct answer: EXIT → 2"
+        },
+        "A02": {
+          "instruction": "Choose the sign's meaning: 1 toilet, 2 exit, 3 stop, 4 open.",
+          "feedback": "Correct answer: stop → 3"
+        },
+        "A03": {
+          "instruction": "Choose the sign's meaning: 1 toilet, 2 exit, 3 stop, 4 open.",
+          "feedback": "Correct answer: WC → 1"
+        },
+        "A04": {
+          "instruction": "Choose the sign's meaning: 1 toilet, 2 exit, 3 stop, 4 open.",
+          "feedback": "Correct answer: open → 4"
+        },
+        "A05": {
+          "instruction": "Choose the sign's meaning: 1 toilet, 2 exit, 3 stop, 4 open.",
+          "feedback": "Correct answer: exit → 2"
+        },
+        "A06": {
+          "instruction": "Choose the sign's meaning: 1 toilet, 2 exit, 3 stop, 4 open.",
+          "feedback": "Correct answer: STOP → 3"
+        },
+        "A07": {
+          "instruction": "Choose the sign's meaning: 1 toilet, 2 exit, 3 stop, 4 open.",
+          "feedback": "Correct answer: OPEN → 4"
+        },
+        "A08": {
+          "instruction": "Choose the sign's meaning: 1 toilet, 2 exit, 3 stop, 4 open.",
+          "feedback": "Correct answer: WC → 1"
+        },
+        "A09": {
+          "instruction": "Choose the uppercase form of the middle letter.",
+          "feedback": "Correct answer: B"
+        },
+        "A10": {
+          "instruction": "Choose the lowercase form of the middle letter.",
+          "feedback": "Correct answer: p"
+        },
+        "A11": {
+          "instruction": "Choose the uppercase form of the middle letter.",
+          "feedback": "Correct answer: W"
+        }
+      }
+    },
+    "tr": {
+      "sections": {
+        "0": "Bugün dört kısa kamusal levhayı oku. Uzun cümle kurmana gerek yok; yazılı levhayı anlamıyla eşleştir.",
+        "2": "Levhada WC tuvalet, EXIT çıkış demektir. EXIT yanındaki ok yönü gösterir, sözcüğün anlamını değiştirmez.",
+        "4": "STOP dur demektir; mağaza kapısındaki OPEN açık demektir. Bugün yalnızca bu levha anlamlarını öğren.",
+        "6": "Büyük ve küçük harfler görünümü değiştirir, anlamı değil. OPEN ile EXIT'i karıştırma: biri açık olmayı, diğeri çıkışı gösterir.",
+        "7": "Tabloya bakmadan her levhanın anlamını hatırla, sonra harflerini soldan sağa bul. Gerçek levhalarda da bu dört sözcüğü çalış."
+      },
+      "items": {
+        "P01": {
+          "instruction": "Levhanın anlamını seç: 1 tuvalet, 2 çıkış, 3 dur, 4 açık.",
+          "feedback": "Doğru yanıt: WC → 1"
+        },
+        "P02": {
+          "instruction": "Levhanın anlamını seç: 1 tuvalet, 2 çıkış, 3 dur, 4 açık.",
+          "feedback": "Doğru yanıt: EXIT → 2"
+        },
+        "P03": {
+          "instruction": "Levhanın anlamını seç: 1 tuvalet, 2 çıkış, 3 dur, 4 açık.",
+          "feedback": "Doğru yanıt: stop → 3"
+        },
+        "P04": {
+          "instruction": "Levhanın anlamını seç: 1 tuvalet, 2 çıkış, 3 dur, 4 açık.",
+          "feedback": "Doğru yanıt: OPEN → 4"
+        },
+        "P05": {
+          "instruction": "Ortadaki harfin küçük biçimini seç.",
+          "feedback": "Doğru yanıt: c"
+        },
+        "A01": {
+          "instruction": "Levhanın anlamını seç: 1 tuvalet, 2 çıkış, 3 dur, 4 açık.",
+          "feedback": "Doğru yanıt: EXIT → 2"
+        },
+        "A02": {
+          "instruction": "Levhanın anlamını seç: 1 tuvalet, 2 çıkış, 3 dur, 4 açık.",
+          "feedback": "Doğru yanıt: stop → 3"
+        },
+        "A03": {
+          "instruction": "Levhanın anlamını seç: 1 tuvalet, 2 çıkış, 3 dur, 4 açık.",
+          "feedback": "Doğru yanıt: WC → 1"
+        },
+        "A04": {
+          "instruction": "Levhanın anlamını seç: 1 tuvalet, 2 çıkış, 3 dur, 4 açık.",
+          "feedback": "Doğru yanıt: open → 4"
+        },
+        "A05": {
+          "instruction": "Levhanın anlamını seç: 1 tuvalet, 2 çıkış, 3 dur, 4 açık.",
+          "feedback": "Doğru yanıt: exit → 2"
+        },
+        "A06": {
+          "instruction": "Levhanın anlamını seç: 1 tuvalet, 2 çıkış, 3 dur, 4 açık.",
+          "feedback": "Doğru yanıt: STOP → 3"
+        },
+        "A07": {
+          "instruction": "Levhanın anlamını seç: 1 tuvalet, 2 çıkış, 3 dur, 4 açık.",
+          "feedback": "Doğru yanıt: OPEN → 4"
+        },
+        "A08": {
+          "instruction": "Levhanın anlamını seç: 1 tuvalet, 2 çıkış, 3 dur, 4 açık.",
+          "feedback": "Doğru yanıt: WC → 1"
+        },
+        "A09": {
+          "instruction": "Ortadaki harfin büyük biçimini seç.",
+          "feedback": "Doğru yanıt: B"
+        },
+        "A10": {
+          "instruction": "Ortadaki harfin küçük biçimini seç.",
+          "feedback": "Doğru yanıt: p"
+        },
+        "A11": {
+          "instruction": "Ortadaki harfin büyük biçimini seç.",
+          "feedback": "Doğru yanıt: W"
+        }
+      }
+    },
+    "ru": {
+      "sections": {
+        "0": "Сегодня прочитай четыре короткие общественные надписи. Длинные предложения не нужны: сопоставь надпись со значением.",
+        "2": "WC на табличке означает туалет, EXIT — выход. Стрелка рядом с EXIT указывает направление, не меняя значение слова.",
+        "4": "STOP означает остановиться; OPEN на двери магазина означает, что он открыт. Сегодня учи только эти значения.",
+        "6": "Регистр меняет внешний вид, но не значение. Не путай OPEN и EXIT: одно означает открытое место, другое — выход.",
+        "7": "Вспомни значение каждой надписи без таблицы, затем найди её буквы слева направо. Тренируй эти четыре слова на настоящих табличках."
+      },
+      "items": {
+        "P01": {
+          "instruction": "Выбери значение: 1 туалет, 2 выход, 3 остановись, 4 открыто.",
+          "feedback": "Правильный ответ: WC → 1"
+        },
+        "P02": {
+          "instruction": "Выбери значение: 1 туалет, 2 выход, 3 остановись, 4 открыто.",
+          "feedback": "Правильный ответ: EXIT → 2"
+        },
+        "P03": {
+          "instruction": "Выбери значение: 1 туалет, 2 выход, 3 остановись, 4 открыто.",
+          "feedback": "Правильный ответ: stop → 3"
+        },
+        "P04": {
+          "instruction": "Выбери значение: 1 туалет, 2 выход, 3 остановись, 4 открыто.",
+          "feedback": "Правильный ответ: OPEN → 4"
+        },
+        "P05": {
+          "instruction": "Выбери строчную форму средней буквы.",
+          "feedback": "Правильный ответ: c"
+        },
+        "A01": {
+          "instruction": "Выбери значение: 1 туалет, 2 выход, 3 остановись, 4 открыто.",
+          "feedback": "Правильный ответ: EXIT → 2"
+        },
+        "A02": {
+          "instruction": "Выбери значение: 1 туалет, 2 выход, 3 остановись, 4 открыто.",
+          "feedback": "Правильный ответ: stop → 3"
+        },
+        "A03": {
+          "instruction": "Выбери значение: 1 туалет, 2 выход, 3 остановись, 4 открыто.",
+          "feedback": "Правильный ответ: WC → 1"
+        },
+        "A04": {
+          "instruction": "Выбери значение: 1 туалет, 2 выход, 3 остановись, 4 открыто.",
+          "feedback": "Правильный ответ: open → 4"
+        },
+        "A05": {
+          "instruction": "Выбери значение: 1 туалет, 2 выход, 3 остановись, 4 открыто.",
+          "feedback": "Правильный ответ: exit → 2"
+        },
+        "A06": {
+          "instruction": "Выбери значение: 1 туалет, 2 выход, 3 остановись, 4 открыто.",
+          "feedback": "Правильный ответ: STOP → 3"
+        },
+        "A07": {
+          "instruction": "Выбери значение: 1 туалет, 2 выход, 3 остановись, 4 открыто.",
+          "feedback": "Правильный ответ: OPEN → 4"
+        },
+        "A08": {
+          "instruction": "Выбери значение: 1 туалет, 2 выход, 3 остановись, 4 открыто.",
+          "feedback": "Правильный ответ: WC → 1"
+        },
+        "A09": {
+          "instruction": "Выбери заглавную форму средней буквы.",
+          "feedback": "Правильный ответ: B"
+        },
+        "A10": {
+          "instruction": "Выбери строчную форму средней буквы.",
+          "feedback": "Правильный ответ: p"
+        },
+        "A11": {
+          "instruction": "Выбери заглавную форму средней буквы.",
+          "feedback": "Правильный ответ: W"
+        }
+      }
+    },
+    "zh-Hans": {
+      "sections": {
+        "0": "今天学习四种简短的公共标志。不必造长句，只需把标志文字与含义对应。",
+        "2": "标志上的 WC 表示洗手间，EXIT 表示出口。EXIT 旁的箭头指示方向，不改变单词含义。",
+        "4": "STOP 表示停止；商店门上的 OPEN 表示营业中。今天只学习这些标志的含义。",
+        "6": "大小写会改变外观，但不改变含义。不要混淆 OPEN 和 EXIT：一个表示开放，另一个表示出口。",
+        "7": "不看表格回忆每个标志的含义，再从左到右识别字母。看到真实标志时也练习这四个词。"
+      },
+      "items": {
+        "P01": {
+          "instruction": "选择标志的含义：1 洗手间，2 出口，3 停止，4 营业中。",
+          "feedback": "正确答案：WC → 1"
+        },
+        "P02": {
+          "instruction": "选择标志的含义：1 洗手间，2 出口，3 停止，4 营业中。",
+          "feedback": "正确答案：EXIT → 2"
+        },
+        "P03": {
+          "instruction": "选择标志的含义：1 洗手间，2 出口，3 停止，4 营业中。",
+          "feedback": "正确答案：stop → 3"
+        },
+        "P04": {
+          "instruction": "选择标志的含义：1 洗手间，2 出口，3 停止，4 营业中。",
+          "feedback": "正确答案：OPEN → 4"
+        },
+        "P05": {
+          "instruction": "选择中间字母的小写形式。",
+          "feedback": "正确答案：c"
+        },
+        "A01": {
+          "instruction": "选择标志的含义：1 洗手间，2 出口，3 停止，4 营业中。",
+          "feedback": "正确答案：EXIT → 2"
+        },
+        "A02": {
+          "instruction": "选择标志的含义：1 洗手间，2 出口，3 停止，4 营业中。",
+          "feedback": "正确答案：stop → 3"
+        },
+        "A03": {
+          "instruction": "选择标志的含义：1 洗手间，2 出口，3 停止，4 营业中。",
+          "feedback": "正确答案：WC → 1"
+        },
+        "A04": {
+          "instruction": "选择标志的含义：1 洗手间，2 出口，3 停止，4 营业中。",
+          "feedback": "正确答案：open → 4"
+        },
+        "A05": {
+          "instruction": "选择标志的含义：1 洗手间，2 出口，3 停止，4 营业中。",
+          "feedback": "正确答案：exit → 2"
+        },
+        "A06": {
+          "instruction": "选择标志的含义：1 洗手间，2 出口，3 停止，4 营业中。",
+          "feedback": "正确答案：STOP → 3"
+        },
+        "A07": {
+          "instruction": "选择标志的含义：1 洗手间，2 出口，3 停止，4 营业中。",
+          "feedback": "正确答案：OPEN → 4"
+        },
+        "A08": {
+          "instruction": "选择标志的含义：1 洗手间，2 出口，3 停止，4 营业中。",
+          "feedback": "正确答案：WC → 1"
+        },
+        "A09": {
+          "instruction": "选择中间字母的大写形式。",
+          "feedback": "正确答案：B"
+        },
+        "A10": {
+          "instruction": "选择中间字母的小写形式。",
+          "feedback": "正确答案：p"
+        },
+        "A11": {
+          "instruction": "选择中间字母的大写形式。",
+          "feedback": "正确答案：W"
+        }
+      }
+    }
+  }
+}
