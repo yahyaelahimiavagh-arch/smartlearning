@@ -1,0 +1,7 @@
+# P11 — browser verification and pre-release answer-position correction
+
+Pinned predecessor d796ffc6c61499e1453d4b2afb3f5d6022c2f2ea: actual GitHub Actions run 50068305396 / job 154356788388 succeeded. Logs: P11_BROWSER_OK fixture checks=438 lessons=7 locales=5 audio=58; BROWSER_E2E_OK fixture checks=16; security, rollback and build/auditor regression passed. These are isolated browser tests, not a production or independent educational review.
+
+Manager inspection found all six two-choice assessment items in Day 07 had answer position 0. Corrected only choice ordering of A08, A21 and A24, yielding 3/3 across positions. No answer, audio, objective, item identity, scoring rule, or published Day 01 bank changed. Day 07 has never been released; this is a pre-release correction. Regenerated bundle, manifest and index; checked original bundle and manifest SHA-256 against existing artifacts before replacement. Final CI must be run on the new head.
+
+Independent review remains required by P11 registry. Explicit open quality questions: recordings use isolated spoken greeting words, not multi-turn exchanges; reviewer must assess whether these meet the approved narrow receptive objective and recommend any bounded correction. Synthetic audio decoding/phonemes do not prove human intelligibility. Review exact pinned content, five locale overlays, position bias and weekly coverage; no claim of independent approval. Production deployment and live checks remain outstanding.
