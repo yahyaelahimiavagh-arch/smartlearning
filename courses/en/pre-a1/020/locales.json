@@ -1,0 +1,558 @@
+{
+  "schema_version": 1,
+  "lesson_id": "EN-PREA1-020",
+  "locales": {
+    "en": {
+      "sections": {
+        "0": "This lesson reviews the full Pre-A1 content: letters, spoken letter names, greetings, names, numbers, signs, countries and forms across separate skills. This page alone does not certify a level.",
+        "2": "For listening answer from the recording; for speaking actually say your response aloud; for reading use the sign or form label; for writing complete both fields.",
+        "4": "A text answer cannot replace listening or speaking. Copying from a card differs from independent recall. If a skill is unavailable, leave its result pending.",
+        "5": "Practise independently first. Valid exit assessment, human recordings, open-skill evaluation, delayed retrieval and the separate diagnostic bank are verified in the next stage. No level-completion claim yet."
+      },
+      "items": {
+        "P01": {
+          "instruction": "Choose the uppercase form of the middle letter.",
+          "feedback": "Correct answer: D"
+        },
+        "P02": {
+          "instruction": "Listen: 1 greeting, 2 farewell.",
+          "feedback": "Transcript after answering: A: Hello! B: Hi!"
+        },
+        "P03": {
+          "instruction": "Introduce yourself using the name on the card.",
+          "feedback": "Model response; no automatic score: My name is Ada."
+        },
+        "P04": {
+          "instruction": "Listen and choose the number.",
+          "feedback": "Transcript after answering: three"
+        },
+        "P05": {
+          "instruction": "Sign meaning: 1 toilet, 2 exit, 3 stop, 4 open.",
+          "feedback": "Correct answer: 4"
+        },
+        "P06": {
+          "instruction": "Listen and choose the country.",
+          "feedback": "Transcript after answering: A: Where are you from? B: I'm from Japan."
+        },
+        "P07": {
+          "instruction": "Fill both fields on paper or in a text response using the fictional card.",
+          "feedback": "Model response; no automatic score: Name: Leo\nCountry: Italy"
+        },
+        "A01": {
+          "instruction": "Choose the lowercase form of the middle letter.",
+          "feedback": "Correct answer: e"
+        },
+        "A02": {
+          "instruction": "Listen and choose the uppercase letter.",
+          "feedback": "Transcript after answering: O"
+        },
+        "A03": {
+          "instruction": "Say an appropriate reply aloud.",
+          "feedback": "Model response; no automatic score: Hi! / Hello!"
+        },
+        "A04": {
+          "instruction": "Listen and choose the name.",
+          "feedback": "Transcript after answering: A: What's your name? B: My name is Mia."
+        },
+        "A05": {
+          "instruction": "Listen and choose the number.",
+          "feedback": "Transcript after answering: eight"
+        },
+        "A06": {
+          "instruction": "Sign meaning: 1 toilet, 2 exit, 3 stop, 4 open.",
+          "feedback": "Correct answer: 2"
+        },
+        "A07": {
+          "instruction": "Say your origin aloud using the country on the card.",
+          "feedback": "Model response; no automatic score: I'm from Canada."
+        },
+        "A08": {
+          "instruction": "Fill both fields on paper or in a text response using the fictional card.",
+          "feedback": "Model response; no automatic score: Name: Ben\nCountry: Japan"
+        },
+        "A09": {
+          "instruction": "Choose the uppercase form of the middle letter.",
+          "feedback": "Correct answer: G"
+        },
+        "A10": {
+          "instruction": "Choose the lowercase form of the middle letter.",
+          "feedback": "Correct answer: k"
+        },
+        "A11": {
+          "instruction": "Choose the uppercase form of the middle letter.",
+          "feedback": "Correct answer: T"
+        },
+        "A12": {
+          "instruction": "Choose the lowercase form of the middle letter.",
+          "feedback": "Correct answer: w"
+        },
+        "A13": {
+          "instruction": "Listen and choose the uppercase letter.",
+          "feedback": "Transcript after answering: P"
+        },
+        "A14": {
+          "instruction": "Listen: 1 greeting, 2 farewell.",
+          "feedback": "Transcript after answering: A: Goodbye! B: Goodbye!"
+        },
+        "A15": {
+          "instruction": "Say an appropriate reply aloud.",
+          "feedback": "Model response; no automatic score: Goodbye!"
+        },
+        "A16": {
+          "instruction": "Listen and choose the name.",
+          "feedback": "Transcript after answering: A: What's your name? B: My name is Ben."
+        },
+        "A17": {
+          "instruction": "Introduce yourself using the name on the card.",
+          "feedback": "Model response; no automatic score: My name is Eva."
+        },
+        "A18": {
+          "instruction": "Spell the name by saying each letter name.",
+          "feedback": "Model response; no automatic score: B — I — B — I"
+        },
+        "A19": {
+          "instruction": "Listen and choose the number.",
+          "feedback": "Transcript after answering: zero"
+        },
+        "A20": {
+          "instruction": "Listen and choose the number.",
+          "feedback": "Transcript after answering: seven"
+        },
+        "A21": {
+          "instruction": "Sign meaning: 1 toilet, 2 exit, 3 stop, 4 open.",
+          "feedback": "Correct answer: 1"
+        },
+        "A22": {
+          "instruction": "Listen and choose the country.",
+          "feedback": "Transcript after answering: A: Where are you from? B: I'm from Italy."
+        },
+        "A23": {
+          "instruction": "Say your origin aloud using the country on the card.",
+          "feedback": "Model response; no automatic score: I'm from Japan."
+        },
+        "A24": {
+          "instruction": "Choose the number of the country field.",
+          "feedback": "Correct answer: 1"
+        },
+        "A25": {
+          "instruction": "Fill both fields on paper or in a text response using the fictional card.",
+          "feedback": "Model response; no automatic score: Name: Sam\nCountry: Canada"
+        }
+      }
+    },
+    "tr": {
+      "sections": {
+        "0": "Bu ders Pre-A1 içeriğini tamamıyla tekrar eder: harfler, sesli harf adları, selamlaşma, adlar, sayılar, levhalar, ülkeler ve formlar ayrı becerilerle ele alınır. Bu sayfa tek başına seviye onayı değildir.",
+        "2": "Dinlemede kayıttan yanıtla; konuşmada yanıtı gerçekten sesli söyle; okumada levha veya form etiketine bak; yazmada iki alanı doldur.",
+        "4": "Yazılı yanıt dinleme veya konuşmanın yerine geçmez. Karttan kopyalamak bağımsız hatırlamadan farklıdır. Bir beceri hazır değilse sonucu beklemede bırak.",
+        "5": "Önce yardımsız çalış. Geçerli çıkış sınavı, insan sesi kayıtları, açık beceri değerlendirmesi, gecikmeli hatırlama ve ayrı seviye belirleme bankası sonraki aşamada doğrulanır. Henüz seviye tamamlama iddiası yoktur."
+      },
+      "items": {
+        "P01": {
+          "instruction": "Ortadaki harfin büyük biçimini seç.",
+          "feedback": "Doğru yanıt: D"
+        },
+        "P02": {
+          "instruction": "Dinle: 1 selamlaşma, 2 vedalaşma.",
+          "feedback": "Yanıttan sonra kayıt metni: A: Hello! B: Hi!"
+        },
+        "P03": {
+          "instruction": "Karttaki adla kendini tanıt.",
+          "feedback": "Örnek yanıt; otomatik puan yok: My name is Ada."
+        },
+        "P04": {
+          "instruction": "Dinle ve sayıyı seç.",
+          "feedback": "Yanıttan sonra kayıt metni: three"
+        },
+        "P05": {
+          "instruction": "Levha anlamı: 1 tuvalet, 2 çıkış, 3 dur, 4 açık.",
+          "feedback": "Doğru yanıt: 4"
+        },
+        "P06": {
+          "instruction": "Dinle ve ülkeyi seç.",
+          "feedback": "Yanıttan sonra kayıt metni: A: Where are you from? B: I'm from Japan."
+        },
+        "P07": {
+          "instruction": "Kurgusal kartla iki alanı kâğıtta veya yazılı yanıtta doldur.",
+          "feedback": "Örnek yanıt; otomatik puan yok: Name: Leo\nCountry: Italy"
+        },
+        "A01": {
+          "instruction": "Ortadaki harfin küçük biçimini seç.",
+          "feedback": "Doğru yanıt: e"
+        },
+        "A02": {
+          "instruction": "Dinle ve büyük harfi seç.",
+          "feedback": "Yanıttan sonra kayıt metni: O"
+        },
+        "A03": {
+          "instruction": "Uygun yanıtı sesli söyle.",
+          "feedback": "Örnek yanıt; otomatik puan yok: Hi! / Hello!"
+        },
+        "A04": {
+          "instruction": "Dinle ve adı seç.",
+          "feedback": "Yanıttan sonra kayıt metni: A: What's your name? B: My name is Mia."
+        },
+        "A05": {
+          "instruction": "Dinle ve sayıyı seç.",
+          "feedback": "Yanıttan sonra kayıt metni: eight"
+        },
+        "A06": {
+          "instruction": "Levha anlamı: 1 tuvalet, 2 çıkış, 3 dur, 4 açık.",
+          "feedback": "Doğru yanıt: 2"
+        },
+        "A07": {
+          "instruction": "Karttaki ülkeyle nereli olduğunu sesli söyle.",
+          "feedback": "Örnek yanıt; otomatik puan yok: I'm from Canada."
+        },
+        "A08": {
+          "instruction": "Kurgusal kartla iki alanı kâğıtta veya yazılı yanıtta doldur.",
+          "feedback": "Örnek yanıt; otomatik puan yok: Name: Ben\nCountry: Japan"
+        },
+        "A09": {
+          "instruction": "Ortadaki harfin büyük biçimini seç.",
+          "feedback": "Doğru yanıt: G"
+        },
+        "A10": {
+          "instruction": "Ortadaki harfin küçük biçimini seç.",
+          "feedback": "Doğru yanıt: k"
+        },
+        "A11": {
+          "instruction": "Ortadaki harfin büyük biçimini seç.",
+          "feedback": "Doğru yanıt: T"
+        },
+        "A12": {
+          "instruction": "Ortadaki harfin küçük biçimini seç.",
+          "feedback": "Doğru yanıt: w"
+        },
+        "A13": {
+          "instruction": "Dinle ve büyük harfi seç.",
+          "feedback": "Yanıttan sonra kayıt metni: P"
+        },
+        "A14": {
+          "instruction": "Dinle: 1 selamlaşma, 2 vedalaşma.",
+          "feedback": "Yanıttan sonra kayıt metni: A: Goodbye! B: Goodbye!"
+        },
+        "A15": {
+          "instruction": "Uygun yanıtı sesli söyle.",
+          "feedback": "Örnek yanıt; otomatik puan yok: Goodbye!"
+        },
+        "A16": {
+          "instruction": "Dinle ve adı seç.",
+          "feedback": "Yanıttan sonra kayıt metni: A: What's your name? B: My name is Ben."
+        },
+        "A17": {
+          "instruction": "Karttaki adla kendini tanıt.",
+          "feedback": "Örnek yanıt; otomatik puan yok: My name is Eva."
+        },
+        "A18": {
+          "instruction": "Her harfin adını söyleyerek adı hecele.",
+          "feedback": "Örnek yanıt; otomatik puan yok: B — I — B — I"
+        },
+        "A19": {
+          "instruction": "Dinle ve sayıyı seç.",
+          "feedback": "Yanıttan sonra kayıt metni: zero"
+        },
+        "A20": {
+          "instruction": "Dinle ve sayıyı seç.",
+          "feedback": "Yanıttan sonra kayıt metni: seven"
+        },
+        "A21": {
+          "instruction": "Levha anlamı: 1 tuvalet, 2 çıkış, 3 dur, 4 açık.",
+          "feedback": "Doğru yanıt: 1"
+        },
+        "A22": {
+          "instruction": "Dinle ve ülkeyi seç.",
+          "feedback": "Yanıttan sonra kayıt metni: A: Where are you from? B: I'm from Italy."
+        },
+        "A23": {
+          "instruction": "Karttaki ülkeyle nereli olduğunu sesli söyle.",
+          "feedback": "Örnek yanıt; otomatik puan yok: I'm from Japan."
+        },
+        "A24": {
+          "instruction": "Ülke alanının numarasını seç.",
+          "feedback": "Doğru yanıt: 1"
+        },
+        "A25": {
+          "instruction": "Kurgusal kartla iki alanı kâğıtta veya yazılı yanıtta doldur.",
+          "feedback": "Örnek yanıt; otomatik puan yok: Name: Sam\nCountry: Canada"
+        }
+      }
+    },
+    "ru": {
+      "sections": {
+        "0": "Это итоговое повторение Pre-A1: буквы, их названия на слух, приветствия, имена, числа, надписи, страны и формы по отдельным навыкам. Одна эта страница не подтверждает уровень.",
+        "2": "При аудировании отвечай по записи; при говорении произноси ответ вслух; при чтении смотри на надпись или заголовок поля; при письме заполняй оба поля.",
+        "4": "Текстовый ответ не заменяет аудирование или говорение. Списывание отличается от самостоятельного воспроизведения. Если навык недоступен, оставь результат ожидающим.",
+        "5": "Сначала практикуйся самостоятельно. Надёжный итоговый тест, записи человеческого голоса, оценка открытых навыков, отсроченное воспроизведение и отдельный диагностический банк проверяются на следующем этапе. Уровень пока не подтверждён."
+      },
+      "items": {
+        "P01": {
+          "instruction": "Выбери заглавную форму средней буквы.",
+          "feedback": "Правильный ответ: D"
+        },
+        "P02": {
+          "instruction": "Послушай: 1 приветствие, 2 прощание.",
+          "feedback": "Текст записи после ответа: A: Hello! B: Hi!"
+        },
+        "P03": {
+          "instruction": "Представься, используя имя на карточке.",
+          "feedback": "Пример ответа; без автоматической оценки: My name is Ada."
+        },
+        "P04": {
+          "instruction": "Прослушай и выбери число.",
+          "feedback": "Текст записи после ответа: three"
+        },
+        "P05": {
+          "instruction": "Значение: 1 туалет, 2 выход, 3 остановись, 4 открыто.",
+          "feedback": "Правильный ответ: 4"
+        },
+        "P06": {
+          "instruction": "Прослушай и выбери страну.",
+          "feedback": "Текст записи после ответа: A: Where are you from? B: I'm from Japan."
+        },
+        "P07": {
+          "instruction": "Заполни оба поля по вымышленной карточке на бумаге или письменно.",
+          "feedback": "Пример ответа; без автоматической оценки: Name: Leo\nCountry: Italy"
+        },
+        "A01": {
+          "instruction": "Выбери строчную форму средней буквы.",
+          "feedback": "Правильный ответ: e"
+        },
+        "A02": {
+          "instruction": "Прослушай и выбери заглавную букву.",
+          "feedback": "Текст записи после ответа: O"
+        },
+        "A03": {
+          "instruction": "Произнеси подходящий ответ вслух.",
+          "feedback": "Пример ответа; без автоматической оценки: Hi! / Hello!"
+        },
+        "A04": {
+          "instruction": "Послушай и выбери имя.",
+          "feedback": "Текст записи после ответа: A: What's your name? B: My name is Mia."
+        },
+        "A05": {
+          "instruction": "Прослушай и выбери число.",
+          "feedback": "Текст записи после ответа: eight"
+        },
+        "A06": {
+          "instruction": "Значение: 1 туалет, 2 выход, 3 остановись, 4 открыто.",
+          "feedback": "Правильный ответ: 2"
+        },
+        "A07": {
+          "instruction": "Скажи вслух, откуда ты, используя страну на карточке.",
+          "feedback": "Пример ответа; без автоматической оценки: I'm from Canada."
+        },
+        "A08": {
+          "instruction": "Заполни оба поля по вымышленной карточке на бумаге или письменно.",
+          "feedback": "Пример ответа; без автоматической оценки: Name: Ben\nCountry: Japan"
+        },
+        "A09": {
+          "instruction": "Выбери заглавную форму средней буквы.",
+          "feedback": "Правильный ответ: G"
+        },
+        "A10": {
+          "instruction": "Выбери строчную форму средней буквы.",
+          "feedback": "Правильный ответ: k"
+        },
+        "A11": {
+          "instruction": "Выбери заглавную форму средней буквы.",
+          "feedback": "Правильный ответ: T"
+        },
+        "A12": {
+          "instruction": "Выбери строчную форму средней буквы.",
+          "feedback": "Правильный ответ: w"
+        },
+        "A13": {
+          "instruction": "Прослушай и выбери заглавную букву.",
+          "feedback": "Текст записи после ответа: P"
+        },
+        "A14": {
+          "instruction": "Послушай: 1 приветствие, 2 прощание.",
+          "feedback": "Текст записи после ответа: A: Goodbye! B: Goodbye!"
+        },
+        "A15": {
+          "instruction": "Произнеси подходящий ответ вслух.",
+          "feedback": "Пример ответа; без автоматической оценки: Goodbye!"
+        },
+        "A16": {
+          "instruction": "Послушай и выбери имя.",
+          "feedback": "Текст записи после ответа: A: What's your name? B: My name is Ben."
+        },
+        "A17": {
+          "instruction": "Представься, используя имя на карточке.",
+          "feedback": "Пример ответа; без автоматической оценки: My name is Eva."
+        },
+        "A18": {
+          "instruction": "Произнеси название каждой буквы имени.",
+          "feedback": "Пример ответа; без автоматической оценки: B — I — B — I"
+        },
+        "A19": {
+          "instruction": "Прослушай и выбери число.",
+          "feedback": "Текст записи после ответа: zero"
+        },
+        "A20": {
+          "instruction": "Прослушай и выбери число.",
+          "feedback": "Текст записи после ответа: seven"
+        },
+        "A21": {
+          "instruction": "Значение: 1 туалет, 2 выход, 3 остановись, 4 открыто.",
+          "feedback": "Правильный ответ: 1"
+        },
+        "A22": {
+          "instruction": "Прослушай и выбери страну.",
+          "feedback": "Текст записи после ответа: A: Where are you from? B: I'm from Italy."
+        },
+        "A23": {
+          "instruction": "Скажи вслух, откуда ты, используя страну на карточке.",
+          "feedback": "Пример ответа; без автоматической оценки: I'm from Japan."
+        },
+        "A24": {
+          "instruction": "Выбери номер поля страны.",
+          "feedback": "Правильный ответ: 1"
+        },
+        "A25": {
+          "instruction": "Заполни оба поля по вымышленной карточке на бумаге или письменно.",
+          "feedback": "Пример ответа; без автоматической оценки: Name: Sam\nCountry: Canada"
+        }
+      }
+    },
+    "zh-Hans": {
+      "sections": {
+        "0": "本课综合复习 Pre-A1：字母、听辨字母名称、问候、姓名、数字、标志、国家及表格，按技能分别练习。本页本身不认证语言水平。",
+        "2": "听力根据录音作答；口语实际大声回答；阅读关注标志或栏位标签；写作填写两栏。",
+        "4": "文字回答不能替代听力或口语。照卡片抄写不同于独立回忆。某项技能尚不可用时，保留待评估状态。",
+        "5": "先独立练习。有效结业测试、真人录音、开放技能评价、延时回忆及独立分级题库在下一阶段验证。目前不声称完成该等级。"
+      },
+      "items": {
+        "P01": {
+          "instruction": "选择中间字母的大写形式。",
+          "feedback": "正确答案：D"
+        },
+        "P02": {
+          "instruction": "听录音：1 问候，2 告别。",
+          "feedback": "回答后显示录音文本：A: Hello! B: Hi!"
+        },
+        "P03": {
+          "instruction": "用卡片上的名字介绍自己。",
+          "feedback": "参考回答；不自动评分：My name is Ada."
+        },
+        "P04": {
+          "instruction": "听录音并选择数字。",
+          "feedback": "回答后显示录音文本：three"
+        },
+        "P05": {
+          "instruction": "标志含义：1 洗手间，2 出口，3 停止，4 营业中。",
+          "feedback": "正确答案：4"
+        },
+        "P06": {
+          "instruction": "听录音并选择国家。",
+          "feedback": "回答后显示录音文本：A: Where are you from? B: I'm from Japan."
+        },
+        "P07": {
+          "instruction": "根据虚构卡片，在纸上或文字回答中填写两栏。",
+          "feedback": "参考回答；不自动评分：Name: Leo\nCountry: Italy"
+        },
+        "A01": {
+          "instruction": "选择中间字母的小写形式。",
+          "feedback": "正确答案：e"
+        },
+        "A02": {
+          "instruction": "听录音并选择大写字母。",
+          "feedback": "回答后显示录音文本：O"
+        },
+        "A03": {
+          "instruction": "大声说出恰当的回答。",
+          "feedback": "参考回答；不自动评分：Hi! / Hello!"
+        },
+        "A04": {
+          "instruction": "听录音并选择名字。",
+          "feedback": "回答后显示录音文本：A: What's your name? B: My name is Mia."
+        },
+        "A05": {
+          "instruction": "听录音并选择数字。",
+          "feedback": "回答后显示录音文本：eight"
+        },
+        "A06": {
+          "instruction": "标志含义：1 洗手间，2 出口，3 停止，4 营业中。",
+          "feedback": "正确答案：2"
+        },
+        "A07": {
+          "instruction": "用卡片上的国家大声说出自己来自哪里。",
+          "feedback": "参考回答；不自动评分：I'm from Canada."
+        },
+        "A08": {
+          "instruction": "根据虚构卡片，在纸上或文字回答中填写两栏。",
+          "feedback": "参考回答；不自动评分：Name: Ben\nCountry: Japan"
+        },
+        "A09": {
+          "instruction": "选择中间字母的大写形式。",
+          "feedback": "正确答案：G"
+        },
+        "A10": {
+          "instruction": "选择中间字母的小写形式。",
+          "feedback": "正确答案：k"
+        },
+        "A11": {
+          "instruction": "选择中间字母的大写形式。",
+          "feedback": "正确答案：T"
+        },
+        "A12": {
+          "instruction": "选择中间字母的小写形式。",
+          "feedback": "正确答案：w"
+        },
+        "A13": {
+          "instruction": "听录音并选择大写字母。",
+          "feedback": "回答后显示录音文本：P"
+        },
+        "A14": {
+          "instruction": "听录音：1 问候，2 告别。",
+          "feedback": "回答后显示录音文本：A: Goodbye! B: Goodbye!"
+        },
+        "A15": {
+          "instruction": "大声说出恰当的回答。",
+          "feedback": "参考回答；不自动评分：Goodbye!"
+        },
+        "A16": {
+          "instruction": "听录音并选择名字。",
+          "feedback": "回答后显示录音文本：A: What's your name? B: My name is Ben."
+        },
+        "A17": {
+          "instruction": "用卡片上的名字介绍自己。",
+          "feedback": "参考回答；不自动评分：My name is Eva."
+        },
+        "A18": {
+          "instruction": "逐个说出字母名称来拼读名字。",
+          "feedback": "参考回答；不自动评分：B — I — B — I"
+        },
+        "A19": {
+          "instruction": "听录音并选择数字。",
+          "feedback": "回答后显示录音文本：zero"
+        },
+        "A20": {
+          "instruction": "听录音并选择数字。",
+          "feedback": "回答后显示录音文本：seven"
+        },
+        "A21": {
+          "instruction": "标志含义：1 洗手间，2 出口，3 停止，4 营业中。",
+          "feedback": "正确答案：1"
+        },
+        "A22": {
+          "instruction": "听录音并选择国家。",
+          "feedback": "回答后显示录音文本：A: Where are you from? B: I'm from Italy."
+        },
+        "A23": {
+          "instruction": "用卡片上的国家大声说出自己来自哪里。",
+          "feedback": "参考回答；不自动评分：I'm from Japan."
+        },
+        "A24": {
+          "instruction": "选择国家栏的编号。",
+          "feedback": "正确答案：1"
+        },
+        "A25": {
+          "instruction": "根据虚构卡片，在纸上或文字回答中填写两栏。",
+          "feedback": "参考回答；不自动评分：Name: Sam\nCountry: Canada"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,3 @@
+# P13-T01 batch 06 — day 20 exit preparation
+
+Added a mixed-skill content bundle, five-language overlays, pending human media script and open-skill rubrics. The approved map's exit review list omitted four earlier letter-form objectives; added only those four existing reuse references to the final lesson within the curriculum scope, with actual review items. No new primary objective, task or phase. Generated checks verified all 17 non-checkpoint review targets, unique stimuli and closed answer keys. This is exit preparation only; no validated exit assessment, delayed learner evidence, independent educational review, placement bank, actual media, full auditor, CI or delivery claimed. P13-T02 retains its acceptance gate.
