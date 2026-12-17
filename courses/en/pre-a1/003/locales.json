@@ -1,0 +1,526 @@
+{
+  "schema_version": 1,
+  "lesson_id": "EN-PREA1-003",
+  "locales": {
+    "fa": {
+      "sections": {
+        "0": "امروز شکل O تا U را یاد می‌گیریم. هدف، تشخیص هویت حرف در ترکیب‌های ناآشناست، نه تلفظ یا خواندن واژه. برای مرور، حروف A تا N نیز گهگاه ظاهر می‌شوند.",
+        "1": "O و o تقریباً حلقه‌های بسته‌اند. P یک ساقه و حلقه بالایی دارد؛ p کوچک معمولاً به زیر خط نوشتن می‌رود. Q مانند O با دنباله‌ای اضافه است؛ q کوچک در چاپ معمول ساقه‌ای رو به پایین در سمت راست دارد.",
+        "3": "برای p و q ابتدا قسمت گرد را پیدا کن و بعد جهت ساقه پایین را ببین: در چاپ معمول p ساقه چپ و q ساقه راست دارد. این تفاوت با b/d که ساقه بلندشان به بالا می‌رود یکی نیست.",
+        "4": "R بزرگ شبیه P با یک پای مورب است؛ r کوچک معمولاً ساقه کوتاه و شانه کوچک دارد. S و s دو انحنای پیوسته دارند. T بزرگ یک خط افقی و عمودی دارد، t کوچک معمولاً ساقه و خط رابط کوتاه دارد. U و u در پایین گرد می‌شوند.",
+        "6": "به ردیف زیر نگاه کن و هر حرف را با شکل دیگرش در ذهن جفت کن. بعد بدون نگاه کردن به جدول، یک O بزرگ، q کوچک و R بزرگ را از هم تشخیص بده.",
+        "8": "حین آزمون فقط به شکل و جایگاه حرف توجه کن. برای حرف‌های شبیه به هم، یک بار ساقه یا دنباله را بررسی کن؛ شکل کوچک و بزرگ باید دقیقاً مطابق دستور باشد."
+      },
+      "items": {
+        "P01": {
+          "instruction": "شکل کوچک این حرف را انتخاب کن.",
+          "feedback": "جفت این حرف O و o است؛ به شکل و بزرگی یا کوچکی خواسته‌شده دقت کن."
+        },
+        "P02": {
+          "instruction": "شکل بزرگ این حرف را انتخاب کن.",
+          "feedback": "جفت این حرف P و p است؛ به شکل و بزرگی یا کوچکی خواسته‌شده دقت کن."
+        },
+        "P03": {
+          "instruction": "شکل کوچک این حرف را انتخاب کن.",
+          "feedback": "جفت این حرف Q و q است؛ به شکل و بزرگی یا کوچکی خواسته‌شده دقت کن."
+        },
+        "P04": {
+          "instruction": "شکل بزرگ این حرف را انتخاب کن.",
+          "feedback": "جفت این حرف R و r است؛ به شکل و بزرگی یا کوچکی خواسته‌شده دقت کن."
+        },
+        "P05": {
+          "instruction": "شکل کوچک این حرف را انتخاب کن.",
+          "feedback": "جفت این حرف S و s است؛ به شکل و بزرگی یا کوچکی خواسته‌شده دقت کن."
+        },
+        "P06": {
+          "instruction": "شکل بزرگ این حرف را انتخاب کن.",
+          "feedback": "جفت این حرف T و t است؛ به شکل و بزرگی یا کوچکی خواسته‌شده دقت کن."
+        },
+        "P07": {
+          "instruction": "شکل کوچک این حرف را انتخاب کن.",
+          "feedback": "جفت این حرف U و u است؛ به شکل و بزرگی یا کوچکی خواسته‌شده دقت کن."
+        },
+        "P08": {
+          "instruction": "شکل کوچک این حرف را انتخاب کن.",
+          "feedback": "جفت این حرف D و d است؛ به شکل و بزرگی یا کوچکی خواسته‌شده دقت کن."
+        },
+        "P09": {
+          "instruction": "شکل کوچک این حرف را انتخاب کن.",
+          "feedback": "جفت این حرف L و l است؛ به شکل و بزرگی یا کوچکی خواسته‌شده دقت کن."
+        },
+        "A01": {
+          "instruction": "شکل کوچک حرف وسط را انتخاب کن.",
+          "feedback": "جفت این حرف U و u است؛ به شکل و بزرگی یا کوچکی خواسته‌شده دقت کن."
+        },
+        "A02": {
+          "instruction": "شکل بزرگ حرف وسط را انتخاب کن.",
+          "feedback": "جفت این حرف T و t است؛ به شکل و بزرگی یا کوچکی خواسته‌شده دقت کن."
+        },
+        "A03": {
+          "instruction": "شکل کوچک حرف وسط را انتخاب کن.",
+          "feedback": "جفت این حرف S و s است؛ به شکل و بزرگی یا کوچکی خواسته‌شده دقت کن."
+        },
+        "A04": {
+          "instruction": "شکل بزرگ حرف وسط را انتخاب کن.",
+          "feedback": "جفت این حرف R و r است؛ به شکل و بزرگی یا کوچکی خواسته‌شده دقت کن."
+        },
+        "A05": {
+          "instruction": "شکل کوچک حرف وسط را انتخاب کن.",
+          "feedback": "جفت این حرف Q و q است؛ به شکل و بزرگی یا کوچکی خواسته‌شده دقت کن."
+        },
+        "A06": {
+          "instruction": "شکل بزرگ حرف وسط را انتخاب کن.",
+          "feedback": "جفت این حرف P و p است؛ به شکل و بزرگی یا کوچکی خواسته‌شده دقت کن."
+        },
+        "A07": {
+          "instruction": "شکل کوچک حرف وسط را انتخاب کن.",
+          "feedback": "جفت این حرف O و o است؛ به شکل و بزرگی یا کوچکی خواسته‌شده دقت کن."
+        },
+        "A08": {
+          "instruction": "شکل کوچک حرف اول را تایپ کن.",
+          "feedback": "جفت این حرف T و t است؛ به شکل و بزرگی یا کوچکی خواسته‌شده دقت کن."
+        },
+        "A09": {
+          "instruction": "شکل بزرگ حرف آخر را تایپ کن.",
+          "feedback": "جفت این حرف R و r است؛ به شکل و بزرگی یا کوچکی خواسته‌شده دقت کن."
+        },
+        "A10": {
+          "instruction": "شکل کوچک حرف اول را تایپ کن.",
+          "feedback": "جفت این حرف P و p است؛ به شکل و بزرگی یا کوچکی خواسته‌شده دقت کن."
+        },
+        "A11": {
+          "instruction": "شکل کوچک حرف وسط را انتخاب کن.",
+          "feedback": "جفت این حرف E و e است؛ به شکل و بزرگی یا کوچکی خواسته‌شده دقت کن."
+        },
+        "A12": {
+          "instruction": "شکل بزرگ حرف وسط را انتخاب کن.",
+          "feedback": "جفت این حرف A و a است؛ به شکل و بزرگی یا کوچکی خواسته‌شده دقت کن."
+        },
+        "A13": {
+          "instruction": "شکل کوچک حرف وسط را انتخاب کن.",
+          "feedback": "جفت این حرف M و m است؛ به شکل و بزرگی یا کوچکی خواسته‌شده دقت کن."
+        },
+        "A14": {
+          "instruction": "شکل بزرگ حرف وسط را انتخاب کن.",
+          "feedback": "جفت این حرف I و i است؛ به شکل و بزرگی یا کوچکی خواسته‌شده دقت کن."
+        }
+      }
+    },
+    "en": {
+      "sections": {
+        "0": "Today we learn O–U. The goal is identifying letters in unfamiliar arrangements, not pronunciation or word reading. A–N may also appear for review.",
+        "1": "O and o are roughly closed loops. P has a stem and an upper loop; p usually extends below the line. Q resembles O with a tail; printed q usually has a right-hand descender.",
+        "3": "For p and q, find the round part and then the downward stem: in common print, p has its stem on the left and q on the right. Unlike b/d, the tall strokes extend downward.",
+        "4": "R resembles P with a diagonal leg; r usually has a short stem and shoulder. S and s have two connected curves. T has a horizontal and vertical stroke; t usually has a stem and short crossbar. U and u curve at the bottom.",
+        "6": "Look at the row and mentally pair each letter with its other case. Then distinguish uppercase O, lowercase q and uppercase R without looking at the table.",
+        "8": "During the test, focus on shape and position. For similar letters, check the stem or tail once; use exactly the requested case."
+      },
+      "items": {
+        "P01": {
+          "instruction": "Choose the lowercase form of this letter.",
+          "feedback": "The matching pair is O and o. Check the shape and the requested case."
+        },
+        "P02": {
+          "instruction": "Choose the uppercase form of this letter.",
+          "feedback": "The matching pair is P and p. Check the shape and the requested case."
+        },
+        "P03": {
+          "instruction": "Choose the lowercase form of this letter.",
+          "feedback": "The matching pair is Q and q. Check the shape and the requested case."
+        },
+        "P04": {
+          "instruction": "Choose the uppercase form of this letter.",
+          "feedback": "The matching pair is R and r. Check the shape and the requested case."
+        },
+        "P05": {
+          "instruction": "Choose the lowercase form of this letter.",
+          "feedback": "The matching pair is S and s. Check the shape and the requested case."
+        },
+        "P06": {
+          "instruction": "Choose the uppercase form of this letter.",
+          "feedback": "The matching pair is T and t. Check the shape and the requested case."
+        },
+        "P07": {
+          "instruction": "Choose the lowercase form of this letter.",
+          "feedback": "The matching pair is U and u. Check the shape and the requested case."
+        },
+        "P08": {
+          "instruction": "Choose the lowercase form of this letter.",
+          "feedback": "The matching pair is D and d. Check the shape and the requested case."
+        },
+        "P09": {
+          "instruction": "Choose the lowercase form of this letter.",
+          "feedback": "The matching pair is L and l. Check the shape and the requested case."
+        },
+        "A01": {
+          "instruction": "Choose the lowercase form of the middle letter.",
+          "feedback": "The matching pair is U and u. Check the shape and the requested case."
+        },
+        "A02": {
+          "instruction": "Choose the uppercase form of the middle letter.",
+          "feedback": "The matching pair is T and t. Check the shape and the requested case."
+        },
+        "A03": {
+          "instruction": "Choose the lowercase form of the middle letter.",
+          "feedback": "The matching pair is S and s. Check the shape and the requested case."
+        },
+        "A04": {
+          "instruction": "Choose the uppercase form of the middle letter.",
+          "feedback": "The matching pair is R and r. Check the shape and the requested case."
+        },
+        "A05": {
+          "instruction": "Choose the lowercase form of the middle letter.",
+          "feedback": "The matching pair is Q and q. Check the shape and the requested case."
+        },
+        "A06": {
+          "instruction": "Choose the uppercase form of the middle letter.",
+          "feedback": "The matching pair is P and p. Check the shape and the requested case."
+        },
+        "A07": {
+          "instruction": "Choose the lowercase form of the middle letter.",
+          "feedback": "The matching pair is O and o. Check the shape and the requested case."
+        },
+        "A08": {
+          "instruction": "Type the lowercase form of the first letter.",
+          "feedback": "The matching pair is T and t. Check the shape and the requested case."
+        },
+        "A09": {
+          "instruction": "Type the uppercase form of the last letter.",
+          "feedback": "The matching pair is R and r. Check the shape and the requested case."
+        },
+        "A10": {
+          "instruction": "Type the lowercase form of the first letter.",
+          "feedback": "The matching pair is P and p. Check the shape and the requested case."
+        },
+        "A11": {
+          "instruction": "Choose the lowercase form of the middle letter.",
+          "feedback": "The matching pair is E and e. Check the shape and the requested case."
+        },
+        "A12": {
+          "instruction": "Choose the uppercase form of the middle letter.",
+          "feedback": "The matching pair is A and a. Check the shape and the requested case."
+        },
+        "A13": {
+          "instruction": "Choose the lowercase form of the middle letter.",
+          "feedback": "The matching pair is M and m. Check the shape and the requested case."
+        },
+        "A14": {
+          "instruction": "Choose the uppercase form of the middle letter.",
+          "feedback": "The matching pair is I and i. Check the shape and the requested case."
+        }
+      }
+    },
+    "tr": {
+      "sections": {
+        "0": "Bugün O–U harflerini öğreniyoruz. Amaç telaffuz veya kelime okumak değil, yeni dizilimlerde harfleri tanımaktır. A–N harfleri de tekrar için yer alabilir.",
+        "1": "O ve o kapalı halkaya benzer. P bir gövde ve üst halkadan oluşur; p genellikle satır altına uzanır. Q kuyruklu O'ya benzer; basılı q sağda aşağı uzanır.",
+        "3": "p ve q için önce yuvarlak kısmı, sonra aşağı uzanan gövdeyi bul: yaygın baskıda p'nin gövdesi solda, q'nunki sağdadır. b/d'den farklı olarak gövde aşağı uzanır.",
+        "4": "R, eğik bacağı olan P'ye benzer; r genellikle kısa gövde ve küçük omuz içerir. S ve s iki bağlı kavisten oluşur. T yatay ve dikey çizgilidir; t kısa bağlantı çizgisi taşır. U ve u altta yuvarlanır.",
+        "6": "Satıra bak ve her harfi diğer biçimiyle zihninde eşleştir. Sonra tabloya bakmadan büyük O, küçük q ve büyük R'yi ayırt et.",
+        "8": "Sınavda harfin şekline ve konumuna odaklan. Benzer harflerde gövdeyi veya kuyruğu kontrol et; istenen büyük-küçük biçimi kullan."
+      },
+      "items": {
+        "P01": {
+          "instruction": "Bu harfin küçük biçimini seç.",
+          "feedback": "Bu harfin çifti O ve o; şekle ve istenen büyük-küçük biçime dikkat et."
+        },
+        "P02": {
+          "instruction": "Bu harfin büyük biçimini seç.",
+          "feedback": "Bu harfin çifti P ve p; şekle ve istenen büyük-küçük biçime dikkat et."
+        },
+        "P03": {
+          "instruction": "Bu harfin küçük biçimini seç.",
+          "feedback": "Bu harfin çifti Q ve q; şekle ve istenen büyük-küçük biçime dikkat et."
+        },
+        "P04": {
+          "instruction": "Bu harfin büyük biçimini seç.",
+          "feedback": "Bu harfin çifti R ve r; şekle ve istenen büyük-küçük biçime dikkat et."
+        },
+        "P05": {
+          "instruction": "Bu harfin küçük biçimini seç.",
+          "feedback": "Bu harfin çifti S ve s; şekle ve istenen büyük-küçük biçime dikkat et."
+        },
+        "P06": {
+          "instruction": "Bu harfin büyük biçimini seç.",
+          "feedback": "Bu harfin çifti T ve t; şekle ve istenen büyük-küçük biçime dikkat et."
+        },
+        "P07": {
+          "instruction": "Bu harfin küçük biçimini seç.",
+          "feedback": "Bu harfin çifti U ve u; şekle ve istenen büyük-küçük biçime dikkat et."
+        },
+        "P08": {
+          "instruction": "Bu harfin küçük biçimini seç.",
+          "feedback": "Bu harfin çifti D ve d; şekle ve istenen büyük-küçük biçime dikkat et."
+        },
+        "P09": {
+          "instruction": "Bu harfin küçük biçimini seç.",
+          "feedback": "Bu harfin çifti L ve l; şekle ve istenen büyük-küçük biçime dikkat et."
+        },
+        "A01": {
+          "instruction": "Ortadaki harfin küçük biçimini seç.",
+          "feedback": "Bu harfin çifti U ve u; şekle ve istenen büyük-küçük biçime dikkat et."
+        },
+        "A02": {
+          "instruction": "Ortadaki harfin büyük biçimini seç.",
+          "feedback": "Bu harfin çifti T ve t; şekle ve istenen büyük-küçük biçime dikkat et."
+        },
+        "A03": {
+          "instruction": "Ortadaki harfin küçük biçimini seç.",
+          "feedback": "Bu harfin çifti S ve s; şekle ve istenen büyük-küçük biçime dikkat et."
+        },
+        "A04": {
+          "instruction": "Ortadaki harfin büyük biçimini seç.",
+          "feedback": "Bu harfin çifti R ve r; şekle ve istenen büyük-küçük biçime dikkat et."
+        },
+        "A05": {
+          "instruction": "Ortadaki harfin küçük biçimini seç.",
+          "feedback": "Bu harfin çifti Q ve q; şekle ve istenen büyük-küçük biçime dikkat et."
+        },
+        "A06": {
+          "instruction": "Ortadaki harfin büyük biçimini seç.",
+          "feedback": "Bu harfin çifti P ve p; şekle ve istenen büyük-küçük biçime dikkat et."
+        },
+        "A07": {
+          "instruction": "Ortadaki harfin küçük biçimini seç.",
+          "feedback": "Bu harfin çifti O ve o; şekle ve istenen büyük-küçük biçime dikkat et."
+        },
+        "A08": {
+          "instruction": "İlk harfin küçük biçimini yaz.",
+          "feedback": "Bu harfin çifti T ve t; şekle ve istenen büyük-küçük biçime dikkat et."
+        },
+        "A09": {
+          "instruction": "Son harfin büyük biçimini yaz.",
+          "feedback": "Bu harfin çifti R ve r; şekle ve istenen büyük-küçük biçime dikkat et."
+        },
+        "A10": {
+          "instruction": "İlk harfin küçük biçimini yaz.",
+          "feedback": "Bu harfin çifti P ve p; şekle ve istenen büyük-küçük biçime dikkat et."
+        },
+        "A11": {
+          "instruction": "Ortadaki harfin küçük biçimini seç.",
+          "feedback": "Bu harfin çifti E ve e; şekle ve istenen büyük-küçük biçime dikkat et."
+        },
+        "A12": {
+          "instruction": "Ortadaki harfin büyük biçimini seç.",
+          "feedback": "Bu harfin çifti A ve a; şekle ve istenen büyük-küçük biçime dikkat et."
+        },
+        "A13": {
+          "instruction": "Ortadaki harfin küçük biçimini seç.",
+          "feedback": "Bu harfin çifti M ve m; şekle ve istenen büyük-küçük biçime dikkat et."
+        },
+        "A14": {
+          "instruction": "Ortadaki harfin büyük biçimini seç.",
+          "feedback": "Bu harfin çifti I ve i; şekle ve istenen büyük-küçük biçime dikkat et."
+        }
+      }
+    },
+    "ru": {
+      "sections": {
+        "0": "Сегодня изучаем O–U. Цель — узнавать буквы в новых сочетаниях, а не произносить или читать слова. A–N могут появиться для повторения.",
+        "1": "O и o похожи на замкнутые кольца. У P штрих и верхняя петля; p обычно выходит ниже строки. Q похожа на O с хвостиком; у печатной q нижний штрих справа.",
+        "3": "У p и q найди округлую часть и нижний штрих: у p штрих слева, у q справа. В отличие от b/d, длинные штрихи направлены вниз.",
+        "4": "R похожа на P с наклонной ножкой; у r обычно короткий штрих и плечо. S и s имеют два изгиба. У T горизонтальная и вертикальная линии, у t короткая перекладина. U и u закруглены внизу.",
+        "6": "Посмотри на ряд и мысленно сопоставь каждую букву с другой формой. Затем различи прописную O, строчную q и прописную R без таблицы.",
+        "8": "Во время теста обращай внимание на форму и позицию. У похожих букв проверь штрих или хвостик; соблюдай требуемый регистр."
+      },
+      "items": {
+        "P01": {
+          "instruction": "Выбери строчную форму этой буквы.",
+          "feedback": "Пара этой буквы — O и o. Проверь форму и нужный регистр."
+        },
+        "P02": {
+          "instruction": "Выбери прописную форму этой буквы.",
+          "feedback": "Пара этой буквы — P и p. Проверь форму и нужный регистр."
+        },
+        "P03": {
+          "instruction": "Выбери строчную форму этой буквы.",
+          "feedback": "Пара этой буквы — Q и q. Проверь форму и нужный регистр."
+        },
+        "P04": {
+          "instruction": "Выбери прописную форму этой буквы.",
+          "feedback": "Пара этой буквы — R и r. Проверь форму и нужный регистр."
+        },
+        "P05": {
+          "instruction": "Выбери строчную форму этой буквы.",
+          "feedback": "Пара этой буквы — S и s. Проверь форму и нужный регистр."
+        },
+        "P06": {
+          "instruction": "Выбери прописную форму этой буквы.",
+          "feedback": "Пара этой буквы — T и t. Проверь форму и нужный регистр."
+        },
+        "P07": {
+          "instruction": "Выбери строчную форму этой буквы.",
+          "feedback": "Пара этой буквы — U и u. Проверь форму и нужный регистр."
+        },
+        "P08": {
+          "instruction": "Выбери строчную форму этой буквы.",
+          "feedback": "Пара этой буквы — D и d. Проверь форму и нужный регистр."
+        },
+        "P09": {
+          "instruction": "Выбери строчную форму этой буквы.",
+          "feedback": "Пара этой буквы — L и l. Проверь форму и нужный регистр."
+        },
+        "A01": {
+          "instruction": "Выбери строчную форму средней буквы.",
+          "feedback": "Пара этой буквы — U и u. Проверь форму и нужный регистр."
+        },
+        "A02": {
+          "instruction": "Выбери прописную форму средней буквы.",
+          "feedback": "Пара этой буквы — T и t. Проверь форму и нужный регистр."
+        },
+        "A03": {
+          "instruction": "Выбери строчную форму средней буквы.",
+          "feedback": "Пара этой буквы — S и s. Проверь форму и нужный регистр."
+        },
+        "A04": {
+          "instruction": "Выбери прописную форму средней буквы.",
+          "feedback": "Пара этой буквы — R и r. Проверь форму и нужный регистр."
+        },
+        "A05": {
+          "instruction": "Выбери строчную форму средней буквы.",
+          "feedback": "Пара этой буквы — Q и q. Проверь форму и нужный регистр."
+        },
+        "A06": {
+          "instruction": "Выбери прописную форму средней буквы.",
+          "feedback": "Пара этой буквы — P и p. Проверь форму и нужный регистр."
+        },
+        "A07": {
+          "instruction": "Выбери строчную форму средней буквы.",
+          "feedback": "Пара этой буквы — O и o. Проверь форму и нужный регистр."
+        },
+        "A08": {
+          "instruction": "Напечатай строчную форму первой буквы.",
+          "feedback": "Пара этой буквы — T и t. Проверь форму и нужный регистр."
+        },
+        "A09": {
+          "instruction": "Напечатай прописную форму последней буквы.",
+          "feedback": "Пара этой буквы — R и r. Проверь форму и нужный регистр."
+        },
+        "A10": {
+          "instruction": "Напечатай строчную форму первой буквы.",
+          "feedback": "Пара этой буквы — P и p. Проверь форму и нужный регистр."
+        },
+        "A11": {
+          "instruction": "Выбери строчную форму средней буквы.",
+          "feedback": "Пара этой буквы — E и e. Проверь форму и нужный регистр."
+        },
+        "A12": {
+          "instruction": "Выбери прописную форму средней буквы.",
+          "feedback": "Пара этой буквы — A и a. Проверь форму и нужный регистр."
+        },
+        "A13": {
+          "instruction": "Выбери строчную форму средней буквы.",
+          "feedback": "Пара этой буквы — M и m. Проверь форму и нужный регистр."
+        },
+        "A14": {
+          "instruction": "Выбери прописную форму средней буквы.",
+          "feedback": "Пара этой буквы — I и i. Проверь форму и нужный регистр."
+        }
+      }
+    },
+    "zh-Hans": {
+      "sections": {
+        "0": "今天学习 O 到 U 的字形。目标是在陌生排列中识别字母，而非发音或读单词。A 到 N 也可能出现用于复习。",
+        "1": "O 和 o 近似闭合圆环。P 有竖笔和上方圆环，p 通常伸到书写线下。Q 像带尾巴的 O，印刷体 q 通常在右侧向下延伸。",
+        "3": "识别 p 和 q 时先找圆形部分，再看向下的竖笔：常见印刷体 p 的竖笔在左，q 在右。与向上延伸的 b/d 不同。",
+        "4": "R 像多一条斜腿的 P；r 通常有短竖笔和小弧肩。S 和 s 有连续的两个弯曲。T 由横竖笔组成，t 通常有竖笔与短横。U 和 u 底部圆弯。",
+        "6": "看这一行，在脑中把每个字母与另一种大小写配对。然后不看表格，区分大写 O、小写 q 和大写 R。",
+        "8": "测试时注意字形与位置。遇到相似字母，检查竖笔或尾巴，并严格按要求使用大小写。"
+      },
+      "items": {
+        "P01": {
+          "instruction": "选择这个字母的小写形式。",
+          "feedback": "这组字母是 O 和 o，请注意字形及所要求的大小写。"
+        },
+        "P02": {
+          "instruction": "选择这个字母的大写形式。",
+          "feedback": "这组字母是 P 和 p，请注意字形及所要求的大小写。"
+        },
+        "P03": {
+          "instruction": "选择这个字母的小写形式。",
+          "feedback": "这组字母是 Q 和 q，请注意字形及所要求的大小写。"
+        },
+        "P04": {
+          "instruction": "选择这个字母的大写形式。",
+          "feedback": "这组字母是 R 和 r，请注意字形及所要求的大小写。"
+        },
+        "P05": {
+          "instruction": "选择这个字母的小写形式。",
+          "feedback": "这组字母是 S 和 s，请注意字形及所要求的大小写。"
+        },
+        "P06": {
+          "instruction": "选择这个字母的大写形式。",
+          "feedback": "这组字母是 T 和 t，请注意字形及所要求的大小写。"
+        },
+        "P07": {
+          "instruction": "选择这个字母的小写形式。",
+          "feedback": "这组字母是 U 和 u，请注意字形及所要求的大小写。"
+        },
+        "P08": {
+          "instruction": "选择这个字母的小写形式。",
+          "feedback": "这组字母是 D 和 d，请注意字形及所要求的大小写。"
+        },
+        "P09": {
+          "instruction": "选择这个字母的小写形式。",
+          "feedback": "这组字母是 L 和 l，请注意字形及所要求的大小写。"
+        },
+        "A01": {
+          "instruction": "选择中间字母的小写形式。",
+          "feedback": "这组字母是 U 和 u，请注意字形及所要求的大小写。"
+        },
+        "A02": {
+          "instruction": "选择中间字母的大写形式。",
+          "feedback": "这组字母是 T 和 t，请注意字形及所要求的大小写。"
+        },
+        "A03": {
+          "instruction": "选择中间字母的小写形式。",
+          "feedback": "这组字母是 S 和 s，请注意字形及所要求的大小写。"
+        },
+        "A04": {
+          "instruction": "选择中间字母的大写形式。",
+          "feedback": "这组字母是 R 和 r，请注意字形及所要求的大小写。"
+        },
+        "A05": {
+          "instruction": "选择中间字母的小写形式。",
+          "feedback": "这组字母是 Q 和 q，请注意字形及所要求的大小写。"
+        },
+        "A06": {
+          "instruction": "选择中间字母的大写形式。",
+          "feedback": "这组字母是 P 和 p，请注意字形及所要求的大小写。"
+        },
+        "A07": {
+          "instruction": "选择中间字母的小写形式。",
+          "feedback": "这组字母是 O 和 o，请注意字形及所要求的大小写。"
+        },
+        "A08": {
+          "instruction": "输入首个字母的小写形式。",
+          "feedback": "这组字母是 T 和 t，请注意字形及所要求的大小写。"
+        },
+        "A09": {
+          "instruction": "输入最后一个字母的大写形式。",
+          "feedback": "这组字母是 R 和 r，请注意字形及所要求的大小写。"
+        },
+        "A10": {
+          "instruction": "输入首个字母的小写形式。",
+          "feedback": "这组字母是 P 和 p，请注意字形及所要求的大小写。"
+        },
+        "A11": {
+          "instruction": "选择中间字母的小写形式。",
+          "feedback": "这组字母是 E 和 e，请注意字形及所要求的大小写。"
+        },
+        "A12": {
+          "instruction": "选择中间字母的大写形式。",
+          "feedback": "这组字母是 A 和 a，请注意字形及所要求的大小写。"
+        },
+        "A13": {
+          "instruction": "选择中间字母的小写形式。",
+          "feedback": "这组字母是 M 和 m，请注意字形及所要求的大小写。"
+        },
+        "A14": {
+          "instruction": "选择中间字母的大写形式。",
+          "feedback": "这组字母是 I 和 i，请注意字形及所要求的大小写。"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,335 @@
+{
+  "schema_version": 1,
+  "course_id": "en",
+  "lesson_id": "EN-PREA1-004",
+  "content_version": 1,
+  "assessment_version": 1,
+  "pass_percent": 85,
+  "essential_percent": 85,
+  "items": [
+    {
+      "item_id": "A01",
+      "objective_id": "EN-PREA1-LETTERS-4",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل کوچک حرف وسط را انتخاب کن.",
+      "stimulus": "b  Z  E",
+      "choices": [
+        "t",
+        "w",
+        "z"
+      ],
+      "answer": [
+        "z"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "جفت این حرف Z و z است؛ به شکل و بزرگی یا کوچکی خواسته‌شده دقت کن.",
+      "error_codes": [
+        "letter_confusion"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A02",
+      "objective_id": "EN-PREA1-LETTERS-4",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل بزرگ حرف وسط را انتخاب کن.",
+      "stimulus": "c  y  H",
+      "choices": [
+        "W",
+        "Y",
+        "T"
+      ],
+      "answer": [
+        "Y"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "جفت این حرف Y و y است؛ به شکل و بزرگی یا کوچکی خواسته‌شده دقت کن.",
+      "error_codes": [
+        "letter_confusion"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A03",
+      "objective_id": "EN-PREA1-LETTERS-4",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل کوچک حرف وسط را انتخاب کن.",
+      "stimulus": "d  X  K",
+      "choices": [
+        "x",
+        "t",
+        "w"
+      ],
+      "answer": [
+        "x"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "جفت این حرف X و x است؛ به شکل و بزرگی یا کوچکی خواسته‌شده دقت کن.",
+      "error_codes": [
+        "letter_confusion"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A04",
+      "objective_id": "EN-PREA1-LETTERS-4",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل بزرگ حرف وسط را انتخاب کن.",
+      "stimulus": "e  w  N",
+      "choices": [
+        "T",
+        "X",
+        "W"
+      ],
+      "answer": [
+        "W"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "جفت این حرف W و w است؛ به شکل و بزرگی یا کوچکی خواسته‌شده دقت کن.",
+      "error_codes": [
+        "letter_confusion"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A05",
+      "objective_id": "EN-PREA1-LETTERS-4",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل کوچک حرف وسط را انتخاب کن.",
+      "stimulus": "f  V  Q",
+      "choices": [
+        "x",
+        "v",
+        "t"
+      ],
+      "answer": [
+        "v"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "جفت این حرف V و v است؛ به شکل و بزرگی یا کوچکی خواسته‌شده دقت کن.",
+      "error_codes": [
+        "letter_confusion"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A06",
+      "objective_id": "EN-PREA1-LETTERS-4",
+      "objective_version": 1,
+      "type": "short_answer",
+      "instruction": "شکل کوچک حرف اول را تایپ کن.",
+      "stimulus": "Y  k  F",
+      "choices": [],
+      "answer": [
+        "y"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "جفت این حرف Y و y است؛ به شکل و بزرگی یا کوچکی خواسته‌شده دقت کن.",
+      "error_codes": [
+        "letter_case"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A07",
+      "objective_id": "EN-PREA1-LETTERS-4",
+      "objective_version": 1,
+      "type": "short_answer",
+      "instruction": "شکل بزرگ حرف آخر را تایپ کن.",
+      "stimulus": "L  i  w",
+      "choices": [],
+      "answer": [
+        "W"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "جفت این حرف W و w است؛ به شکل و بزرگی یا کوچکی خواسته‌شده دقت کن.",
+      "error_codes": [
+        "letter_case"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A08",
+      "objective_id": "EN-PREA1-LETTERS-4",
+      "objective_version": 1,
+      "type": "short_answer",
+      "instruction": "شکل کوچک حرف اول را تایپ کن.",
+      "stimulus": "Z  m  L",
+      "choices": [],
+      "answer": [
+        "z"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "جفت این حرف Z و z است؛ به شکل و بزرگی یا کوچکی خواسته‌شده دقت کن.",
+      "error_codes": [
+        "letter_case"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A09",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل کوچک حرف وسط را انتخاب کن.",
+      "stimulus": "p  F  U",
+      "choices": [
+        "f",
+        "u",
+        "x"
+      ],
+      "answer": [
+        "f"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "جفت این حرف F و f است؛ به شکل و بزرگی یا کوچکی خواسته‌شده دقت کن.",
+      "error_codes": [
+        "letter_confusion"
+      ],
+      "role": "review",
+      "media_ref": null
+    },
+    {
+      "item_id": "A10",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل بزرگ حرف وسط را انتخاب کن.",
+      "stimulus": "q  b  X",
+      "choices": [
+        "U",
+        "X",
+        "B"
+      ],
+      "answer": [
+        "B"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "جفت این حرف B و b است؛ به شکل و بزرگی یا کوچکی خواسته‌شده دقت کن.",
+      "error_codes": [
+        "letter_confusion"
+      ],
+      "role": "review",
+      "media_ref": null
+    },
+    {
+      "item_id": "A11",
+      "objective_id": "EN-PREA1-LETTERS-2",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل کوچک حرف وسط را انتخاب کن.",
+      "stimulus": "r  N  A",
+      "choices": [
+        "x",
+        "n",
+        "u"
+      ],
+      "answer": [
+        "n"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "جفت این حرف N و n است؛ به شکل و بزرگی یا کوچکی خواسته‌شده دقت کن.",
+      "error_codes": [
+        "letter_confusion"
+      ],
+      "role": "review",
+      "media_ref": null
+    },
+    {
+      "item_id": "A12",
+      "objective_id": "EN-PREA1-LETTERS-2",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل بزرگ حرف وسط را انتخاب کن.",
+      "stimulus": "s  j  D",
+      "choices": [
+        "J",
+        "U",
+        "X"
+      ],
+      "answer": [
+        "J"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "جفت این حرف J و j است؛ به شکل و بزرگی یا کوچکی خواسته‌شده دقت کن.",
+      "error_codes": [
+        "letter_confusion"
+      ],
+      "role": "review",
+      "media_ref": null
+    },
+    {
+      "item_id": "A13",
+      "objective_id": "EN-PREA1-LETTERS-3",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل کوچک حرف وسط را انتخاب کن.",
+      "stimulus": "t  O  G",
+      "choices": [
+        "u",
+        "x",
+        "o"
+      ],
+      "answer": [
+        "o"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "جفت این حرف O و o است؛ به شکل و بزرگی یا کوچکی خواسته‌شده دقت کن.",
+      "error_codes": [
+        "letter_confusion"
+      ],
+      "role": "review",
+      "media_ref": null
+    },
+    {
+      "item_id": "A14",
+      "objective_id": "EN-PREA1-LETTERS-3",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل بزرگ حرف وسط را انتخاب کن.",
+      "stimulus": "u  r  J",
+      "choices": [
+        "X",
+        "R",
+        "U"
+      ],
+      "answer": [
+        "R"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "جفت این حرف R و r است؛ به شکل و بزرگی یا کوچکی خواسته‌شده دقت کن.",
+      "error_codes": [
+        "letter_confusion"
+      ],
+      "role": "review",
+      "media_ref": null
+    }
+  ]
+}
