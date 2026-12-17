@@ -46,7 +46,7 @@ export function scoreAssessment(lesson,assessment,plan,responses,{previousAttemp
  const score=total?100*earned/total:null;
  const qualifies=complete&&!open&&!repeated&&total>0&&earned*100>=assessment.pass_percent*total&&objectives.every(o=>o.meets_threshold);
  const status=!complete?"incomplete":repeated?"practice_only":open?"needs_evaluation":qualifies?"assessed_pass":"needs_review";
- return {status,complete,qualifies,score:complete&&!open?score:null,closed_score:complete?score:null,items:items.map((e,i)=>({...e,correct:complete?e.correct:null,feedback:complete?assessment.items[i].feedback:null})),objectives:objectives.map(({meets_threshold,...o})=>o)};
+ return {status,complete,qualifies,score:complete&&!open?score:null,closed_score:complete?score:null,items:items.map((e,i)=>({...e,correct:complete?e.correct:null,feedback:complete?assessment.items[i].feedback:null})),objectives:complete?objectives.map(({meets_threshold,...o})=>o):[]};
 }
 // This transition recomputes evidence from trusted lesson data, never accepts a caller-supplied score.
 export function recordAssessment(progress,catalog,lesson,assessment,plan,responses,options){
