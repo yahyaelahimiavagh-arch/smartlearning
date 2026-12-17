@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "course_id": "en",
+  "lesson_id": "EN-PREA1-016",
+  "content_version": 1,
+  "assessment_version": 1,
+  "pass_percent": 85,
+  "essential_percent": 85,
+  "items": [
+    {
+      "item_id": "A01",
+      "objective_id": "EN-PREA1-ORIGIN-L",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "گوش کن و کشور را انتخاب کن.",
+      "stimulus": "D16-A01",
+      "choices": [
+        "Japan",
+        "Italy",
+        "Canada"
+      ],
+      "answer": [
+        "Japan"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن ضبط پس از پاسخ: A: Where are you from? B: I'm from Japan.",
+      "error_codes": [
+        "meaning_recall",
+        "detail_recognition"
+      ],
+      "role": "primary",
+      "media_ref": "audio/d16-a01.mp3"
+    },
+    {
+      "item_id": "A02",
+      "objective_id": "EN-PREA1-ORIGIN-L",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "گوش کن و کشور را انتخاب کن.",
+      "stimulus": "D16-A02",
+      "choices": [
+        "Italy",
+        "Canada",
+        "Japan"
+      ],
+      "answer": [
+        "Italy"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن ضبط پس از پاسخ: A: Where are you from? B: I'm from Italy.",
+      "error_codes": [
+        "meaning_recall",
+        "detail_recognition"
+      ],
+      "role": "primary",
+      "media_ref": "audio/d16-a02.mp3"
+    },
+    {
+      "item_id": "A03",
+      "objective_id": "EN-PREA1-ORIGIN-L",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "گوش کن و کشور را انتخاب کن.",
+      "stimulus": "D16-A03",
+      "choices": [
+        "Canada",
+        "Japan",
+        "Italy"
+      ],
+      "answer": [
+        "Canada"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن ضبط پس از پاسخ: A: Where are you from? B: I'm from Canada.",
+      "error_codes": [
+        "meaning_recall",
+        "detail_recognition"
+      ],
+      "role": "primary",
+      "media_ref": "audio/d16-a03.mp3"
+    },
+    {
+      "item_id": "A04",
+      "objective_id": "EN-PREA1-ORIGIN-L",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "گوش کن و کشور را انتخاب کن.",
+      "stimulus": "D16-A04",
+      "choices": [
+        "Japan",
+        "Italy",
+        "Canada"
+      ],
+      "answer": [
+        "Italy"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن ضبط پس از پاسخ: A: Where are you from? B: I'm from Italy.",
+      "error_codes": [
+        "meaning_recall",
+        "detail_recognition"
+      ],
+      "role": "primary",
+      "media_ref": "audio/d16-a04.mp3"
+    },
+    {
+      "item_id": "A05",
+      "objective_id": "EN-PREA1-ORIGIN-L",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "گوش کن و کشور را انتخاب کن.",
+      "stimulus": "D16-A05",
+      "choices": [
+        "Italy",
+        "Canada",
+        "Japan"
+      ],
+      "answer": [
+        "Japan"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن ضبط پس از پاسخ: A: Where are you from? B: I'm from Japan.",
+      "error_codes": [
+        "meaning_recall",
+        "detail_recognition"
+      ],
+      "role": "primary",
+      "media_ref": "audio/d16-a05.mp3"
+    },
+    {
+      "item_id": "A06",
+      "objective_id": "EN-PREA1-ORIGIN-L",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "گوش کن و کشور را انتخاب کن.",
+      "stimulus": "D16-A06",
+      "choices": [
+        "Canada",
+        "Japan",
+        "Italy"
+      ],
+      "answer": [
+        "Canada"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن ضبط پس از پاسخ: A: Where are you from? B: I'm from Canada.",
+      "error_codes": [
+        "meaning_recall",
+        "detail_recognition"
+      ],
+      "role": "primary",
+      "media_ref": "audio/d16-a06.mp3"
+    },
+    {
+      "item_id": "A07",
+      "objective_id": "EN-PREA1-NAME-L",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "گوش کن و نام را انتخاب کن.",
+      "stimulus": "D16-A07",
+      "choices": [
+        "Ada",
+        "Ben",
+        "Mia"
+      ],
+      "answer": [
+        "Mia"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن ضبط پس از پاسخ: A: What's your name? B: My name is Mia.",
+      "error_codes": [
+        "meaning_recall",
+        "detail_recognition"
+      ],
+      "role": "review",
+      "media_ref": "audio/d16-a07.mp3"
+    },
+    {
+      "item_id": "A08",
+      "objective_id": "EN-PREA1-GREETING-L",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "گوش کن: ۱ سلام، ۲ خداحافظی.",
+      "stimulus": "D16-A08",
+      "choices": [
+        "1",
+        "2"
+      ],
+      "answer": [
+        "2"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن ضبط پس از پاسخ: A: Goodbye! B: Goodbye!",
+      "error_codes": [
+        "meaning_recall",
+        "sound_confusion"
+      ],
+      "role": "review",
+      "media_ref": "audio/d16-a08.mp3"
+    }
+  ]
+}

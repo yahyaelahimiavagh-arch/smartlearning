@@ -1,0 +1,238 @@
+{
+  "schema_version": 1,
+  "lesson_id": "EN-PREA1-017",
+  "locales": {
+    "en": {
+      "sections": {
+        "0": "Today give your country of origin in one short sentence. Use a fictional role if you prefer; your real personal information is not required.",
+        "2": "The pattern has three parts: I'm, from, then the country. Change only the country and keep the first two parts fixed.",
+        "4": "Do not omit from in this pattern. I'm Japan does not meet today's goal; use I'm from Japan.",
+        "5": "Make three country cards, shuffle them and say the sentence aloud each time. Intelligibility matters; accent imitation is not required and there is no automatic score."
+      },
+      "items": {
+        "P01": {
+          "instruction": "Say your origin aloud using the country on the card.",
+          "feedback": "Model response (no automatic score): I'm from Canada."
+        },
+        "P02": {
+          "instruction": "Say your origin aloud using the country on the card.",
+          "feedback": "Model response (no automatic score): I'm from Japan."
+        },
+        "P03": {
+          "instruction": "Say your origin aloud using the country on the card.",
+          "feedback": "Model response (no automatic score): I'm from Italy."
+        },
+        "P04": {
+          "instruction": "Introduce yourself using the name on the card.",
+          "feedback": "Model response (no automatic score): My name is Ada."
+        },
+        "P05": {
+          "instruction": "Say an appropriate reply aloud.",
+          "feedback": "Model response (no automatic score): Hi! / Hello!"
+        },
+        "A01": {
+          "instruction": "Say your origin aloud using the country on the card.",
+          "feedback": "Model response (no automatic score): I'm from Italy."
+        },
+        "A02": {
+          "instruction": "Say your origin aloud using the country on the card.",
+          "feedback": "Model response (no automatic score): I'm from Canada."
+        },
+        "A03": {
+          "instruction": "Say your origin aloud using the country on the card.",
+          "feedback": "Model response (no automatic score): I'm from Japan."
+        },
+        "A04": {
+          "instruction": "Say your origin aloud using the country on the card.",
+          "feedback": "Model response (no automatic score): I'm from Canada."
+        },
+        "A05": {
+          "instruction": "Introduce yourself using the name on the card.",
+          "feedback": "Model response (no automatic score): My name is Leo."
+        },
+        "A06": {
+          "instruction": "Say an appropriate reply aloud.",
+          "feedback": "Model response (no automatic score): Goodbye!"
+        },
+        "A07": {
+          "instruction": "Listen and choose the country.",
+          "feedback": "Transcript after answering: A: Where are you from? B: I'm from Italy."
+        }
+      }
+    },
+    "tr": {
+      "sections": {
+        "0": "Bugün hangi ülkeden olduğunu kısa bir cümleyle söyle. İstersen kurgusal bir rol kullan; gerçek kişisel bilgi gerekmez.",
+        "2": "Kalıp üç bölümden oluşur: I'm, from, ardından ülke. Yalnızca ülkeyi değiştir; ilk iki bölümü sabit tut.",
+        "4": "Bu kalıpta from'u atlama. I'm Japan bugünkü hedefe uygun değil; I'm from Japan de.",
+        "5": "Üç ülke kartı hazırla, karıştır ve her seferinde cümleyi sesli söyle. Anlaşılırlık önemlidir; aksan taklidi gerekmez ve otomatik puan yoktur."
+      },
+      "items": {
+        "P01": {
+          "instruction": "Karttaki ülkeyi kullanarak nereli olduğunu sesli söyle.",
+          "feedback": "Örnek yanıt (otomatik puan yok): I'm from Canada."
+        },
+        "P02": {
+          "instruction": "Karttaki ülkeyi kullanarak nereli olduğunu sesli söyle.",
+          "feedback": "Örnek yanıt (otomatik puan yok): I'm from Japan."
+        },
+        "P03": {
+          "instruction": "Karttaki ülkeyi kullanarak nereli olduğunu sesli söyle.",
+          "feedback": "Örnek yanıt (otomatik puan yok): I'm from Italy."
+        },
+        "P04": {
+          "instruction": "Karttaki adı kullanarak kendini tanıt.",
+          "feedback": "Örnek yanıt (otomatik puan yok): My name is Ada."
+        },
+        "P05": {
+          "instruction": "Uygun yanıtı sesli söyle.",
+          "feedback": "Örnek yanıt (otomatik puan yok): Hi! / Hello!"
+        },
+        "A01": {
+          "instruction": "Karttaki ülkeyi kullanarak nereli olduğunu sesli söyle.",
+          "feedback": "Örnek yanıt (otomatik puan yok): I'm from Italy."
+        },
+        "A02": {
+          "instruction": "Karttaki ülkeyi kullanarak nereli olduğunu sesli söyle.",
+          "feedback": "Örnek yanıt (otomatik puan yok): I'm from Canada."
+        },
+        "A03": {
+          "instruction": "Karttaki ülkeyi kullanarak nereli olduğunu sesli söyle.",
+          "feedback": "Örnek yanıt (otomatik puan yok): I'm from Japan."
+        },
+        "A04": {
+          "instruction": "Karttaki ülkeyi kullanarak nereli olduğunu sesli söyle.",
+          "feedback": "Örnek yanıt (otomatik puan yok): I'm from Canada."
+        },
+        "A05": {
+          "instruction": "Karttaki adı kullanarak kendini tanıt.",
+          "feedback": "Örnek yanıt (otomatik puan yok): My name is Leo."
+        },
+        "A06": {
+          "instruction": "Uygun yanıtı sesli söyle.",
+          "feedback": "Örnek yanıt (otomatik puan yok): Goodbye!"
+        },
+        "A07": {
+          "instruction": "Dinle ve ülkeyi seç.",
+          "feedback": "Yanıttan sonra kayıt metni: A: Where are you from? B: I'm from Italy."
+        }
+      }
+    },
+    "ru": {
+      "sections": {
+        "0": "Сегодня скажи, из какой ты страны, одним коротким предложением. Можно использовать вымышленную роль; личные сведения не нужны.",
+        "2": "В выражении три части: I'm, from и название страны. Меняй только страну, оставляя первые две части неизменными.",
+        "4": "Не пропускай from в этой конструкции. I'm Japan не соответствует цели урока; скажи I'm from Japan.",
+        "5": "Сделай три карточки стран, перемешай их и каждый раз произноси предложение вслух. Важна понятность, а не имитация акцента; автоматической оценки нет."
+      },
+      "items": {
+        "P01": {
+          "instruction": "Скажи вслух, откуда ты, используя страну на карточке.",
+          "feedback": "Пример ответа (без автоматической оценки): I'm from Canada."
+        },
+        "P02": {
+          "instruction": "Скажи вслух, откуда ты, используя страну на карточке.",
+          "feedback": "Пример ответа (без автоматической оценки): I'm from Japan."
+        },
+        "P03": {
+          "instruction": "Скажи вслух, откуда ты, используя страну на карточке.",
+          "feedback": "Пример ответа (без автоматической оценки): I'm from Italy."
+        },
+        "P04": {
+          "instruction": "Представься, используя имя на карточке.",
+          "feedback": "Пример ответа (без автоматической оценки): My name is Ada."
+        },
+        "P05": {
+          "instruction": "Произнеси подходящий ответ вслух.",
+          "feedback": "Пример ответа (без автоматической оценки): Hi! / Hello!"
+        },
+        "A01": {
+          "instruction": "Скажи вслух, откуда ты, используя страну на карточке.",
+          "feedback": "Пример ответа (без автоматической оценки): I'm from Italy."
+        },
+        "A02": {
+          "instruction": "Скажи вслух, откуда ты, используя страну на карточке.",
+          "feedback": "Пример ответа (без автоматической оценки): I'm from Canada."
+        },
+        "A03": {
+          "instruction": "Скажи вслух, откуда ты, используя страну на карточке.",
+          "feedback": "Пример ответа (без автоматической оценки): I'm from Japan."
+        },
+        "A04": {
+          "instruction": "Скажи вслух, откуда ты, используя страну на карточке.",
+          "feedback": "Пример ответа (без автоматической оценки): I'm from Canada."
+        },
+        "A05": {
+          "instruction": "Представься, используя имя на карточке.",
+          "feedback": "Пример ответа (без автоматической оценки): My name is Leo."
+        },
+        "A06": {
+          "instruction": "Произнеси подходящий ответ вслух.",
+          "feedback": "Пример ответа (без автоматической оценки): Goodbye!"
+        },
+        "A07": {
+          "instruction": "Послушай и выбери страну.",
+          "feedback": "Текст записи после ответа: A: Where are you from? B: I'm from Italy."
+        }
+      }
+    },
+    "zh-Hans": {
+      "sections": {
+        "0": "今天用一个简短句子介绍来自哪个国家。可以使用虚构角色，无需提供真实个人信息。",
+        "2": "句型有三部分：I'm、from 和国家名。只替换国家名，前两部分保持不变。",
+        "4": "不要省略 from。I'm Japan 不符合今天的目标；应说 I'm from Japan。",
+        "5": "制作三张国家卡片，打乱顺序，每次大声说出句子。发音清晰即可，不必模仿口音，也不自动评分。"
+      },
+      "items": {
+        "P01": {
+          "instruction": "用卡片上的国家大声说出自己来自哪里。",
+          "feedback": "参考回答（不自动评分）：I'm from Canada."
+        },
+        "P02": {
+          "instruction": "用卡片上的国家大声说出自己来自哪里。",
+          "feedback": "参考回答（不自动评分）：I'm from Japan."
+        },
+        "P03": {
+          "instruction": "用卡片上的国家大声说出自己来自哪里。",
+          "feedback": "参考回答（不自动评分）：I'm from Italy."
+        },
+        "P04": {
+          "instruction": "用卡片上的名字介绍自己。",
+          "feedback": "参考回答（不自动评分）：My name is Ada."
+        },
+        "P05": {
+          "instruction": "大声说出恰当的回答。",
+          "feedback": "参考回答（不自动评分）：Hi! / Hello!"
+        },
+        "A01": {
+          "instruction": "用卡片上的国家大声说出自己来自哪里。",
+          "feedback": "参考回答（不自动评分）：I'm from Italy."
+        },
+        "A02": {
+          "instruction": "用卡片上的国家大声说出自己来自哪里。",
+          "feedback": "参考回答（不自动评分）：I'm from Canada."
+        },
+        "A03": {
+          "instruction": "用卡片上的国家大声说出自己来自哪里。",
+          "feedback": "参考回答（不自动评分）：I'm from Japan."
+        },
+        "A04": {
+          "instruction": "用卡片上的国家大声说出自己来自哪里。",
+          "feedback": "参考回答（不自动评分）：I'm from Canada."
+        },
+        "A05": {
+          "instruction": "用卡片上的名字介绍自己。",
+          "feedback": "参考回答（不自动评分）：My name is Leo."
+        },
+        "A06": {
+          "instruction": "大声说出恰当的回答。",
+          "feedback": "参考回答（不自动评分）：Goodbye!"
+        },
+        "A07": {
+          "instruction": "听录音并选择国家。",
+          "feedback": "回答后显示录音文本：A: Where are you from? B: I'm from Italy."
+        }
+      }
+    }
+  }
+}

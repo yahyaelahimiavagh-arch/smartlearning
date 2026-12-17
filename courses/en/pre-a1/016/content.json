@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "course_id": "en",
+  "lesson_id": "EN-PREA1-016",
+  "content_version": 1,
+  "sections": [
+    {
+      "kind": "explanation",
+      "lang": "fa",
+      "text": "امروز پرسش دربارهٔ کشور و پاسخ کوتاه آن را از راه شنیدن تشخیص می‌دهی. فقط سه نام کشور Canada، Japan و Italy هدف این درس هستند."
+    },
+    {
+      "kind": "example",
+      "lang": "en",
+      "text": "A: Where are you from?\nB: I'm from Canada."
+    },
+    {
+      "kind": "explanation",
+      "lang": "fa",
+      "text": "Where are you from? یعنی اهل کجا هستی؟ در پاسخ I'm from، نام کشور پس از from می‌آید. I'm شکل کوتاه I am است؛ فعلاً الگو را یکجا یاد بگیر."
+    },
+    {
+      "kind": "example",
+      "lang": "en",
+      "text": "A: Where are you from?\nB: I'm from Japan.\nB: I'm from Italy."
+    },
+    {
+      "kind": "common_error",
+      "lang": "fa",
+      "text": "پرسش What's your name? دربارهٔ نام است؛ Where are you from? دربارهٔ محل یا کشور است. در پاسخ شنیداری به آخر جمله گوش کن، نه فقط واژهٔ from."
+    },
+    {
+      "kind": "instruction",
+      "lang": "fa",
+      "text": "سه کشور را از حافظه مرور کن. مثال‌ها برای آموزش متنی هستند؛ تا ضبط انسانی آماده شود، آزمون شنیداری امتیاز ندارد."
+    }
+  ]
+}
