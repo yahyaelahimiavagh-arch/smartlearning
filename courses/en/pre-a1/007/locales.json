@@ -24,8 +24,8 @@
           "feedback": "حرف شنیده‌شده B است."
         },
         "P04": {
-          "instruction": "صدا را گوش کن: ۱ = سلام، ۲ = خداحافظی.",
-          "feedback": "Hi: سلام."
+          "instruction": "به گفت‌وگوی کوتاه دو نفر گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+          "feedback": "A: Hi! · B: Hello! — سلام (۱)."
         },
         "P05": {
           "instruction": "شکل کوچک حرف وسط را انتخاب کن.",
@@ -48,8 +48,8 @@
           "feedback": "حرف شنیده‌شده U است."
         },
         "P10": {
-          "instruction": "صدا را گوش کن: ۱ = سلام، ۲ = خداحافظی.",
-          "feedback": "Goodbye: خداحافظی."
+          "instruction": "به گفت‌وگوی کوتاه دو نفر گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+          "feedback": "A: Goodbye! · B: Goodbye! — خداحافظی (۲)."
         },
         "A01": {
           "instruction": "شکل کوچک حرف وسط را انتخاب کن.",
@@ -76,12 +76,12 @@
           "feedback": "حرف شنیده‌شده P است."
         },
         "A07": {
-          "instruction": "صدا را گوش کن: ۱ = سلام، ۲ = خداحافظی.",
-          "feedback": "Hello: سلام."
+          "instruction": "به گفت‌وگوی کوتاه دو نفر گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+          "feedback": "A: Hello! · B: Hi! — سلام (۱)."
         },
         "A08": {
-          "instruction": "صدا را گوش کن: ۱ = سلام، ۲ = خداحافظی.",
-          "feedback": "Goodbye: خداحافظی."
+          "instruction": "به گفت‌وگوی کوتاه دو نفر گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+          "feedback": "A: Goodbye! · B: Goodbye! — خداحافظی (۲)."
         },
         "A09": {
           "instruction": "شکل بزرگ حرف وسط را انتخاب کن.",
@@ -132,20 +132,20 @@
           "feedback": "حرف شنیده‌شده O است."
         },
         "A21": {
-          "instruction": "صدا را گوش کن: ۱ = سلام، ۲ = خداحافظی.",
-          "feedback": "Hi: سلام."
+          "instruction": "به گفت‌وگوی کوتاه دو نفر گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+          "feedback": "A: Hi! · B: Hello! — سلام (۱)."
         },
         "A22": {
-          "instruction": "صدا را گوش کن: ۱ = سلام، ۲ = خداحافظی.",
-          "feedback": "Goodbye: خداحافظی."
+          "instruction": "به گفت‌وگوی کوتاه دو نفر گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+          "feedback": "A: Goodbye! · B: Goodbye! — خداحافظی (۲)."
         },
         "A23": {
-          "instruction": "صدا را گوش کن: ۱ = سلام، ۲ = خداحافظی.",
-          "feedback": "Hello: سلام."
+          "instruction": "به گفت‌وگوی کوتاه دو نفر گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+          "feedback": "A: Hello! · B: Hi! — سلام (۱)."
         },
         "A24": {
-          "instruction": "صدا را گوش کن: ۱ = سلام، ۲ = خداحافظی.",
-          "feedback": "Goodbye: خداحافظی."
+          "instruction": "به گفت‌وگوی کوتاه دو نفر گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+          "feedback": "A: Goodbye! · B: Goodbye! — خداحافظی (۲)."
         }
       }
     },
@@ -171,8 +171,8 @@
           "feedback": "The spoken letter is B."
         },
         "P04": {
-          "instruction": "Listen: 1 = greeting, 2 = farewell.",
-          "feedback": "Hi: greeting."
+          "instruction": "Listen to the short exchange: 1 = greeting, 2 = farewell.",
+          "feedback": "A: Hi! · B: Hello! — greeting (1)."
         },
         "P05": {
           "instruction": "Choose the lowercase form of the middle letter.",
@@ -195,8 +195,8 @@
           "feedback": "The spoken letter is U."
         },
         "P10": {
-          "instruction": "Listen: 1 = greeting, 2 = farewell.",
-          "feedback": "Goodbye: farewell."
+          "instruction": "Listen to the short exchange: 1 = greeting, 2 = farewell.",
+          "feedback": "A: Goodbye! · B: Goodbye! — farewell (2)."
         },
         "A01": {
           "instruction": "Choose the lowercase form of the middle letter.",
@@ -223,12 +223,12 @@
           "feedback": "The spoken letter is P."
         },
         "A07": {
-          "instruction": "Listen: 1 = greeting, 2 = farewell.",
-          "feedback": "Hello: greeting."
+          "instruction": "Listen to the short exchange: 1 = greeting, 2 = farewell.",
+          "feedback": "A: Hello! · B: Hi! — greeting (1)."
         },
         "A08": {
-          "instruction": "Listen: 1 = greeting, 2 = farewell.",
-          "feedback": "Goodbye: farewell."
+          "instruction": "Listen to the short exchange: 1 = greeting, 2 = farewell.",
+          "feedback": "A: Goodbye! · B: Goodbye! — farewell (2)."
         },
         "A09": {
           "instruction": "Choose the uppercase form of the middle letter.",
@@ -279,20 +279,20 @@
           "feedback": "The spoken letter is O."
         },
         "A21": {
-          "instruction": "Listen: 1 = greeting, 2 = farewell.",
-          "feedback": "Hi: greeting."
+          "instruction": "Listen to the short exchange: 1 = greeting, 2 = farewell.",
+          "feedback": "A: Hi! · B: Hello! — greeting (1)."
         },
         "A22": {
-          "instruction": "Listen: 1 = greeting, 2 = farewell.",
-          "feedback": "Goodbye: farewell."
+          "instruction": "Listen to the short exchange: 1 = greeting, 2 = farewell.",
+          "feedback": "A: Goodbye! · B: Goodbye! — farewell (2)."
         },
         "A23": {
-          "instruction": "Listen: 1 = greeting, 2 = farewell.",
-          "feedback": "Hello: greeting."
+          "instruction": "Listen to the short exchange: 1 = greeting, 2 = farewell.",
+          "feedback": "A: Hello! · B: Hi! — greeting (1)."
         },
         "A24": {
-          "instruction": "Listen: 1 = greeting, 2 = farewell.",
-          "feedback": "Goodbye: farewell."
+          "instruction": "Listen to the short exchange: 1 = greeting, 2 = farewell.",
+          "feedback": "A: Goodbye! · B: Goodbye! — farewell (2)."
         }
       }
     },
@@ -318,8 +318,8 @@
           "feedback": "Duyulan harf B."
         },
         "P04": {
-          "instruction": "Dinle: 1 = selam, 2 = veda.",
-          "feedback": "Hi: selam."
+          "instruction": "Kısa karşılıklı konuşmayı dinle: 1 = selam, 2 = veda.",
+          "feedback": "A: Hi! · B: Hello! — selam (1)."
         },
         "P05": {
           "instruction": "Ortadaki harfin küçük biçimini seç.",
@@ -342,8 +342,8 @@
           "feedback": "Duyulan harf U."
         },
         "P10": {
-          "instruction": "Dinle: 1 = selam, 2 = veda.",
-          "feedback": "Goodbye: veda."
+          "instruction": "Kısa karşılıklı konuşmayı dinle: 1 = selam, 2 = veda.",
+          "feedback": "A: Goodbye! · B: Goodbye! — veda (2)."
         },
         "A01": {
           "instruction": "Ortadaki harfin küçük biçimini seç.",
@@ -370,12 +370,12 @@
           "feedback": "Duyulan harf P."
         },
         "A07": {
-          "instruction": "Dinle: 1 = selam, 2 = veda.",
-          "feedback": "Hello: selam."
+          "instruction": "Kısa karşılıklı konuşmayı dinle: 1 = selam, 2 = veda.",
+          "feedback": "A: Hello! · B: Hi! — selam (1)."
         },
         "A08": {
-          "instruction": "Dinle: 1 = selam, 2 = veda.",
-          "feedback": "Goodbye: veda."
+          "instruction": "Kısa karşılıklı konuşmayı dinle: 1 = selam, 2 = veda.",
+          "feedback": "A: Goodbye! · B: Goodbye! — veda (2)."
         },
         "A09": {
           "instruction": "Ortadaki harfin büyük biçimini seç.",
@@ -426,20 +426,20 @@
           "feedback": "Duyulan harf O."
         },
         "A21": {
-          "instruction": "Dinle: 1 = selam, 2 = veda.",
-          "feedback": "Hi: selam."
+          "instruction": "Kısa karşılıklı konuşmayı dinle: 1 = selam, 2 = veda.",
+          "feedback": "A: Hi! · B: Hello! — selam (1)."
         },
         "A22": {
-          "instruction": "Dinle: 1 = selam, 2 = veda.",
-          "feedback": "Goodbye: veda."
+          "instruction": "Kısa karşılıklı konuşmayı dinle: 1 = selam, 2 = veda.",
+          "feedback": "A: Goodbye! · B: Goodbye! — veda (2)."
         },
         "A23": {
-          "instruction": "Dinle: 1 = selam, 2 = veda.",
-          "feedback": "Hello: selam."
+          "instruction": "Kısa karşılıklı konuşmayı dinle: 1 = selam, 2 = veda.",
+          "feedback": "A: Hello! · B: Hi! — selam (1)."
         },
         "A24": {
-          "instruction": "Dinle: 1 = selam, 2 = veda.",
-          "feedback": "Goodbye: veda."
+          "instruction": "Kısa karşılıklı konuşmayı dinle: 1 = selam, 2 = veda.",
+          "feedback": "A: Goodbye! · B: Goodbye! — veda (2)."
         }
       }
     },
@@ -465,8 +465,8 @@
           "feedback": "Прозвучала буква B."
         },
         "P04": {
-          "instruction": "Послушай: 1 = приветствие, 2 = прощание.",
-          "feedback": "Hi: приветствие."
+          "instruction": "Послушай короткий обмен репликами: 1 = приветствие, 2 = прощание.",
+          "feedback": "A: Hi! · B: Hello! — приветствие (1)."
         },
         "P05": {
           "instruction": "Выбери строчную форму средней буквы.",
@@ -489,8 +489,8 @@
           "feedback": "Прозвучала буква U."
         },
         "P10": {
-          "instruction": "Послушай: 1 = приветствие, 2 = прощание.",
-          "feedback": "Goodbye: прощание."
+          "instruction": "Послушай короткий обмен репликами: 1 = приветствие, 2 = прощание.",
+          "feedback": "A: Goodbye! · B: Goodbye! — прощание (2)."
         },
         "A01": {
           "instruction": "Выбери строчную форму средней буквы.",
@@ -517,12 +517,12 @@
           "feedback": "Прозвучала буква P."
         },
         "A07": {
-          "instruction": "Послушай: 1 = приветствие, 2 = прощание.",
-          "feedback": "Hello: приветствие."
+          "instruction": "Послушай короткий обмен репликами: 1 = приветствие, 2 = прощание.",
+          "feedback": "A: Hello! · B: Hi! — приветствие (1)."
         },
         "A08": {
-          "instruction": "Послушай: 1 = приветствие, 2 = прощание.",
-          "feedback": "Goodbye: прощание."
+          "instruction": "Послушай короткий обмен репликами: 1 = приветствие, 2 = прощание.",
+          "feedback": "A: Goodbye! · B: Goodbye! — прощание (2)."
         },
         "A09": {
           "instruction": "Выбери заглавную форму средней буквы.",
@@ -573,20 +573,20 @@
           "feedback": "Прозвучала буква O."
         },
         "A21": {
-          "instruction": "Послушай: 1 = приветствие, 2 = прощание.",
-          "feedback": "Hi: приветствие."
+          "instruction": "Послушай короткий обмен репликами: 1 = приветствие, 2 = прощание.",
+          "feedback": "A: Hi! · B: Hello! — приветствие (1)."
         },
         "A22": {
-          "instruction": "Послушай: 1 = приветствие, 2 = прощание.",
-          "feedback": "Goodbye: прощание."
+          "instruction": "Послушай короткий обмен репликами: 1 = приветствие, 2 = прощание.",
+          "feedback": "A: Goodbye! · B: Goodbye! — прощание (2)."
         },
         "A23": {
-          "instruction": "Послушай: 1 = приветствие, 2 = прощание.",
-          "feedback": "Hello: приветствие."
+          "instruction": "Послушай короткий обмен репликами: 1 = приветствие, 2 = прощание.",
+          "feedback": "A: Hello! · B: Hi! — приветствие (1)."
         },
         "A24": {
-          "instruction": "Послушай: 1 = приветствие, 2 = прощание.",
-          "feedback": "Goodbye: прощание."
+          "instruction": "Послушай короткий обмен репликами: 1 = приветствие, 2 = прощание.",
+          "feedback": "A: Goodbye! · B: Goodbye! — прощание (2)."
         }
       }
     },
@@ -612,8 +612,8 @@
           "feedback": "听到的是字母 B。"
         },
         "P04": {
-          "instruction": "听音频：1 = 问候，2 = 告别。",
-          "feedback": "Hi：问候。"
+          "instruction": "听简短的双人对话：1 = 问候，2 = 告别。",
+          "feedback": "A: Hi! · B: Hello! — 问候（1）。"
         },
         "P05": {
           "instruction": "选择中间字母的小写形式。",
@@ -636,8 +636,8 @@
           "feedback": "听到的是字母 U。"
         },
         "P10": {
-          "instruction": "听音频：1 = 问候，2 = 告别。",
-          "feedback": "Goodbye：告别。"
+          "instruction": "听简短的双人对话：1 = 问候，2 = 告别。",
+          "feedback": "A: Goodbye! · B: Goodbye! — 告别（2）。"
         },
         "A01": {
           "instruction": "选择中间字母的小写形式。",
@@ -664,12 +664,12 @@
           "feedback": "听到的是字母 P。"
         },
         "A07": {
-          "instruction": "听音频：1 = 问候，2 = 告别。",
-          "feedback": "Hello：问候。"
+          "instruction": "听简短的双人对话：1 = 问候，2 = 告别。",
+          "feedback": "A: Hello! · B: Hi! — 问候（1）。"
         },
         "A08": {
-          "instruction": "听音频：1 = 问候，2 = 告别。",
-          "feedback": "Goodbye：告别。"
+          "instruction": "听简短的双人对话：1 = 问候，2 = 告别。",
+          "feedback": "A: Goodbye! · B: Goodbye! — 告别（2）。"
         },
         "A09": {
           "instruction": "选择中间字母的大写形式。",
@@ -720,20 +720,20 @@
           "feedback": "听到的是字母 O。"
         },
         "A21": {
-          "instruction": "听音频：1 = 问候，2 = 告别。",
-          "feedback": "Hi：问候。"
+          "instruction": "听简短的双人对话：1 = 问候，2 = 告别。",
+          "feedback": "A: Hi! · B: Hello! — 问候（1）。"
         },
         "A22": {
-          "instruction": "听音频：1 = 问候，2 = 告别。",
-          "feedback": "Goodbye：告别。"
+          "instruction": "听简短的双人对话：1 = 问候，2 = 告别。",
+          "feedback": "A: Goodbye! · B: Goodbye! — 告别（2）。"
         },
         "A23": {
-          "instruction": "听音频：1 = 问候，2 = 告别。",
-          "feedback": "Hello：问候。"
+          "instruction": "听简短的双人对话：1 = 问候，2 = 告别。",
+          "feedback": "A: Hello! · B: Hi! — 问候（1）。"
         },
         "A24": {
-          "instruction": "听音频：1 = 问候，2 = 告别。",
-          "feedback": "Goodbye：告别。"
+          "instruction": "听简短的双人对话：1 = 问候，2 = 告别。",
+          "feedback": "A: Goodbye! · B: Goodbye! — 告别（2）。"
         }
       }
     }

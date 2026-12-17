@@ -32,7 +32,7 @@
     {
       "kind": "example",
       "lang": "en",
-      "text": "Hello · Hi · Goodbye"
+      "text": "A: Hi!   B: Hello!\nA: Goodbye!   B: Goodbye!"
     },
     {
       "kind": "common_error",

@@ -12,6 +12,7 @@ for(const k of langs)locales[k]=JSON.parse(read("web/locales/"+k+".json"));
 const questionKeys=JSON.parse(read("web/locales/question-keys.json"));
 const report=JSON.parse(read("courses/en/pre-a1/audio-source/p11-generated.json"));
 if(report.schema_version!==1||report.clips.length!==58||new Set(report.clips.map(x=>x.path)).size!==58)throw Error("Missing verified media report");
+const source=JSON.parse(read("courses/en/pre-a1/audio-source/p11-clips.json"));if(report.source_manifest_sha256!==hash(raw("courses/en/pre-a1/audio-source/p11-clips.json"))||source.clips.length!==58||source.clips.filter(x=>x.exchange?.length===2).length!==24||report.clips.filter(x=>x.exchange?.length===2).length!==24)throw Error("Exchange provenance mismatch");
 const used=new Set();
 for(let d=1;d<=7;d++){
  const dir="courses/en/pre-a1/"+String(d).padStart(3,"0")+"/",bundle={};

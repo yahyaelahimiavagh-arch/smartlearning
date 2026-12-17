@@ -9,7 +9,7 @@
       "objective_id": "EN-PREA1-GREETING-L",
       "objective_version": 1,
       "type": "choice",
-      "instruction": "صدا را گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+      "instruction": "به گفت‌وگوی کوتاه دو نفر گوش کن: ۱ = سلام، ۲ = خداحافظی.",
       "stimulus": "P-6-01",
       "choices": [
         "1",
@@ -20,7 +20,7 @@
       ],
       "rubric": [],
       "weight": 1,
-      "feedback": "Hello: سلام.",
+      "feedback": "A: Hello! · B: Hi! — سلام (۱).",
       "error_codes": [
         "meaning_recall"
       ],
@@ -32,7 +32,7 @@
       "objective_id": "EN-PREA1-GREETING-L",
       "objective_version": 1,
       "type": "choice",
-      "instruction": "صدا را گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+      "instruction": "به گفت‌وگوی کوتاه دو نفر گوش کن: ۱ = سلام، ۲ = خداحافظی.",
       "stimulus": "P-6-02",
       "choices": [
         "2",
@@ -43,7 +43,7 @@
       ],
       "rubric": [],
       "weight": 1,
-      "feedback": "Goodbye: خداحافظی.",
+      "feedback": "A: Goodbye! · B: Goodbye! — خداحافظی (۲).",
       "error_codes": [
         "meaning_recall"
       ],
@@ -55,7 +55,7 @@
       "objective_id": "EN-PREA1-GREETING-L",
       "objective_version": 1,
       "type": "choice",
-      "instruction": "صدا را گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+      "instruction": "به گفت‌وگوی کوتاه دو نفر گوش کن: ۱ = سلام، ۲ = خداحافظی.",
       "stimulus": "P-6-03",
       "choices": [
         "1",
@@ -66,7 +66,7 @@
       ],
       "rubric": [],
       "weight": 1,
-      "feedback": "Hi: سلام.",
+      "feedback": "A: Hi! · B: Hello! — سلام (۱).",
       "error_codes": [
         "meaning_recall"
       ],
@@ -78,7 +78,7 @@
       "objective_id": "EN-PREA1-GREETING-L",
       "objective_version": 1,
       "type": "choice",
-      "instruction": "صدا را گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+      "instruction": "به گفت‌وگوی کوتاه دو نفر گوش کن: ۱ = سلام، ۲ = خداحافظی.",
       "stimulus": "P-6-04",
       "choices": [
         "2",
@@ -89,7 +89,7 @@
       ],
       "rubric": [],
       "weight": 1,
-      "feedback": "Hi: سلام.",
+      "feedback": "A: Hi! · B: Hello! — سلام (۱).",
       "error_codes": [
         "meaning_recall"
       ],
@@ -101,7 +101,7 @@
       "objective_id": "EN-PREA1-GREETING-L",
       "objective_version": 1,
       "type": "choice",
-      "instruction": "صدا را گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+      "instruction": "به گفت‌وگوی کوتاه دو نفر گوش کن: ۱ = سلام، ۲ = خداحافظی.",
       "stimulus": "P-6-05",
       "choices": [
         "1",
@@ -112,7 +112,7 @@
       ],
       "rubric": [],
       "weight": 1,
-      "feedback": "Goodbye: خداحافظی.",
+      "feedback": "A: Goodbye! · B: Goodbye! — خداحافظی (۲).",
       "error_codes": [
         "meaning_recall"
       ],
@@ -124,7 +124,7 @@
       "objective_id": "EN-PREA1-GREETING-L",
       "objective_version": 1,
       "type": "choice",
-      "instruction": "صدا را گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+      "instruction": "به گفت‌وگوی کوتاه دو نفر گوش کن: ۱ = سلام، ۲ = خداحافظی.",
       "stimulus": "P-6-06",
       "choices": [
         "2",
@@ -135,7 +135,7 @@
       ],
       "rubric": [],
       "weight": 1,
-      "feedback": "Hello: سلام.",
+      "feedback": "A: Hello! · B: Hi! — سلام (۱).",
       "error_codes": [
         "meaning_recall"
       ],

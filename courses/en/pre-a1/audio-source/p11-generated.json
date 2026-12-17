@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "engine": "eSpeak NG text-to-speech: 1.52.0  Data at: /data/data/com.termux/files/usr/share/espeak-ng-data",
-  "source_manifest_sha256": "89dc4093967e0f9401cbc1231c8bed4694049d8601c502ad16539f57c522cd40",
-  "provenance": "synthetic speech; phoneme output and decoding verified; not independently listening-reviewed",
+  "source_manifest_sha256": "eac5aafe1a5252fa94c0cb5662ea313ce5220af4f20d34fe9098f614df1b12ca",
+  "provenance": "34 original synthetic letter clips; 24 two-turn greeting exchanges assembled from original independently partitioned synthetic recordings, original byte hashes and MPEG frames checked; actual browser verification pending; no independent human listening review",
   "clips": [
     {
       "path": "courses/en/pre-a1/005/audio/c5p01.mp3",
@@ -188,145 +188,241 @@
       "path": "courses/en/pre-a1/006/audio/c6p01.mp3",
       "expected": "Hello",
       "voice": "en-gb",
-      "ipa": "həlˈəʊ",
-      "duration_seconds": 1.37093,
-      "bytes": 5869,
-      "sha256": "ade86017f9828ab3b6a7991f49491a86ccb15dcbc2cb6fa98b472488b54899a6"
+      "ipa": "həlˈəʊ | hˈaɪ",
+      "duration_seconds": 2.6122448979591835,
+      "bytes": 10449,
+      "sha256": "4a07f55a2164345a32673902ab89b8cb0d8ae384a5b6bf395dacce2d2874814c",
+      "exchange": [
+        "Hello",
+        "Hi"
+      ],
+      "reply_source": "c6p03",
+      "composition": "two original synthetic turns, metadata frames removed"
     },
     {
       "path": "courses/en/pre-a1/006/audio/c6p02.mp3",
       "expected": "Goodbye",
       "voice": "en-gb",
-      "ipa": "ɡʊdbˈaɪ",
-      "duration_seconds": 1.451519,
-      "bytes": 6183,
-      "sha256": "fe277aca64eabb1ea4084a87968cd98b41d8cbe62a6dcb1e6011daab61d1586e"
+      "ipa": "ɡʊdbˈaɪ | ɡʊdbˈaɪ",
+      "duration_seconds": 3.030204081632653,
+      "bytes": 12121,
+      "sha256": "a2683a46010f6d2ae442225a813ff58f754e0d1189ce254907155d4c9c5b0d65",
+      "exchange": [
+        "Goodbye",
+        "Goodbye"
+      ],
+      "reply_source": "c6p05",
+      "composition": "two original synthetic turns, metadata frames removed"
     },
     {
       "path": "courses/en/pre-a1/006/audio/c6p03.mp3",
       "expected": "Hi",
       "voice": "en-gb",
-      "ipa": "hˈaɪ",
-      "duration_seconds": 1.158549,
-      "bytes": 5034,
-      "sha256": "0f485eef442126a838a74704f39aaf3c397cb9fe457a5c606ba2d596bacc2b90"
+      "ipa": "hˈaɪ | həlˈəʊ",
+      "duration_seconds": 2.56,
+      "bytes": 10240,
+      "sha256": "6987c7b12e4b485fc1731db90d4fe1f9919ebfa6779ea84a9a561a400abb2a4e",
+      "exchange": [
+        "Hi",
+        "Hello"
+      ],
+      "reply_source": "c6p06",
+      "composition": "two original synthetic turns, metadata frames removed"
     },
     {
       "path": "courses/en/pre-a1/006/audio/c6p04.mp3",
       "expected": "Hi",
       "voice": "en-gb",
-      "ipa": "hˈaɪ",
-      "duration_seconds": 1.103039,
-      "bytes": 4825,
-      "sha256": "dba918ff6f3fb505639260d8500e0629ac112e912873af82daa63af428a16bb4"
+      "ipa": "hˈaɪ | həlˈəʊ",
+      "duration_seconds": 2.56,
+      "bytes": 10240,
+      "sha256": "08fa7168a258599d80aef2d08e059b9d8fe67f37f22b904d42a382476ab19bf3",
+      "exchange": [
+        "Hi",
+        "Hello"
+      ],
+      "reply_source": "c6p01",
+      "composition": "two original synthetic turns, metadata frames removed"
     },
     {
       "path": "courses/en/pre-a1/006/audio/c6p05.mp3",
       "expected": "Goodbye",
       "voice": "en-gb",
-      "ipa": "ɡʊdbˈaɪ",
-      "duration_seconds": 1.500771,
-      "bytes": 6392,
-      "sha256": "3d95ef744219ee7f1e37bb57ff1b531ab910065c70871d850dfa32b303f96229"
+      "ipa": "ɡʊdbˈaɪ | ɡʊdbˈaɪ",
+      "duration_seconds": 3.030204081632653,
+      "bytes": 12121,
+      "sha256": "9907d18c350298ba613a65fd108be71635925507fbca452212404f226543311a",
+      "exchange": [
+        "Goodbye",
+        "Goodbye"
+      ],
+      "reply_source": "c6p02",
+      "composition": "two original synthetic turns, metadata frames removed"
     },
     {
       "path": "courses/en/pre-a1/006/audio/c6p06.mp3",
       "expected": "Hello",
       "voice": "en-gb",
-      "ipa": "həlˈəʊ",
-      "duration_seconds": 1.317823,
-      "bytes": 5660,
-      "sha256": "1ff8c4759a2ac2d7599e83cedbf6543f6ca31259b9a229dfa3c3459638c0b24b"
+      "ipa": "həlˈəʊ | hˈaɪ",
+      "duration_seconds": 2.507755102040816,
+      "bytes": 10031,
+      "sha256": "fb24a96ef1f7561a4cde98a74718ea162e4fc049732fbdefb38fb287bd5cfcfa",
+      "exchange": [
+        "Hello",
+        "Hi"
+      ],
+      "reply_source": "c6p04",
+      "composition": "two original synthetic turns, metadata frames removed"
     },
     {
       "path": "courses/en/pre-a1/006/audio/c6a01.mp3",
       "expected": "Goodbye",
       "voice": "en-us",
-      "ipa": "ɡʊdbˈaɪ",
-      "duration_seconds": 1.431202,
-      "bytes": 6078,
-      "sha256": "9426d942c79283d449c69de71110b23d966270cf95046972b8b3263553c71398"
+      "ipa": "ɡʊdbˈaɪ | ɡʊdbˈaɪ",
+      "duration_seconds": 2.7689795918367346,
+      "bytes": 11075,
+      "sha256": "4b83407f994a6efc126b0154bd343e4f30708605f3d1373cc52ec436b119ea10",
+      "exchange": [
+        "Goodbye",
+        "Goodbye"
+      ],
+      "reply_source": "c6a04",
+      "composition": "two original synthetic turns, metadata frames removed"
     },
     {
       "path": "courses/en/pre-a1/006/audio/c6a02.mp3",
       "expected": "Hi",
       "voice": "en-us",
-      "ipa": "hˈaɪ",
-      "duration_seconds": 1.166077,
-      "bytes": 5034,
-      "sha256": "440f4e6569d0aa777fc4415fbc33d8618440d68dbfb7812b3a7b845c5c1cb74f"
+      "ipa": "hˈaɪ | həlˈoʊ",
+      "duration_seconds": 2.4816326530612245,
+      "bytes": 9927,
+      "sha256": "018613bab877fe15bf1b4a0f39b32cde8faeb311b20d81b26b4c2f3cf0476492",
+      "exchange": [
+        "Hi",
+        "Hello"
+      ],
+      "reply_source": "c6a03",
+      "composition": "two original synthetic turns, metadata frames removed"
     },
     {
       "path": "courses/en/pre-a1/006/audio/c6a03.mp3",
       "expected": "Hello",
       "voice": "en-us",
-      "ipa": "həlˈoʊ",
-      "duration_seconds": 1.22644,
-      "bytes": 5347,
-      "sha256": "6486cea67295a29e7ac1d3c4acc6b1461706ebc3e1ab356d0a6105989f885d11"
+      "ipa": "həlˈoʊ | hˈaɪ",
+      "duration_seconds": 2.4816326530612245,
+      "bytes": 9927,
+      "sha256": "0b498e601d71ba40588cfff08a968e9e7f6c7d9c9295729eed11859ea28a37e5",
+      "exchange": [
+        "Hello",
+        "Hi"
+      ],
+      "reply_source": "c6a06",
+      "composition": "two original synthetic turns, metadata frames removed"
     },
     {
       "path": "courses/en/pre-a1/006/audio/c6a04.mp3",
       "expected": "Goodbye",
       "voice": "en-us",
-      "ipa": "ɡʊdbˈaɪ",
-      "duration_seconds": 1.258277,
-      "bytes": 5451,
-      "sha256": "ac6bde0d2a137d2001a0ec986bf5736e06def476e8d08e2565485eca05383e7b"
+      "ipa": "ɡʊdbˈaɪ | ɡʊdbˈaɪ",
+      "duration_seconds": 2.7689795918367346,
+      "bytes": 11075,
+      "sha256": "cdb72491cfd805a1e5e87af6aa2abb951940c404f7b408f8cc41f96efbb78af5",
+      "exchange": [
+        "Goodbye",
+        "Goodbye"
+      ],
+      "reply_source": "c6a01",
+      "composition": "two original synthetic turns, metadata frames removed"
     },
     {
       "path": "courses/en/pre-a1/006/audio/c6a05.mp3",
       "expected": "Hello",
       "voice": "en-us",
-      "ipa": "həlˈoʊ",
-      "duration_seconds": 1.342766,
-      "bytes": 5765,
-      "sha256": "12197bd3b2205257238f4134f5ce467c54e797b25ad81b0dfdc8d1740af1698e"
+      "ipa": "həlˈoʊ | hˈaɪ",
+      "duration_seconds": 2.5861224489795918,
+      "bytes": 10345,
+      "sha256": "e364065d600902a523c2dc5277bfb7ce8d80407e3970cdf9f3299688604307df",
+      "exchange": [
+        "Hello",
+        "Hi"
+      ],
+      "reply_source": "c6a02",
+      "composition": "two original synthetic turns, metadata frames removed"
     },
     {
       "path": "courses/en/pre-a1/006/audio/c6a06.mp3",
       "expected": "Hi",
       "voice": "en-us",
-      "ipa": "hˈaɪ",
-      "duration_seconds": 1.166213,
-      "bytes": 5034,
-      "sha256": "01eb01b1033ba2d0a3c228d6bd9ff487c695fd1604d8c0506ffec769736c4d7c"
+      "ipa": "hˈaɪ | həlˈoʊ",
+      "duration_seconds": 2.5861224489795918,
+      "bytes": 10345,
+      "sha256": "7ad7e33cf03dcad12d777db3a747665a30e90e033fa60f176d848cace0cee0fc",
+      "exchange": [
+        "Hi",
+        "Hello"
+      ],
+      "reply_source": "c6a09",
+      "composition": "two original synthetic turns, metadata frames removed"
     },
     {
       "path": "courses/en/pre-a1/006/audio/c6a07.mp3",
       "expected": "Goodbye",
       "voice": "en-us",
-      "ipa": "ɡʊdbˈaɪ",
-      "duration_seconds": 1.319048,
-      "bytes": 5660,
-      "sha256": "50bbc42f3c9a04cd2fd83ec944939ca4ae62165478e684323c35c191cdbf00fd"
+      "ipa": "ɡʊdbˈaɪ | ɡʊdbˈaɪ",
+      "duration_seconds": 2.7689795918367346,
+      "bytes": 11075,
+      "sha256": "30ba9d21eaed5e7b04f3a0c4f75d32b0c4b8d5e0f8e0a2435f64af62725bb14a",
+      "exchange": [
+        "Goodbye",
+        "Goodbye"
+      ],
+      "reply_source": "c6a10",
+      "composition": "two original synthetic turns, metadata frames removed"
     },
     {
       "path": "courses/en/pre-a1/006/audio/c6a08.mp3",
       "expected": "Hi",
       "voice": "en-us",
-      "ipa": "hˈaɪ",
-      "duration_seconds": 1.070476,
-      "bytes": 4720,
-      "sha256": "27958132714db3ad2f33c54e3053d8bb20ee7fc055cbb893425946c8359dbd10"
+      "ipa": "hˈaɪ | həlˈoʊ",
+      "duration_seconds": 2.507755102040816,
+      "bytes": 10031,
+      "sha256": "5541376107706c9d31310aa4cdab73583fe0e7506f94f9b661181d4254c30e85",
+      "exchange": [
+        "Hi",
+        "Hello"
+      ],
+      "reply_source": "c6a05",
+      "composition": "two original synthetic turns, metadata frames removed"
     },
     {
       "path": "courses/en/pre-a1/006/audio/c6a09.mp3",
       "expected": "Hello",
       "voice": "en-us",
-      "ipa": "həlˈoʊ",
-      "duration_seconds": 1.33805,
-      "bytes": 5765,
-      "sha256": "ba223525fbbdda71dd27da41f029eba820e271ea32fd560b2e4859f49808a728"
+      "ipa": "həlˈoʊ | hˈaɪ",
+      "duration_seconds": 2.507755102040816,
+      "bytes": 10031,
+      "sha256": "c596e2c33213639a0d4ecdb04637e8eb391f4895736871c258b572680be3c09a",
+      "exchange": [
+        "Hello",
+        "Hi"
+      ],
+      "reply_source": "c6a08",
+      "composition": "two original synthetic turns, metadata frames removed"
     },
     {
       "path": "courses/en/pre-a1/006/audio/c6a10.mp3",
       "expected": "Goodbye",
       "voice": "en-us",
-      "ipa": "ɡʊdbˈaɪ",
-      "duration_seconds": 1.370068,
-      "bytes": 5869,
-      "sha256": "afeb79723f08f08d1b1746ee76c0932de2167ed8df92f6fcbc47033f2d3a9ce1"
+      "ipa": "ɡʊdbˈaɪ | ɡʊdbˈaɪ",
+      "duration_seconds": 2.7689795918367346,
+      "bytes": 11075,
+      "sha256": "44f02bec3822502d2950786a1d3fa2a480fbe7c22691eee979c2c22750ae6397",
+      "exchange": [
+        "Goodbye",
+        "Goodbye"
+      ],
+      "reply_source": "c6a07",
+      "composition": "two original synthetic turns, metadata frames removed"
     },
     {
       "path": "courses/en/pre-a1/006/audio/c6p07.mp3",
@@ -395,10 +491,16 @@
       "path": "courses/en/pre-a1/007/audio/c7p04.mp3",
       "expected": "Hi",
       "voice": "en-gb",
-      "ipa": "hˈaɪ",
-      "duration_seconds": 1.151474,
-      "bytes": 5034,
-      "sha256": "f86be778f4ea34964370716a994b44afe8c7c53c79d6698fccedac028ef65d27"
+      "ipa": "hˈaɪ | həlˈəʊ",
+      "duration_seconds": 2.56,
+      "bytes": 10240,
+      "sha256": "b8b6fe1ece75204d0bc766324d9d708a48e786dfad0871a0d7795a46c4fd4e3a",
+      "exchange": [
+        "Hi",
+        "Hello"
+      ],
+      "reply_source": "c6p06",
+      "composition": "two original synthetic turns, metadata frames removed"
     },
     {
       "path": "courses/en/pre-a1/007/audio/c7p09.mp3",
@@ -413,10 +515,16 @@
       "path": "courses/en/pre-a1/007/audio/c7p10.mp3",
       "expected": "Goodbye",
       "voice": "en-gb",
-      "ipa": "ɡʊdbˈaɪ",
-      "duration_seconds": 1.330703,
-      "bytes": 5765,
-      "sha256": "30d108260a88233b050866531a53b2406be39ab16c34b3ee1ca9b5c7e56a7756"
+      "ipa": "ɡʊdbˈaɪ | ɡʊdbˈaɪ",
+      "duration_seconds": 2.873469387755102,
+      "bytes": 11494,
+      "sha256": "76e952e2b10f36be37b0c94d63a85a6d535af733eb13e624453b22e81cd33e3a",
+      "exchange": [
+        "Goodbye",
+        "Goodbye"
+      ],
+      "reply_source": "c6p02",
+      "composition": "two original synthetic turns, metadata frames removed"
     },
     {
       "path": "courses/en/pre-a1/007/audio/c7a05.mp3",
@@ -440,19 +548,31 @@
       "path": "courses/en/pre-a1/007/audio/c7a07.mp3",
       "expected": "Hello",
       "voice": "en-us",
-      "ipa": "həlˈoʊ",
-      "duration_seconds": 1.342721,
-      "bytes": 5765,
-      "sha256": "af6c95ad0b7d9c87bdf3d7e7b7bf53c5ff5be5c736fda155eda940f3434ba8fb"
+      "ipa": "həlˈoʊ | hˈaɪ",
+      "duration_seconds": 2.6383673469387756,
+      "bytes": 10554,
+      "sha256": "dde1934b36b2bfd19bfaa4e7e6752aa8487ab9fc35102ff933aff26a7c391088",
+      "exchange": [
+        "Hello",
+        "Hi"
+      ],
+      "reply_source": "c7a21",
+      "composition": "two original synthetic turns, metadata frames removed"
     },
     {
       "path": "courses/en/pre-a1/007/audio/c7a08.mp3",
       "expected": "Goodbye",
       "voice": "en-us",
-      "ipa": "ɡʊdbˈaɪ",
-      "duration_seconds": 1.371111,
-      "bytes": 5869,
-      "sha256": "a3a5fa9a1566a76bf15b8b9be84a622fc885583d88609003c7a90101027935e0"
+      "ipa": "ɡʊdbˈaɪ | ɡʊdbˈaɪ",
+      "duration_seconds": 2.8212244897959184,
+      "bytes": 11284,
+      "sha256": "e0a0208b084b3b59982a2b0ba62ed2e0ec21ec8c89c326e1ad9648efe55e25b7",
+      "exchange": [
+        "Goodbye",
+        "Goodbye"
+      ],
+      "reply_source": "c7a22",
+      "composition": "two original synthetic turns, metadata frames removed"
     },
     {
       "path": "courses/en/pre-a1/007/audio/c7a17.mp3",
@@ -494,37 +614,62 @@
       "path": "courses/en/pre-a1/007/audio/c7a21.mp3",
       "expected": "Hi",
       "voice": "en-us",
-      "ipa": "hˈaɪ",
-      "duration_seconds": 1.220635,
-      "bytes": 5243,
-      "sha256": "ae418a00ea603d6c3316480aa07912f141678924d76b7448afac09bd56284314"
+      "ipa": "hˈaɪ | həlˈoʊ",
+      "duration_seconds": 2.507755102040816,
+      "bytes": 10032,
+      "sha256": "13e89cbb14420b0255c2e8d9ba122b64c6218c2ab03afa76ddd9f44b95ff9aea",
+      "exchange": [
+        "Hi",
+        "Hello"
+      ],
+      "reply_source": "c7a23",
+      "composition": "two original synthetic turns, metadata frames removed"
     },
     {
       "path": "courses/en/pre-a1/007/audio/c7a22.mp3",
       "expected": "Goodbye",
       "voice": "en-us",
-      "ipa": "ɡʊdbˈaɪ",
-      "duration_seconds": 1.370113,
-      "bytes": 5869,
-      "sha256": "380183104704f674d95c73a91ddc1a3572d8731f26e0bbde883b48f23f378f89"
+      "ipa": "ɡʊdbˈaɪ | ɡʊdbˈaɪ",
+      "duration_seconds": 2.716734693877551,
+      "bytes": 10866,
+      "sha256": "1599f7fc55445fb4469417cecd50b855a5a8c9c2c2a2f2138d4ef264892f4f56",
+      "exchange": [
+        "Goodbye",
+        "Goodbye"
+      ],
+      "reply_source": "c7a24",
+      "composition": "two original synthetic turns, metadata frames removed"
     },
     {
       "path": "courses/en/pre-a1/007/audio/c7a23.mp3",
       "expected": "Hello",
       "voice": "en-us",
-      "ipa": "həlˈoʊ",
-      "duration_seconds": 1.221406,
-      "bytes": 5243,
-      "sha256": "9ea1fc42cd500924684d8c07e5b93bfa97aa1d3ff22ab922772bb763ead0e41a"
+      "ipa": "həlˈoʊ | hˈaɪ",
+      "duration_seconds": 2.507755102040816,
+      "bytes": 10032,
+      "sha256": "7f8dac08dddd0a6e4856b11689214225dd58c15dcf6cdd0c1bb101c55dcda8f1",
+      "exchange": [
+        "Hello",
+        "Hi"
+      ],
+      "reply_source": "c7a21",
+      "composition": "two original synthetic turns, metadata frames removed"
     },
     {
       "path": "courses/en/pre-a1/007/audio/c7a24.mp3",
       "expected": "Goodbye",
       "voice": "en-us",
-      "ipa": "ɡʊdbˈaɪ",
-      "duration_seconds": 1.265351,
-      "bytes": 5451,
-      "sha256": "431b1a67987e77fd560b38b2d7976eb3e3404f659da502a13dca3e32d89799e3"
+      "ipa": "ɡʊdbˈaɪ | ɡʊdbˈaɪ",
+      "duration_seconds": 2.716734693877551,
+      "bytes": 10866,
+      "sha256": "5788824f1a66721d0a8ecd4dc77f9829010eace5fced26b0744b24059c0bf167",
+      "exchange": [
+        "Goodbye",
+        "Goodbye"
+      ],
+      "reply_source": "c7a08",
+      "composition": "two original synthetic turns, metadata frames removed"
     }
-  ]
+  ],
+  "composition_baseline": "e8b841e613f7dfe4b09e962fa85eb813d1fea42e"
 }

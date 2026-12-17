@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "source_not_rendered",
+  "status": "rendered_two_turn_greetings",
   "clips": [
     {
       "lesson": 5,
@@ -207,160 +207,240 @@
       "path": "audio/c6p01.mp3",
       "item_id": "P01",
       "partition": "practice",
-      "spoken_text": "Hello",
+      "spoken_text": "Hello | Hi",
       "expected": "Hello",
       "voice": "en-gb",
-      "speed": 118
+      "speed": 118,
+      "exchange": [
+        "Hello",
+        "Hi"
+      ],
+      "reply_source": "c6p03"
     },
     {
       "lesson": 6,
       "path": "audio/c6p02.mp3",
       "item_id": "P02",
       "partition": "practice",
-      "spoken_text": "Goodbye",
+      "spoken_text": "Goodbye | Goodbye",
       "expected": "Goodbye",
       "voice": "en-gb",
-      "speed": 123
+      "speed": 123,
+      "exchange": [
+        "Goodbye",
+        "Goodbye"
+      ],
+      "reply_source": "c6p05"
     },
     {
       "lesson": 6,
       "path": "audio/c6p03.mp3",
       "item_id": "P03",
       "partition": "practice",
-      "spoken_text": "Hi",
+      "spoken_text": "Hi | Hello",
       "expected": "Hi",
       "voice": "en-gb",
-      "speed": 128
+      "speed": 128,
+      "exchange": [
+        "Hi",
+        "Hello"
+      ],
+      "reply_source": "c6p06"
     },
     {
       "lesson": 6,
       "path": "audio/c6p04.mp3",
       "item_id": "P04",
       "partition": "practice",
-      "spoken_text": "Hi",
+      "spoken_text": "Hi | Hello",
       "expected": "Hi",
       "voice": "en-gb",
-      "speed": 133
+      "speed": 133,
+      "exchange": [
+        "Hi",
+        "Hello"
+      ],
+      "reply_source": "c6p01"
     },
     {
       "lesson": 6,
       "path": "audio/c6p05.mp3",
       "item_id": "P05",
       "partition": "practice",
-      "spoken_text": "Goodbye",
+      "spoken_text": "Goodbye | Goodbye",
       "expected": "Goodbye",
       "voice": "en-gb",
-      "speed": 118
+      "speed": 118,
+      "exchange": [
+        "Goodbye",
+        "Goodbye"
+      ],
+      "reply_source": "c6p02"
     },
     {
       "lesson": 6,
       "path": "audio/c6p06.mp3",
       "item_id": "P06",
       "partition": "practice",
-      "spoken_text": "Hello",
+      "spoken_text": "Hello | Hi",
       "expected": "Hello",
       "voice": "en-gb",
-      "speed": 123
+      "speed": 123,
+      "exchange": [
+        "Hello",
+        "Hi"
+      ],
+      "reply_source": "c6p04"
     },
     {
       "lesson": 6,
       "path": "audio/c6a01.mp3",
       "item_id": "A01",
       "partition": "assessment",
-      "spoken_text": "Goodbye",
+      "spoken_text": "Goodbye | Goodbye",
       "expected": "Goodbye",
       "voice": "en-us",
-      "speed": 125
+      "speed": 125,
+      "exchange": [
+        "Goodbye",
+        "Goodbye"
+      ],
+      "reply_source": "c6a04"
     },
     {
       "lesson": 6,
       "path": "audio/c6a02.mp3",
       "item_id": "A02",
       "partition": "assessment",
-      "spoken_text": "Hi",
+      "spoken_text": "Hi | Hello",
       "expected": "Hi",
       "voice": "en-us",
-      "speed": 130
+      "speed": 130,
+      "exchange": [
+        "Hi",
+        "Hello"
+      ],
+      "reply_source": "c6a03"
     },
     {
       "lesson": 6,
       "path": "audio/c6a03.mp3",
       "item_id": "A03",
       "partition": "assessment",
-      "spoken_text": "Hello",
+      "spoken_text": "Hello | Hi",
       "expected": "Hello",
       "voice": "en-us",
-      "speed": 135
+      "speed": 135,
+      "exchange": [
+        "Hello",
+        "Hi"
+      ],
+      "reply_source": "c6a06"
     },
     {
       "lesson": 6,
       "path": "audio/c6a04.mp3",
       "item_id": "A04",
       "partition": "assessment",
-      "spoken_text": "Goodbye",
+      "spoken_text": "Goodbye | Goodbye",
       "expected": "Goodbye",
       "voice": "en-us",
-      "speed": 140
+      "speed": 140,
+      "exchange": [
+        "Goodbye",
+        "Goodbye"
+      ],
+      "reply_source": "c6a01"
     },
     {
       "lesson": 6,
       "path": "audio/c6a05.mp3",
       "item_id": "A05",
       "partition": "assessment",
-      "spoken_text": "Hello",
+      "spoken_text": "Hello | Hi",
       "expected": "Hello",
       "voice": "en-us",
-      "speed": 125
+      "speed": 125,
+      "exchange": [
+        "Hello",
+        "Hi"
+      ],
+      "reply_source": "c6a02"
     },
     {
       "lesson": 6,
       "path": "audio/c6a06.mp3",
       "item_id": "A06",
       "partition": "assessment",
-      "spoken_text": "Hi",
+      "spoken_text": "Hi | Hello",
       "expected": "Hi",
       "voice": "en-us",
-      "speed": 130
+      "speed": 130,
+      "exchange": [
+        "Hi",
+        "Hello"
+      ],
+      "reply_source": "c6a09"
     },
     {
       "lesson": 6,
       "path": "audio/c6a07.mp3",
       "item_id": "A07",
       "partition": "assessment",
-      "spoken_text": "Goodbye",
+      "spoken_text": "Goodbye | Goodbye",
       "expected": "Goodbye",
       "voice": "en-us",
-      "speed": 135
+      "speed": 135,
+      "exchange": [
+        "Goodbye",
+        "Goodbye"
+      ],
+      "reply_source": "c6a10"
     },
     {
       "lesson": 6,
       "path": "audio/c6a08.mp3",
       "item_id": "A08",
       "partition": "assessment",
-      "spoken_text": "Hi",
+      "spoken_text": "Hi | Hello",
       "expected": "Hi",
       "voice": "en-us",
-      "speed": 140
+      "speed": 140,
+      "exchange": [
+        "Hi",
+        "Hello"
+      ],
+      "reply_source": "c6a05"
     },
     {
       "lesson": 6,
       "path": "audio/c6a09.mp3",
       "item_id": "A09",
       "partition": "assessment",
-      "spoken_text": "Hello",
+      "spoken_text": "Hello | Hi",
       "expected": "Hello",
       "voice": "en-us",
-      "speed": 125
+      "speed": 125,
+      "exchange": [
+        "Hello",
+        "Hi"
+      ],
+      "reply_source": "c6a08"
     },
     {
       "lesson": 6,
       "path": "audio/c6a10.mp3",
       "item_id": "A10",
       "partition": "assessment",
-      "spoken_text": "Goodbye",
+      "spoken_text": "Goodbye | Goodbye",
       "expected": "Goodbye",
       "voice": "en-us",
-      "speed": 130
+      "speed": 130,
+      "exchange": [
+        "Goodbye",
+        "Goodbye"
+      ],
+      "reply_source": "c6a07"
     },
     {
       "lesson": 6,
@@ -437,10 +517,15 @@
       "path": "audio/c7p04.mp3",
       "item_id": "P04",
       "partition": "practice",
-      "spoken_text": "Hi",
+      "spoken_text": "Hi | Hello",
       "expected": "Hi",
       "voice": "en-gb",
-      "speed": 128
+      "speed": 128,
+      "exchange": [
+        "Hi",
+        "Hello"
+      ],
+      "reply_source": "c6p06"
     },
     {
       "lesson": 7,
@@ -457,10 +542,15 @@
       "path": "audio/c7p10.mp3",
       "item_id": "P10",
       "partition": "practice",
-      "spoken_text": "Goodbye",
+      "spoken_text": "Goodbye | Goodbye",
       "expected": "Goodbye",
       "voice": "en-gb",
-      "speed": 133
+      "speed": 133,
+      "exchange": [
+        "Goodbye",
+        "Goodbye"
+      ],
+      "reply_source": "c6p02"
     },
     {
       "lesson": 7,
@@ -487,20 +577,30 @@
       "path": "audio/c7a07.mp3",
       "item_id": "A07",
       "partition": "assessment",
-      "spoken_text": "Hello",
+      "spoken_text": "Hello | Hi",
       "expected": "Hello",
       "voice": "en-us",
-      "speed": 125
+      "speed": 125,
+      "exchange": [
+        "Hello",
+        "Hi"
+      ],
+      "reply_source": "c7a21"
     },
     {
       "lesson": 7,
       "path": "audio/c7a08.mp3",
       "item_id": "A08",
       "partition": "assessment",
-      "spoken_text": "Goodbye",
+      "spoken_text": "Goodbye | Goodbye",
       "expected": "Goodbye",
       "voice": "en-us",
-      "speed": 130
+      "speed": 130,
+      "exchange": [
+        "Goodbye",
+        "Goodbye"
+      ],
+      "reply_source": "c7a22"
     },
     {
       "lesson": 7,
@@ -547,40 +647,60 @@
       "path": "audio/c7a21.mp3",
       "item_id": "A21",
       "partition": "assessment",
-      "spoken_text": "Hi",
+      "spoken_text": "Hi | Hello",
       "expected": "Hi",
       "voice": "en-us",
-      "speed": 125
+      "speed": 125,
+      "exchange": [
+        "Hi",
+        "Hello"
+      ],
+      "reply_source": "c7a23"
     },
     {
       "lesson": 7,
       "path": "audio/c7a22.mp3",
       "item_id": "A22",
       "partition": "assessment",
-      "spoken_text": "Goodbye",
+      "spoken_text": "Goodbye | Goodbye",
       "expected": "Goodbye",
       "voice": "en-us",
-      "speed": 130
+      "speed": 130,
+      "exchange": [
+        "Goodbye",
+        "Goodbye"
+      ],
+      "reply_source": "c7a24"
     },
     {
       "lesson": 7,
       "path": "audio/c7a23.mp3",
       "item_id": "A23",
       "partition": "assessment",
-      "spoken_text": "Hello",
+      "spoken_text": "Hello | Hi",
       "expected": "Hello",
       "voice": "en-us",
-      "speed": 135
+      "speed": 135,
+      "exchange": [
+        "Hello",
+        "Hi"
+      ],
+      "reply_source": "c7a21"
     },
     {
       "lesson": 7,
       "path": "audio/c7a24.mp3",
       "item_id": "A24",
       "partition": "assessment",
-      "spoken_text": "Goodbye",
+      "spoken_text": "Goodbye | Goodbye",
       "expected": "Goodbye",
       "voice": "en-us",
-      "speed": 140
+      "speed": 140,
+      "exchange": [
+        "Goodbye",
+        "Goodbye"
+      ],
+      "reply_source": "c7a08"
     }
   ]
 }
