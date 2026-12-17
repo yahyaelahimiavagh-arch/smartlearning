@@ -66,9 +66,16 @@ export function recordLocalAssessment(memory,catalog,plan,lesson,assessment,resp
  if(attempt.kind==="assessment"){
   // Immediate evidence only. A fresh assessment schedules a retrieval, never proves retention.
   for(const r of attempt.results){
-   const interval_days=1,due_at=new Date(stamp(attempt.completed_at)+interval_days*DAY).toISOString();
+   const i=m.progress.reviews.findIndex(x=>x.course_id===attempt.course_id&&x.objective_id===r.objective_id&&x.objective_version===r.objective_version);
+   const old=i<0?null:m.progress.reviews[i],previous=old&&progress.attempts.find(a=>a.attempt_id===old.last_attempt_id);
+   const time=stamp(attempt.completed_at),success=r.outcome==="scored"&&r.score>=assessment.essential_percent;
+   // A due objective independently retrieved in another lesson can extend its interval.
+   // Earlier success preserves its existing due date; same-bank practice never reaches here.
+   if(success&&old&&stamp(old.due_at)>time)continue;
+   const intervals=[1,3,7,14,30],transfer=success&&old&&previous&&previous.lesson_id!==attempt.lesson_id&&stamp(old.due_at)<=time;
+   const interval_days=transfer?(intervals.find(x=>x>old.interval_days)??30):1;
+   const due_at=new Date(time+interval_days*DAY).toISOString();
    const review={course_id:attempt.course_id,objective_id:r.objective_id,objective_version:r.objective_version,due_at,last_attempt_id:attempt.attempt_id,interval_days};
-   const i=m.progress.reviews.findIndex(x=>x.course_id===review.course_id&&x.objective_id===r.objective_id&&x.objective_version===r.objective_version);
    if(i<0)m.progress.reviews.push(review);else m.progress.reviews[i]=review;
   }
  }
