@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "course_id": "en",
+  "lesson_id": "EN-PREA1-010",
+  "content_version": 1,
+  "assessment_version": 1,
+  "pass_percent": 85,
+  "essential_percent": 85,
+  "items": [
+    {
+      "item_id": "A01",
+      "objective_id": "EN-PREA1-NAME-SP",
+      "objective_version": 1,
+      "type": "open_speaking",
+      "instruction": "با نام داده‌شده جملهٔ معرفی را بگو.",
+      "stimulus": "Nina",
+      "choices": [],
+      "answer": [],
+      "rubric": [
+        "Uses My name is followed by the indicated name.",
+        "Intelligible phrase and name."
+      ],
+      "weight": 1,
+      "feedback": "نمونهٔ پاسخ: My name is Nina. — این فعالیت بدون ارزیابی معتبر نمره ندارد.",
+      "error_codes": [
+        "phrase_recall",
+        "pronunciation_intelligibility"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A02",
+      "objective_id": "EN-PREA1-NAME-SP",
+      "objective_version": 1,
+      "type": "open_speaking",
+      "instruction": "با نام داده‌شده جملهٔ معرفی را بگو.",
+      "stimulus": "Tom",
+      "choices": [],
+      "answer": [],
+      "rubric": [
+        "Uses My name is followed by the indicated name.",
+        "Intelligible phrase and name."
+      ],
+      "weight": 1,
+      "feedback": "نمونهٔ پاسخ: My name is Tom. — این فعالیت بدون ارزیابی معتبر نمره ندارد.",
+      "error_codes": [
+        "phrase_recall",
+        "pronunciation_intelligibility"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A03",
+      "objective_id": "EN-PREA1-NAME-SP",
+      "objective_version": 1,
+      "type": "open_speaking",
+      "instruction": "با نام داده‌شده جملهٔ معرفی را بگو.",
+      "stimulus": "Eva",
+      "choices": [],
+      "answer": [],
+      "rubric": [
+        "Uses My name is followed by the indicated name.",
+        "Intelligible phrase and name."
+      ],
+      "weight": 1,
+      "feedback": "نمونهٔ پاسخ: My name is Eva. — این فعالیت بدون ارزیابی معتبر نمره ندارد.",
+      "error_codes": [
+        "phrase_recall",
+        "pronunciation_intelligibility"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A04",
+      "objective_id": "EN-PREA1-NAME-SP",
+      "objective_version": 1,
+      "type": "open_speaking",
+      "instruction": "با نام داده‌شده جملهٔ معرفی را بگو.",
+      "stimulus": "Sam",
+      "choices": [],
+      "answer": [],
+      "rubric": [
+        "Uses My name is followed by the indicated name.",
+        "Intelligible phrase and name."
+      ],
+      "weight": 1,
+      "feedback": "نمونهٔ پاسخ: My name is Sam. — این فعالیت بدون ارزیابی معتبر نمره ندارد.",
+      "error_codes": [
+        "phrase_recall",
+        "pronunciation_intelligibility"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A05",
+      "objective_id": "EN-PREA1-NAME-L",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "گوش کن و نامی را که شنیدی انتخاب کن.",
+      "stimulus": "D10-A05",
+      "choices": [
+        "Lina",
+        "Omar",
+        "Ben"
+      ],
+      "answer": [
+        "Omar"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن گفتار پس از پاسخ: A: What's your name? B: My name is Omar.",
+      "error_codes": [
+        "meaning_recall",
+        "detail_recognition"
+      ],
+      "role": "review",
+      "media_ref": "audio/d10-a05.mp3"
+    },
+    {
+      "item_id": "A06",
+      "objective_id": "EN-PREA1-GREETING-SI",
+      "objective_version": 1,
+      "type": "open_speaking",
+      "instruction": "با صدای بلند به طرف مقابل پاسخ بده.",
+      "stimulus": "End of introduction · A: Goodbye!",
+      "choices": [],
+      "answer": [],
+      "rubric": [
+        "Responds with Hello or Hi to greeting, Goodbye to farewell.",
+        "Speech is intelligible; accent imitation not required."
+      ],
+      "weight": 1,
+      "feedback": "نمونهٔ پاسخ: Goodbye! — این فعالیت بدون ارزیابی معتبر نمره ندارد.",
+      "error_codes": [
+        "response_selection",
+        "pronunciation_intelligibility"
+      ],
+      "role": "review",
+      "media_ref": null
+    }
+  ]
+}

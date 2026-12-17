@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "course_id": "en",
+  "lesson_id": "EN-PREA1-008",
+  "content_version": 1,
+  "sections": [
+    {
+      "kind": "explanation",
+      "lang": "fa",
+      "text": "امروز خودت به سلام و خداحافظی پاسخ می‌دهی. یک واژهٔ کوتاه و مناسب کافی است؛ هدف ساخت جملهٔ طولانی نیست."
+    },
+    {
+      "kind": "example",
+      "lang": "en",
+      "text": "A: Hello!\nB: Hi!"
+    },
+    {
+      "kind": "explanation",
+      "lang": "fa",
+      "text": "در شروع ملاقات Hello یا Hi بگو. لازم نیست دقیقاً همان کلمهٔ طرف مقابل را تکرار کنی. هر دو پاسخ مناسب‌اند."
+    },
+    {
+      "kind": "example",
+      "lang": "en",
+      "text": "A: Goodbye!\nB: Goodbye!"
+    },
+    {
+      "kind": "explanation",
+      "lang": "fa",
+      "text": "Goodbye برای پایان گفتگو است، نه شروع آن. به موقعیت دقت کن؛ پاسخ باید با شروع یا پایان دیدار هماهنگ باشد."
+    },
+    {
+      "kind": "instruction",
+      "lang": "fa",
+      "text": "اول پاسخ را بلند بگو، سپس با نمونه مقایسه کن. بدون ارزیاب معتبر، این فقط تمرین گفتاری است."
+    }
+  ]
+}

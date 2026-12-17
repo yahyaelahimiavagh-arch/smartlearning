@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "course_id": "en",
+  "lesson_id": "EN-PREA1-011",
+  "content_version": 1,
+  "sections": [
+    {
+      "kind": "explanation",
+      "lang": "fa",
+      "text": "امروز به پرسش How do you spell it? با گفتن نام حروف پاسخ می‌دهی. محدودهٔ ارزیابی فقط هشت حرف A, E, I, O, U, B, D, P است که پیش‌تر معرفی شدند."
+    },
+    {
+      "kind": "example",
+      "lang": "en",
+      "text": "A: How do you spell it?\nB: A — D — A."
+    },
+    {
+      "kind": "explanation",
+      "lang": "fa",
+      "text": "هجی‌کردن یعنی گفتن نام تک‌تک حروف، نه خواندن کل نام. ترتیب چپ به راست را حفظ کن و حروف تکراری را جداگانه بگو."
+    },
+    {
+      "kind": "example",
+      "lang": "en",
+      "text": "B — O — B\nE — D\nD — E — E"
+    },
+    {
+      "kind": "explanation",
+      "lang": "fa",
+      "text": "حرفی را که نام گفتاری‌اش هنوز آموزش داده نشده وارد آزمون نکن. ضبط انسانی نام حروف و ارزیابی گفتار در انتظار تکمیل‌اند."
+    },
+    {
+      "kind": "instruction",
+      "lang": "fa",
+      "text": "نام‌های روی کارت‌ها ساختگی‌اند. ترتیب و وضوح حروف مهم‌اند، نه تقلید لهجه."
+    }
+  ]
+}

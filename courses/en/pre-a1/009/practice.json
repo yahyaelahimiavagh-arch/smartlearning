@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "course_id": "en",
+  "lesson_id": "EN-PREA1-009",
+  "content_version": 1,
+  "items": [
+    {
+      "item_id": "P01",
+      "objective_id": "EN-PREA1-NAME-L",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "گوش کن و نامی را که شنیدی انتخاب کن.",
+      "stimulus": "D9-P01",
+      "choices": [
+        "Ben",
+        "Ada",
+        "Mia"
+      ],
+      "answer": [
+        "Ada"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن گفتار پس از پاسخ: A: What's your name? B: My name is Ada.",
+      "error_codes": [
+        "meaning_recall",
+        "detail_recognition"
+      ],
+      "role": "primary",
+      "media_ref": "audio/d9-p01.mp3"
+    },
+    {
+      "item_id": "P02",
+      "objective_id": "EN-PREA1-NAME-L",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "گوش کن و نامی را که شنیدی انتخاب کن.",
+      "stimulus": "D9-P02",
+      "choices": [
+        "Ben",
+        "Leo",
+        "Eva"
+      ],
+      "answer": [
+        "Ben"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن گفتار پس از پاسخ: A: What's your name? B: My name is Ben.",
+      "error_codes": [
+        "meaning_recall",
+        "detail_recognition"
+      ],
+      "role": "primary",
+      "media_ref": "audio/d9-p02.mp3"
+    },
+    {
+      "item_id": "P03",
+      "objective_id": "EN-PREA1-NAME-L",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "گوش کن و نامی را که شنیدی انتخاب کن.",
+      "stimulus": "D9-P03",
+      "choices": [
+        "Sam",
+        "Eva",
+        "Mia"
+      ],
+      "answer": [
+        "Mia"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن گفتار پس از پاسخ: A: What's your name? B: My name is Mia.",
+      "error_codes": [
+        "meaning_recall",
+        "detail_recognition"
+      ],
+      "role": "primary",
+      "media_ref": "audio/d9-p03.mp3"
+    },
+    {
+      "item_id": "P04",
+      "objective_id": "EN-PREA1-NAME-L",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "گوش کن و نامی را که شنیدی انتخاب کن.",
+      "stimulus": "D9-P04",
+      "choices": [
+        "Ada",
+        "Leo",
+        "Ben"
+      ],
+      "answer": [
+        "Leo"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن گفتار پس از پاسخ: A: What's your name? B: My name is Leo.",
+      "error_codes": [
+        "meaning_recall",
+        "detail_recognition"
+      ],
+      "role": "primary",
+      "media_ref": "audio/d9-p04.mp3"
+    },
+    {
+      "item_id": "P05",
+      "objective_id": "EN-PREA1-GREETING-L",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "گوش کن: ۱ سلام، ۲ خداحافظی.",
+      "stimulus": "D9-P05",
+      "choices": [
+        "1",
+        "2"
+      ],
+      "answer": [
+        "2"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن گفتار پس از پاسخ: A: Goodbye! B: Goodbye!",
+      "error_codes": [
+        "meaning_recall",
+        "sound_confusion"
+      ],
+      "role": "review",
+      "media_ref": "audio/d9-p05.mp3"
+    }
+  ]
+}

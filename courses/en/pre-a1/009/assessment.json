@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "course_id": "en",
+  "lesson_id": "EN-PREA1-009",
+  "content_version": 1,
+  "assessment_version": 1,
+  "pass_percent": 85,
+  "essential_percent": 85,
+  "items": [
+    {
+      "item_id": "A01",
+      "objective_id": "EN-PREA1-NAME-L",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "گوش کن و نامی را که شنیدی انتخاب کن.",
+      "stimulus": "D9-A01",
+      "choices": [
+        "Eva",
+        "Mia",
+        "Sam"
+      ],
+      "answer": [
+        "Eva"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن گفتار پس از پاسخ: A: What's your name? B: My name is Eva.",
+      "error_codes": [
+        "meaning_recall",
+        "detail_recognition"
+      ],
+      "role": "primary",
+      "media_ref": "audio/d9-a01.mp3"
+    },
+    {
+      "item_id": "A02",
+      "objective_id": "EN-PREA1-NAME-L",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "گوش کن و نامی را که شنیدی انتخاب کن.",
+      "stimulus": "D9-A02",
+      "choices": [
+        "Ben",
+        "Sam",
+        "Leo"
+      ],
+      "answer": [
+        "Sam"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن گفتار پس از پاسخ: A: What's your name? B: My name is Sam.",
+      "error_codes": [
+        "meaning_recall",
+        "detail_recognition"
+      ],
+      "role": "primary",
+      "media_ref": "audio/d9-a02.mp3"
+    },
+    {
+      "item_id": "A03",
+      "objective_id": "EN-PREA1-NAME-L",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "گوش کن و نامی را که شنیدی انتخاب کن.",
+      "stimulus": "D9-A03",
+      "choices": [
+        "Mia",
+        "Eva",
+        "Nina"
+      ],
+      "answer": [
+        "Nina"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن گفتار پس از پاسخ: A: What's your name? B: My name is Nina.",
+      "error_codes": [
+        "meaning_recall",
+        "detail_recognition"
+      ],
+      "role": "primary",
+      "media_ref": "audio/d9-a03.mp3"
+    },
+    {
+      "item_id": "A04",
+      "objective_id": "EN-PREA1-NAME-L",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "گوش کن و نامی را که شنیدی انتخاب کن.",
+      "stimulus": "D9-A04",
+      "choices": [
+        "Tom",
+        "Sam",
+        "Ben"
+      ],
+      "answer": [
+        "Tom"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن گفتار پس از پاسخ: A: What's your name? B: My name is Tom.",
+      "error_codes": [
+        "meaning_recall",
+        "detail_recognition"
+      ],
+      "role": "primary",
+      "media_ref": "audio/d9-a04.mp3"
+    },
+    {
+      "item_id": "A05",
+      "objective_id": "EN-PREA1-NAME-L",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "گوش کن و نامی را که شنیدی انتخاب کن.",
+      "stimulus": "D9-A05",
+      "choices": [
+        "Nina",
+        "Lina",
+        "Ada"
+      ],
+      "answer": [
+        "Lina"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن گفتار پس از پاسخ: A: What's your name? B: My name is Lina.",
+      "error_codes": [
+        "meaning_recall",
+        "detail_recognition"
+      ],
+      "role": "primary",
+      "media_ref": "audio/d9-a05.mp3"
+    },
+    {
+      "item_id": "A06",
+      "objective_id": "EN-PREA1-NAME-L",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "گوش کن و نامی را که شنیدی انتخاب کن.",
+      "stimulus": "D9-A06",
+      "choices": [
+        "Leo",
+        "Tom",
+        "Omar"
+      ],
+      "answer": [
+        "Omar"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن گفتار پس از پاسخ: A: What's your name? B: My name is Omar.",
+      "error_codes": [
+        "meaning_recall",
+        "detail_recognition"
+      ],
+      "role": "primary",
+      "media_ref": "audio/d9-a06.mp3"
+    },
+    {
+      "item_id": "A07",
+      "objective_id": "EN-PREA1-GREETING-L",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "گوش کن: ۱ سلام، ۲ خداحافظی.",
+      "stimulus": "D9-A07",
+      "choices": [
+        "1",
+        "2"
+      ],
+      "answer": [
+        "1"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن گفتار پس از پاسخ: A: Hi! B: Hello!",
+      "error_codes": [
+        "meaning_recall",
+        "sound_confusion"
+      ],
+      "role": "review",
+      "media_ref": "audio/d9-a07.mp3"
+    }
+  ]
+}

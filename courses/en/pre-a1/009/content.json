@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "course_id": "en",
+  "lesson_id": "EN-PREA1-009",
+  "content_version": 1,
+  "sections": [
+    {
+      "kind": "explanation",
+      "lang": "fa",
+      "text": "امروز پرسش نام و پاسخ کوتاه آن را از راه شنیدن تشخیص می‌دهی. نام گفته‌شده را از میان گزینه‌ها پیدا کن."
+    },
+    {
+      "kind": "example",
+      "lang": "en",
+      "text": "A: What's your name?\nB: My name is Ada."
+    },
+    {
+      "kind": "explanation",
+      "lang": "fa",
+      "text": "What's کوتاه‌شدهٔ What is است. کافی است پرسش کامل را به معنی پرسیدن نام بشناسی؛ قواعد دستور زبان هدف امروز نیست."
+    },
+    {
+      "kind": "example",
+      "lang": "en",
+      "text": "A: What's your name?\nB: My name is Ben."
+    },
+    {
+      "kind": "explanation",
+      "lang": "fa",
+      "text": "به نام پس از is گوش کن، نه واژهٔ name در سؤال. نام‌های تمرین ساختگی هستند؛ اطلاعات شخصی لازم نیست."
+    },
+    {
+      "kind": "instruction",
+      "lang": "fa",
+      "text": "تا آماده شدن ضبط‌های انسانی، نمونه‌های متنی را بخوان. آزمون شنیداری فعلاً نمره ندارد."
+    }
+  ]
+}

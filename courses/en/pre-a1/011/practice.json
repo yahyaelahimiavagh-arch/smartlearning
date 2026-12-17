@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "course_id": "en",
+  "lesson_id": "EN-PREA1-011",
+  "content_version": 1,
+  "items": [
+    {
+      "item_id": "P01",
+      "objective_id": "EN-PREA1-NAME-SPELL",
+      "objective_version": 1,
+      "type": "open_speaking",
+      "instruction": "نام را حرف‌به‌حرف با صدای بلند هجی کن.",
+      "stimulus": "Ada",
+      "choices": [],
+      "answer": [],
+      "rubric": [
+        "Pronounces letter names in the indicated order, including repetitions.",
+        "Intelligible letter names; no accent imitation."
+      ],
+      "weight": 1,
+      "feedback": "نمونهٔ پاسخ: A — D — A — این فعالیت بدون ارزیابی معتبر نمره ندارد.",
+      "error_codes": [
+        "letter_order",
+        "letter_name_match",
+        "pronunciation_intelligibility"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "P02",
+      "objective_id": "EN-PREA1-NAME-SPELL",
+      "objective_version": 1,
+      "type": "open_speaking",
+      "instruction": "نام را حرف‌به‌حرف با صدای بلند هجی کن.",
+      "stimulus": "Bob",
+      "choices": [],
+      "answer": [],
+      "rubric": [
+        "Pronounces letter names in the indicated order, including repetitions.",
+        "Intelligible letter names; no accent imitation."
+      ],
+      "weight": 1,
+      "feedback": "نمونهٔ پاسخ: B — O — B — این فعالیت بدون ارزیابی معتبر نمره ندارد.",
+      "error_codes": [
+        "letter_order",
+        "letter_name_match",
+        "pronunciation_intelligibility"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "P03",
+      "objective_id": "EN-PREA1-NAME-SPELL",
+      "objective_version": 1,
+      "type": "open_speaking",
+      "instruction": "نام را حرف‌به‌حرف با صدای بلند هجی کن.",
+      "stimulus": "Ed",
+      "choices": [],
+      "answer": [],
+      "rubric": [
+        "Pronounces letter names in the indicated order, including repetitions.",
+        "Intelligible letter names; no accent imitation."
+      ],
+      "weight": 1,
+      "feedback": "نمونهٔ پاسخ: E — D — این فعالیت بدون ارزیابی معتبر نمره ندارد.",
+      "error_codes": [
+        "letter_order",
+        "letter_name_match",
+        "pronunciation_intelligibility"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "P04",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل بزرگ حرف وسط را انتخاب کن.",
+      "stimulus": "b  d  A",
+      "choices": [
+        "B",
+        "D",
+        "A"
+      ],
+      "answer": [
+        "D"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "نمونهٔ پاسخ: D",
+      "error_codes": [
+        "letter_case",
+        "letter_confusion"
+      ],
+      "role": "review",
+      "media_ref": null
+    },
+    {
+      "item_id": "P05",
+      "objective_id": "EN-PREA1-LETTER-SOUND",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "گوش کن و حرف بزرگ را انتخاب کن.",
+      "stimulus": "D11-P05",
+      "choices": [
+        "E",
+        "B",
+        "P"
+      ],
+      "answer": [
+        "B"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن گفتار پس از پاسخ: B",
+      "error_codes": [
+        "letter_name_match",
+        "sound_confusion"
+      ],
+      "role": "review",
+      "media_ref": "audio/d11-p05.mp3"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "course_id": "en",
+  "lesson_id": "EN-PREA1-010",
+  "content_version": 1,
+  "items": [
+    {
+      "item_id": "P01",
+      "objective_id": "EN-PREA1-NAME-SP",
+      "objective_version": 1,
+      "type": "open_speaking",
+      "instruction": "با نام داده‌شده جملهٔ معرفی را بگو.",
+      "stimulus": "Ada",
+      "choices": [],
+      "answer": [],
+      "rubric": [
+        "Uses My name is followed by the indicated name.",
+        "Intelligible phrase and name."
+      ],
+      "weight": 1,
+      "feedback": "نمونهٔ پاسخ: My name is Ada. — این فعالیت بدون ارزیابی معتبر نمره ندارد.",
+      "error_codes": [
+        "phrase_recall",
+        "pronunciation_intelligibility"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "P02",
+      "objective_id": "EN-PREA1-NAME-SP",
+      "objective_version": 1,
+      "type": "open_speaking",
+      "instruction": "با نام داده‌شده جملهٔ معرفی را بگو.",
+      "stimulus": "Leo",
+      "choices": [],
+      "answer": [],
+      "rubric": [
+        "Uses My name is followed by the indicated name.",
+        "Intelligible phrase and name."
+      ],
+      "weight": 1,
+      "feedback": "نمونهٔ پاسخ: My name is Leo. — این فعالیت بدون ارزیابی معتبر نمره ندارد.",
+      "error_codes": [
+        "phrase_recall",
+        "pronunciation_intelligibility"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "P03",
+      "objective_id": "EN-PREA1-NAME-SP",
+      "objective_version": 1,
+      "type": "open_speaking",
+      "instruction": "با نام داده‌شده جملهٔ معرفی را بگو.",
+      "stimulus": "Mia",
+      "choices": [],
+      "answer": [],
+      "rubric": [
+        "Uses My name is followed by the indicated name.",
+        "Intelligible phrase and name."
+      ],
+      "weight": 1,
+      "feedback": "نمونهٔ پاسخ: My name is Mia. — این فعالیت بدون ارزیابی معتبر نمره ندارد.",
+      "error_codes": [
+        "phrase_recall",
+        "pronunciation_intelligibility"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "P04",
+      "objective_id": "EN-PREA1-GREETING-SI",
+      "objective_version": 1,
+      "type": "open_speaking",
+      "instruction": "با صدای بلند به طرف مقابل پاسخ بده.",
+      "stimulus": "Before introduction · A: Hello!",
+      "choices": [],
+      "answer": [],
+      "rubric": [
+        "Responds with Hello or Hi to greeting, Goodbye to farewell.",
+        "Speech is intelligible; accent imitation not required."
+      ],
+      "weight": 1,
+      "feedback": "نمونهٔ پاسخ: Hi! — این فعالیت بدون ارزیابی معتبر نمره ندارد.",
+      "error_codes": [
+        "response_selection",
+        "pronunciation_intelligibility"
+      ],
+      "role": "review",
+      "media_ref": null
+    }
+  ]
+}

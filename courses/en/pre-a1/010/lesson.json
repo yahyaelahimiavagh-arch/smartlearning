@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "course_id": "en",
+  "lesson_id": "EN-PREA1-010",
+  "content_version": 1,
+  "level": "Pre-A1",
+  "sequence": 10,
+  "focus": "speaking",
+  "title": "Introducing yourself by name",
+  "primary_objective_id": "EN-PREA1-NAME-SP",
+  "prerequisites": [
+    "EN-PREA1-NAME-L"
+  ],
+  "reuses": [
+    "EN-PREA1-GREETING-SI",
+    "EN-PREA1-NAME-L"
+  ],
+  "assessment_version": 1,
+  "estimated_minutes": 25,
+  "content_ref": "content.json",
+  "practice_ref": "practice.json",
+  "assessment_ref": "assessment.json",
+  "ai_prompt_ref": "prompts.json"
+}

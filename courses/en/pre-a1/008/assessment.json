@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "course_id": "en",
+  "lesson_id": "EN-PREA1-008",
+  "content_version": 1,
+  "assessment_version": 1,
+  "pass_percent": 85,
+  "essential_percent": 85,
+  "items": [
+    {
+      "item_id": "A01",
+      "objective_id": "EN-PREA1-GREETING-SI",
+      "objective_version": 1,
+      "type": "open_speaking",
+      "instruction": "با صدای بلند به طرف مقابل پاسخ بده.",
+      "stimulus": "Library entrance · A: Hi!",
+      "choices": [],
+      "answer": [],
+      "rubric": [
+        "Responds with Hello or Hi to greeting, Goodbye to farewell.",
+        "Speech is intelligible; accent imitation not required."
+      ],
+      "weight": 1,
+      "feedback": "نمونهٔ پاسخ: Hello! — این فعالیت بدون ارزیابی معتبر نمره ندارد.",
+      "error_codes": [
+        "response_selection",
+        "pronunciation_intelligibility"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A02",
+      "objective_id": "EN-PREA1-GREETING-SI",
+      "objective_version": 1,
+      "type": "open_speaking",
+      "instruction": "با صدای بلند به طرف مقابل پاسخ بده.",
+      "stimulus": "Leaving a shop · A: Goodbye!",
+      "choices": [],
+      "answer": [],
+      "rubric": [
+        "Responds with Hello or Hi to greeting, Goodbye to farewell.",
+        "Speech is intelligible; accent imitation not required."
+      ],
+      "weight": 1,
+      "feedback": "نمونهٔ پاسخ: Goodbye! — این فعالیت بدون ارزیابی معتبر نمره ندارد.",
+      "error_codes": [
+        "response_selection",
+        "pronunciation_intelligibility"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A03",
+      "objective_id": "EN-PREA1-GREETING-SI",
+      "objective_version": 1,
+      "type": "open_speaking",
+      "instruction": "با صدای بلند به طرف مقابل پاسخ بده.",
+      "stimulus": "Meeting a classmate · A: Hello!",
+      "choices": [],
+      "answer": [],
+      "rubric": [
+        "Responds with Hello or Hi to greeting, Goodbye to farewell.",
+        "Speech is intelligible; accent imitation not required."
+      ],
+      "weight": 1,
+      "feedback": "نمونهٔ پاسخ: Hi! — این فعالیت بدون ارزیابی معتبر نمره ندارد.",
+      "error_codes": [
+        "response_selection",
+        "pronunciation_intelligibility"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A04",
+      "objective_id": "EN-PREA1-GREETING-SI",
+      "objective_version": 1,
+      "type": "open_speaking",
+      "instruction": "با صدای بلند به طرف مقابل پاسخ بده.",
+      "stimulus": "End of a visit · A: Goodbye!",
+      "choices": [],
+      "answer": [],
+      "rubric": [
+        "Responds with Hello or Hi to greeting, Goodbye to farewell.",
+        "Speech is intelligible; accent imitation not required."
+      ],
+      "weight": 1,
+      "feedback": "نمونهٔ پاسخ: Goodbye! — این فعالیت بدون ارزیابی معتبر نمره ندارد.",
+      "error_codes": [
+        "response_selection",
+        "pronunciation_intelligibility"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A05",
+      "objective_id": "EN-PREA1-GREETING-L",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "گوش کن: ۱ سلام، ۲ خداحافظی.",
+      "stimulus": "D8-A05",
+      "choices": [
+        "1",
+        "2"
+      ],
+      "answer": [
+        "2"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "متن گفتار پس از پاسخ: A: Goodbye! B: Goodbye!",
+      "error_codes": [
+        "meaning_recall",
+        "sound_confusion"
+      ],
+      "role": "review",
+      "media_ref": "audio/d8-a05.mp3"
+    }
+  ]
+}

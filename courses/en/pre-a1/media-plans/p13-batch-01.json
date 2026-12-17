@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "status": "pending_human_recordings_not_delivered",
+  "records": [
+    {
+      "lesson_id": "EN-PREA1-008",
+      "item_id": "P04",
+      "partition": "practice",
+      "path": "courses/en/pre-a1/008/audio/d8-p04.mp3",
+      "transcript": "A: Hello! B: Hi!",
+      "status": "pending_human_recording",
+      "recording_identity": null
+    },
+    {
+      "lesson_id": "EN-PREA1-008",
+      "item_id": "A05",
+      "partition": "assessment",
+      "path": "courses/en/pre-a1/008/audio/d8-a05.mp3",
+      "transcript": "A: Goodbye! B: Goodbye!",
+      "status": "pending_human_recording",
+      "recording_identity": null
+    },
+    {
+      "lesson_id": "EN-PREA1-009",
+      "item_id": "P01",
+      "partition": "practice",
+      "path": "courses/en/pre-a1/009/audio/d9-p01.mp3",
+      "transcript": "A: What's your name? B: My name is Ada.",
+      "status": "pending_human_recording",
+      "recording_identity": null
+    },
+    {
+      "lesson_id": "EN-PREA1-009",
+      "item_id": "P02",
+      "partition": "practice",
+      "path": "courses/en/pre-a1/009/audio/d9-p02.mp3",
+      "transcript": "A: What's your name? B: My name is Ben.",
+      "status": "pending_human_recording",
+      "recording_identity": null
+    },
+    {
+      "lesson_id": "EN-PREA1-009",
+      "item_id": "P03",
+      "partition": "practice",
+      "path": "courses/en/pre-a1/009/audio/d9-p03.mp3",
+      "transcript": "A: What's your name? B: My name is Mia.",
+      "status": "pending_human_recording",
+      "recording_identity": null
+    },
+    {
+      "lesson_id": "EN-PREA1-009",
+      "item_id": "P04",
+      "partition": "practice",
+      "path": "courses/en/pre-a1/009/audio/d9-p04.mp3",
+      "transcript": "A: What's your name? B: My name is Leo.",
+      "status": "pending_human_recording",
+      "recording_identity": null
+    },
+    {
+      "lesson_id": "EN-PREA1-009",
+      "item_id": "P05",
+      "partition": "practice",
+      "path": "courses/en/pre-a1/009/audio/d9-p05.mp3",
+      "transcript": "A: Goodbye! B: Goodbye!",
+      "status": "pending_human_recording",
+      "recording_identity": null
+    },
+    {
+      "lesson_id": "EN-PREA1-009",
+      "item_id": "A01",
+      "partition": "assessment",
+      "path": "courses/en/pre-a1/009/audio/d9-a01.mp3",
+      "transcript": "A: What's your name? B: My name is Eva.",
+      "status": "pending_human_recording",
+      "recording_identity": null
+    },
+    {
+      "lesson_id": "EN-PREA1-009",
+      "item_id": "A02",
+      "partition": "assessment",
+      "path": "courses/en/pre-a1/009/audio/d9-a02.mp3",
+      "transcript": "A: What's your name? B: My name is Sam.",
+      "status": "pending_human_recording",
+      "recording_identity": null
+    },
+    {
+      "lesson_id": "EN-PREA1-009",
+      "item_id": "A03",
+      "partition": "assessment",
+      "path": "courses/en/pre-a1/009/audio/d9-a03.mp3",
+      "transcript": "A: What's your name? B: My name is Nina.",
+      "status": "pending_human_recording",
+      "recording_identity": null
+    },
+    {
+      "lesson_id": "EN-PREA1-009",
+      "item_id": "A04",
+      "partition": "assessment",
+      "path": "courses/en/pre-a1/009/audio/d9-a04.mp3",
+      "transcript": "A: What's your name? B: My name is Tom.",
+      "status": "pending_human_recording",
+      "recording_identity": null
+    },
+    {
+      "lesson_id": "EN-PREA1-009",
+      "item_id": "A05",
+      "partition": "assessment",
+      "path": "courses/en/pre-a1/009/audio/d9-a05.mp3",
+      "transcript": "A: What's your name? B: My name is Lina.",
+      "status": "pending_human_recording",
+      "recording_identity": null
+    },
+    {
+      "lesson_id": "EN-PREA1-009",
+      "item_id": "A06",
+      "partition": "assessment",
+      "path": "courses/en/pre-a1/009/audio/d9-a06.mp3",
+      "transcript": "A: What's your name? B: My name is Omar.",
+      "status": "pending_human_recording",
+      "recording_identity": null
+    },
+    {
+      "lesson_id": "EN-PREA1-009",
+      "item_id": "A07",
+      "partition": "assessment",
+      "path": "courses/en/pre-a1/009/audio/d9-a07.mp3",
+      "transcript": "A: Hi! B: Hello!",
+      "status": "pending_human_recording",
+      "recording_identity": null
+    },
+    {
+      "lesson_id": "EN-PREA1-010",
+      "item_id": "A05",
+      "partition": "assessment",
+      "path": "courses/en/pre-a1/010/audio/d10-a05.mp3",
+      "transcript": "A: What's your name? B: My name is Omar.",
+      "status": "pending_human_recording",
+      "recording_identity": null
+    },
+    {
+      "lesson_id": "EN-PREA1-011",
+      "item_id": "P05",
+      "partition": "practice",
+      "path": "courses/en/pre-a1/011/audio/d11-p05.mp3",
+      "transcript": "B",
+      "status": "pending_human_recording",
+      "recording_identity": null
+    },
+    {
+      "lesson_id": "EN-PREA1-011",
+      "item_id": "A06",
+      "partition": "assessment",
+      "path": "courses/en/pre-a1/011/audio/d11-a06.mp3",
+      "transcript": "I",
+      "status": "pending_human_recording",
+      "recording_identity": null
+    }
+  ]
+}
