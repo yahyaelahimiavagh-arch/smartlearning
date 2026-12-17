@@ -2,6 +2,68 @@
   "schema_version": 1,
   "lesson_id": "EN-PREA1-016",
   "locales": {
+    "fa": {
+      "sections": {
+        "0": "امروز پرسش دربارهٔ کشور و پاسخ کوتاه آن را از راه شنیدن تشخیص می‌دهی. فقط سه نام کشور Canada، Japan و Italy هدف این درس هستند.",
+        "2": "Where are you from? یعنی اهل کجا هستی؟ در پاسخ I'm from، نام کشور پس از from می‌آید. I'm شکل کوتاه I am است؛ فعلاً الگو را یکجا یاد بگیر.",
+        "4": "پرسش What's your name? دربارهٔ نام است؛ Where are you from? دربارهٔ محل یا کشور است. در پاسخ شنیداری به آخر جمله گوش کن، نه فقط واژهٔ from.",
+        "5": "سه کشور را از حافظه مرور کن. مثال‌ها برای آموزش متنی هستند؛ تا ضبط انسانی آماده شود، آزمون شنیداری امتیاز ندارد."
+      },
+      "items": {
+        "P01": {
+          "instruction": "گوش کن و کشور را انتخاب کن.",
+          "feedback": "متن ضبط پس از پاسخ: A: Where are you from? B: I'm from Canada."
+        },
+        "P02": {
+          "instruction": "گوش کن و کشور را انتخاب کن.",
+          "feedback": "متن ضبط پس از پاسخ: A: Where are you from? B: I'm from Japan."
+        },
+        "P03": {
+          "instruction": "گوش کن و کشور را انتخاب کن.",
+          "feedback": "متن ضبط پس از پاسخ: A: Where are you from? B: I'm from Italy."
+        },
+        "P04": {
+          "instruction": "گوش کن و نام را انتخاب کن.",
+          "feedback": "متن ضبط پس از پاسخ: A: What's your name? B: My name is Ada."
+        },
+        "P05": {
+          "instruction": "گوش کن: ۱ سلام، ۲ خداحافظی.",
+          "feedback": "متن ضبط پس از پاسخ: A: Hi! B: Hello!"
+        },
+        "A01": {
+          "instruction": "گوش کن و کشور را انتخاب کن.",
+          "feedback": "متن ضبط پس از پاسخ: A: Where are you from? B: I'm from Japan."
+        },
+        "A02": {
+          "instruction": "گوش کن و کشور را انتخاب کن.",
+          "feedback": "متن ضبط پس از پاسخ: A: Where are you from? B: I'm from Italy."
+        },
+        "A03": {
+          "instruction": "گوش کن و کشور را انتخاب کن.",
+          "feedback": "متن ضبط پس از پاسخ: A: Where are you from? B: I'm from Canada."
+        },
+        "A04": {
+          "instruction": "گوش کن و کشور را انتخاب کن.",
+          "feedback": "متن ضبط پس از پاسخ: A: Where are you from? B: I'm from Italy."
+        },
+        "A05": {
+          "instruction": "گوش کن و کشور را انتخاب کن.",
+          "feedback": "متن ضبط پس از پاسخ: A: Where are you from? B: I'm from Japan."
+        },
+        "A06": {
+          "instruction": "گوش کن و کشور را انتخاب کن.",
+          "feedback": "متن ضبط پس از پاسخ: A: Where are you from? B: I'm from Canada."
+        },
+        "A07": {
+          "instruction": "گوش کن و نام را انتخاب کن.",
+          "feedback": "متن ضبط پس از پاسخ: A: What's your name? B: My name is Mia."
+        },
+        "A08": {
+          "instruction": "گوش کن: ۱ سلام، ۲ خداحافظی.",
+          "feedback": "متن ضبط پس از پاسخ: A: Goodbye! B: Goodbye!"
+        }
+      }
+    },
     "en": {
       "sections": {
         "0": "Today recognize a question about country of origin and its short reply by ear. Only Canada, Japan and Italy are today's target country names.",
