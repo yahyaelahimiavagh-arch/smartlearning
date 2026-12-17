@@ -708,7 +708,12 @@
       "allowed_paths": [
         "learning-core/",
         "web/",
-        "tests/core/"
+        "tests/core/",
+        "deploy/host-release.sh",
+        "deploy/forced-command-v2.sh",
+        "deploy/RELEASE_V2.md",
+        "tests/deploy/host-release.test.sh",
+        ".github/workflows/quality.yml"
       ],
       "expected_deliverables": [
         "Local progress and review scheduling"
