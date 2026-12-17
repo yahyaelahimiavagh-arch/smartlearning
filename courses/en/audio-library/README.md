@@ -7,3 +7,7 @@ Run `python courses/en/audio-library/import-candidates.py` with Python, ffmpeg a
 ## Owner listening feedback — 2026-12-17
 
 Owner reported that all 14 downloaded candidates played and sounded good on the local phone review page. Record this as positive owner playback/listening feedback on the initial candidate set, not a native-speaker linguistic audit or blanket redistribution approval. Exact local file bytes and the download report are not yet verified in the repository. All 14 remain unassigned until byte-level intake, rights and partition checks. Do not count reused recordings as independent assessment material. No learner release or P11 completion is claimed.
+
+## Initial repository intake
+
+See catalog.json and CREDITS.md for the twelve byte-verified staged originals. `node courses/en/audio-library/verify-staged-catalog.mjs` checks local source identity and catalog consistency. Two VOA files are held outside the repository. No recording is assigned to a scored bank yet.

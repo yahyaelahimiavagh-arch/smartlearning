@@ -1,0 +1,354 @@
+{
+  "schema_version": 1,
+  "status": "STAGED_NOT_RELEASED",
+  "verified_at": "2026-12-17",
+  "verified_source_commit": "6375cf665314256f29b3e7f2dd2bae8aad4aca89",
+  "records": [
+    {
+      "id": "letter-a-us",
+      "kind": "letter",
+      "transcript": "A",
+      "locale": "en-US",
+      "creator": "Muke Tever",
+      "license": "PD-self",
+      "license_url": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:En-us-A.ogg",
+      "source_revision": "https://commons.wikimedia.org/w/index.php?oldid=1177376172",
+      "recording_identity": "313de458b379ebc820d35f611e544e3ab8faf19c",
+      "original": {
+        "path": "originals/letter-a-us.ogg",
+        "sha1": "313de458b379ebc820d35f611e544e3ab8faf19c",
+        "sha256": "9421662073d8e879c6140d89bd1b496e5a9cbb4c92cebde05b0cc1301923c284",
+        "bytes": 23354,
+        "duration_seconds": 1.160998
+      },
+      "modifications": [],
+      "derived": [],
+      "review": {
+        "owner_playback": "accepted",
+        "native_linguistic_review": "not_performed",
+        "byte_verification": "sha256_verified",
+        "license_review": "source_metadata_recorded_final_release_review_pending"
+      },
+      "partition": "unassigned"
+    },
+    {
+      "id": "letter-b-us",
+      "kind": "letter",
+      "transcript": "B",
+      "locale": "en-US",
+      "creator": "Twocs",
+      "license": "CC-BY-SA-3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:En-us-b.ogg",
+      "source_revision": "https://commons.wikimedia.org/w/index.php?oldid=1217843820",
+      "recording_identity": "019f463873b7aee24dc6558ba780ce7550ae5c81",
+      "original": {
+        "path": "originals/letter-b-us.ogg",
+        "sha1": "019f463873b7aee24dc6558ba780ce7550ae5c81",
+        "sha256": "c38d56e8654265fa819be5cf2758721d74a7a8f4154be91996825a4ac8e598e1",
+        "bytes": 21452,
+        "duration_seconds": 1.772834
+      },
+      "modifications": [],
+      "derived": [],
+      "review": {
+        "owner_playback": "accepted",
+        "native_linguistic_review": "not_performed",
+        "byte_verification": "sha256_verified",
+        "license_review": "source_metadata_recorded_final_release_review_pending"
+      },
+      "partition": "unassigned"
+    },
+    {
+      "id": "letter-d-us",
+      "kind": "letter",
+      "transcript": "D",
+      "locale": "en-US",
+      "creator": "Twocs",
+      "license": "CC-BY-SA-3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:En-us-d.ogg",
+      "source_revision": "https://commons.wikimedia.org/w/index.php?oldid=1229125989",
+      "recording_identity": "68b40cad137c7461a0cb9129d7ea5bc14a57cc76",
+      "original": {
+        "path": "originals/letter-d-us.ogg",
+        "sha1": "68b40cad137c7461a0cb9129d7ea5bc14a57cc76",
+        "sha256": "8d27094c948bffc11d2a665e7d3d5f9f9b0c470d25b909c454bb3e9eee00405f",
+        "bytes": 20395,
+        "duration_seconds": 1.615261
+      },
+      "modifications": [],
+      "derived": [],
+      "review": {
+        "owner_playback": "accepted",
+        "native_linguistic_review": "not_performed",
+        "byte_verification": "sha256_verified",
+        "license_review": "source_metadata_recorded_final_release_review_pending"
+      },
+      "partition": "unassigned"
+    },
+    {
+      "id": "letter-e-us",
+      "kind": "letter",
+      "transcript": "E",
+      "locale": "en-US",
+      "creator": "Logictheo",
+      "license": "CC-BY-SA-3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:En-us-e.ogg",
+      "source_revision": "https://commons.wikimedia.org/w/index.php?oldid=1229129230",
+      "recording_identity": "6ff8323d5438b486b38904e655f0d23bac1f8f63",
+      "original": {
+        "path": "originals/letter-e-us.ogg",
+        "sha1": "6ff8323d5438b486b38904e655f0d23bac1f8f63",
+        "sha256": "a1e5646052b6b0f4a33460a04f27b238161744a925fced285d87d6f9a87b89b2",
+        "bytes": 9444,
+        "duration_seconds": 0.502132
+      },
+      "modifications": [],
+      "derived": [],
+      "review": {
+        "owner_playback": "accepted",
+        "native_linguistic_review": "not_performed",
+        "byte_verification": "sha256_verified",
+        "license_review": "source_metadata_recorded_final_release_review_pending"
+      },
+      "partition": "unassigned"
+    },
+    {
+      "id": "letter-i-us",
+      "kind": "letter",
+      "transcript": "I",
+      "locale": "en-US",
+      "creator": "Muke Tever",
+      "license": "PD-self",
+      "license_url": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:En-us-I.ogg",
+      "source_revision": "https://commons.wikimedia.org/w/index.php?oldid=1229093405",
+      "recording_identity": "5157123c7eab72ffbe1bd4524aa7347746e2eb81",
+      "original": {
+        "path": "originals/letter-i-us.ogg",
+        "sha1": "5157123c7eab72ffbe1bd4524aa7347746e2eb81",
+        "sha256": "7a3a70a505356fd642b866f7c9fb69c28b1861a0242a2b385f6fe36c89f78720",
+        "bytes": 9272,
+        "duration_seconds": 0.487619
+      },
+      "modifications": [],
+      "derived": [],
+      "review": {
+        "owner_playback": "accepted",
+        "native_linguistic_review": "not_performed",
+        "byte_verification": "sha256_verified",
+        "license_review": "source_metadata_recorded_final_release_review_pending"
+      },
+      "partition": "unassigned"
+    },
+    {
+      "id": "letter-o-us",
+      "kind": "letter",
+      "transcript": "O",
+      "locale": "en-US",
+      "creator": "DroEsperanto",
+      "license": "PD-self",
+      "license_url": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:En-us-O.ogg",
+      "source_revision": "https://commons.wikimedia.org/w/index.php?oldid=1229102020",
+      "recording_identity": "d77f4337bb5539ec542a8df93264001fb6a05148",
+      "original": {
+        "path": "originals/letter-o-us.ogg",
+        "sha1": "d77f4337bb5539ec542a8df93264001fb6a05148",
+        "sha256": "ae1fb7b0a8798b4f8e644bcd97a9327130b8e40fe043f3c9729ea8ac9135deed",
+        "bytes": 9072,
+        "duration_seconds": 0.626939
+      },
+      "modifications": [],
+      "derived": [],
+      "review": {
+        "owner_playback": "accepted",
+        "native_linguistic_review": "not_performed",
+        "byte_verification": "sha256_verified",
+        "license_review": "source_metadata_recorded_final_release_review_pending"
+      },
+      "partition": "unassigned"
+    },
+    {
+      "id": "letter-p-us",
+      "kind": "letter",
+      "transcript": "P",
+      "locale": "en-US",
+      "creator": "Dvortygirl",
+      "license": "CC-BY-SA-3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:En-us-p.ogg",
+      "source_revision": "https://commons.wikimedia.org/w/index.php?oldid=1131630891",
+      "recording_identity": "53b29e051e2638d9e1aa802347fa285878130bff",
+      "original": {
+        "path": "originals/letter-p-us.ogg",
+        "sha1": "53b29e051e2638d9e1aa802347fa285878130bff",
+        "sha256": "44b803d91a9bc9fa6052595a8ca09153726a5d518f99f21729c6a92129e4fbe0",
+        "bytes": 9119,
+        "duration_seconds": 0.476009
+      },
+      "modifications": [],
+      "derived": [],
+      "review": {
+        "owner_playback": "accepted",
+        "native_linguistic_review": "not_performed",
+        "byte_verification": "sha256_verified",
+        "license_review": "source_metadata_recorded_final_release_review_pending"
+      },
+      "partition": "unassigned"
+    },
+    {
+      "id": "letter-u-us",
+      "kind": "letter",
+      "transcript": "U",
+      "locale": "en-US",
+      "creator": "Twocs",
+      "license": "CC-BY-SA-3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:En-us-u.ogg",
+      "source_revision": "https://commons.wikimedia.org/w/index.php?oldid=1030686147",
+      "recording_identity": "3377dfc84cebbcb27252ae49d72ae75d689b62f6",
+      "original": {
+        "path": "originals/letter-u-us.ogg",
+        "sha1": "3377dfc84cebbcb27252ae49d72ae75d689b62f6",
+        "sha256": "6ee6fc95197fef69cefae722236ebabd84b4aa6dbe0360fb0f4e820544cfc559",
+        "bytes": 19722,
+        "duration_seconds": 1.57585
+      },
+      "modifications": [],
+      "derived": [],
+      "review": {
+        "owner_playback": "accepted",
+        "native_linguistic_review": "not_performed",
+        "byte_verification": "sha256_verified",
+        "license_review": "source_metadata_recorded_final_release_review_pending"
+      },
+      "partition": "unassigned"
+    },
+    {
+      "id": "hello-us",
+      "kind": "word",
+      "transcript": "Hello",
+      "locale": "en-US",
+      "creator": "Dvortygirl",
+      "license": "PD-self",
+      "license_url": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:En-us-hello.ogg",
+      "source_revision": "https://commons.wikimedia.org/w/index.php?oldid=1229136883",
+      "recording_identity": "4cda0527da53ae7534968dcba6ec986c243ff072",
+      "original": {
+        "path": "originals/hello-us.ogg",
+        "sha1": "4cda0527da53ae7534968dcba6ec986c243ff072",
+        "sha256": "ade8485f1cfd454e27ec1bb93cc0234d3187b2507230f72e96f46ac686e82972",
+        "bytes": 9036,
+        "duration_seconds": 0.487619
+      },
+      "modifications": [],
+      "derived": [],
+      "review": {
+        "owner_playback": "accepted",
+        "native_linguistic_review": "not_performed",
+        "byte_verification": "sha256_verified",
+        "license_review": "source_metadata_recorded_final_release_review_pending"
+      },
+      "partition": "unassigned"
+    },
+    {
+      "id": "hi-us",
+      "kind": "word",
+      "transcript": "Hi",
+      "locale": "en-US",
+      "creator": "Dvortygirl",
+      "license": "CC-BY-SA-3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:En-us-hi.ogg",
+      "source_revision": "https://commons.wikimedia.org/w/index.php?oldid=1119644341",
+      "recording_identity": "d96fe098d0f22d1e2c68303ebc8124d199a79e2f",
+      "original": {
+        "path": "originals/hi-us.ogg",
+        "sha1": "d96fe098d0f22d1e2c68303ebc8124d199a79e2f",
+        "sha256": "6de6a7ee67bf0014cd0da123fc445be1b9128afb1029271eb637408aeb86b6d9",
+        "bytes": 9695,
+        "duration_seconds": 0.568889
+      },
+      "modifications": [],
+      "derived": [],
+      "review": {
+        "owner_playback": "accepted",
+        "native_linguistic_review": "not_performed",
+        "byte_verification": "sha256_verified",
+        "license_review": "source_metadata_recorded_final_release_review_pending"
+      },
+      "partition": "unassigned"
+    },
+    {
+      "id": "goodbye-us",
+      "kind": "word",
+      "transcript": "Goodbye",
+      "locale": "en-US",
+      "creator": "Dvortygirl",
+      "license": "CC-BY-SA-3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:En-us-goodbye.ogg",
+      "source_revision": "https://commons.wikimedia.org/w/index.php?oldid=1031176488",
+      "recording_identity": "eb0110abfbe0ffaddfc8100957c0f10322f64f5a",
+      "original": {
+        "path": "originals/goodbye-us.ogg",
+        "sha1": "eb0110abfbe0ffaddfc8100957c0f10322f64f5a",
+        "sha256": "35334cfbbef2243fc3b50e68e8aa49e5da1de2281bf6fa421b7f985ed5b389cd",
+        "bytes": 13588,
+        "duration_seconds": 1.1
+      },
+      "modifications": [],
+      "derived": [],
+      "review": {
+        "owner_playback": "accepted",
+        "native_linguistic_review": "not_performed",
+        "byte_verification": "sha256_verified",
+        "license_review": "source_metadata_recorded_final_release_review_pending"
+      },
+      "partition": "unassigned"
+    },
+    {
+      "id": "alphabet-rp",
+      "kind": "alphabet",
+      "transcript": "A–Z",
+      "locale": "en-GB",
+      "creator": "Obsweant",
+      "license": "CC-BY-SA-3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Alphabet.oga",
+      "source_revision": "https://commons.wikimedia.org/w/index.php?oldid=1302576746",
+      "recording_identity": "44fa2d3755d7400e28ffec326009db37af73824e",
+      "original": {
+        "path": "originals/alphabet-rp.ogg",
+        "sha1": "44fa2d3755d7400e28ffec326009db37af73824e",
+        "sha256": "2e3dc3c16191cf0b0b677b42bdb8f9e34026f365d58638744a06f9d80dd14158",
+        "bytes": 287806,
+        "duration_seconds": 29.454512
+      },
+      "modifications": [],
+      "derived": [],
+      "review": {
+        "owner_playback": "accepted",
+        "native_linguistic_review": "not_performed",
+        "byte_verification": "sha256_verified",
+        "license_review": "source_metadata_recorded_final_release_review_pending"
+      },
+      "partition": "unassigned"
+    }
+  ],
+  "held": [
+    {
+      "id": "exchange-goodbye-voa",
+      "reason": "redistribution jurisdiction review pending; local owner copy not in GitHub"
+    },
+    {
+      "id": "exchange-hello-voa",
+      "reason": "redistribution jurisdiction review pending; local owner copy not in GitHub"
+    }
+  ]
+}
