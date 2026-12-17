@@ -3,11 +3,11 @@ const supported=["choice","short_answer","match","ordering","open_speaking","ope
 export function renderQuestion(doc,container,q,value,onChange,labels){
  if(!supported.includes(q.type))throw Error("Unsupported question");
  const make=(tag,text,cls)=>{const el=doc.createElement(tag);if(text!==undefined)el.textContent=text;if(cls)el.className=cls;return el};
- const wrap=make("div",undefined,"question");wrap.append(make("p",q.instruction),make("div",q.stimulus,"stimulus"));
+ const wrap=make("div",undefined,"question");wrap.append(make("p",q.instruction));if(!q.media_ref||!/\.(mp3|ogg|wav)$/.test(q.media_ref))wrap.append(make("div",q.stimulus,"stimulus"));
  if(q.media_ref!==null){
   if(!/^([A-Za-z0-9_-]+\/)*[A-Za-z0-9_-]+\.(mp3|ogg|wav|webp|png|svg)$/.test(q.media_ref))throw Error("Unsafe media");
   const audio=/\.(mp3|ogg|wav)$/.test(q.media_ref),media=make(audio?"audio":"img");
-  media.src="./"+q.media_ref;if(audio){media.controls=true;media.preload="none";media.setAttribute("aria-label",labels.audio)}else{media.alt=labels.image;media.loading="lazy"}wrap.append(media);
+  media.src=labels.mediaBase?new URL(q.media_ref.split("/").at(-1),labels.mediaBase).href:"./"+q.media_ref;if(audio){media.controls=true;media.preload="none";media.setAttribute("aria-label",labels.audio)}else{media.alt=labels.image;media.loading="lazy"}wrap.append(media);
  }
  if(q.type==="choice"){
   const group=make("div",undefined,"choices");group.setAttribute("role","group");group.setAttribute("aria-label",labels.choose);
