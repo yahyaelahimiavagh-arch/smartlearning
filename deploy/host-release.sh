@@ -59,7 +59,7 @@ while IFS= read -r line || [[ -n "$line" ]]; do
  [[ "$(wc -c < "$work/assets/$name")" -eq "$size" && "$(digest "$work/assets/$name")" == "$hash" ]] || { echo "Asset mismatch: $name" >&2; exit 4; }
  chmod 644 "$work/assets/$name"
 done < "$work/manifest"
-[[ "$count" -gt 0 && -n "${seen[app.mjs]+x}" ]] || exit 4
+[[ "$count" -gt 0 && -n "${seen[app.js]+x}" ]] || exit 4
 if [[ -e "$release" ]]; then
  [[ -d "$release" && "$(realpath "$release")" == "$release" ]] || exit 2
  for name in "${!seen[@]}"; do [[ -f "$release/$name" && ! -L "$release/$name" && "$(digest "$release/$name")" == "${seen[$name]}" ]] || exit 4; done
