@@ -49,6 +49,9 @@ jobs:
           node tests/quality/gate.test.mjs
           if [[ -f tests/deploy/host-pilot.test.sh ]]; then bash tests/deploy/host-pilot.test.sh; fi
           if [[ -f tests/deploy/forced-command.test.sh ]]; then bash tests/deploy/forced-command.test.sh; fi
+          if [[ -f tests/deploy/host-release.test.sh ]]; then bash tests/deploy/host-release.test.sh; fi
+          if [[ -f tests/core/memory.test.mjs ]]; then node tests/core/domain.test.mjs; node tests/core/scoring.test.mjs; node tests/core/memory.test.mjs; node tests/core/local-store.test.mjs; fi
+          if [[ -f web/build-release.mjs ]]; then node web/build-release.mjs --check; fi
   deploy-pilot:
     name: deploy-pilot
     environment: smartlearning-pilot
@@ -92,4 +95,6 @@ jobs:
           trap 'rm -rf -- "$tmp"' EXIT
           printf '%s\n' "$SSH_KEY" > "$tmp/key"
           printf '%s\n' "$SSH_KNOWN_HOSTS" > "$tmp/known_hosts"
-          ssh -F /dev/null -o BatchMode=yes -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile="$tmp/known_hosts" -o ConnectTimeout=15 -i "$tmp/key" -p "$SSH_PORT" -- "$SSH_USER@$SSH_HOST" "deploy $GITHUB_SHA $hash"
+          protocol=deploy
+          if grep -q '<meta name="smartlearning-assets-sha256"' web/delivery-pilot/index.html; then protocol=deploy-v2; fi
+          ssh -F /dev/null -o BatchMode=yes -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile="$tmp/known_hosts" -o ConnectTimeout=15 -i "$tmp/key" -p "$SSH_PORT" -- "$SSH_USER@$SSH_HOST" "$protocol $GITHUB_SHA $hash"
