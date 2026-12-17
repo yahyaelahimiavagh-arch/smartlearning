@@ -1,0 +1,173 @@
+{
+  "status": "DOWNLOADED_DECODED_NOT_LISTENING_REVIEWED",
+  "records": [
+    {
+      "id": "letter-a-us",
+      "file": "letter-a-us.ogg",
+      "source_sha1": "313de458b379ebc820d35f611e544e3ab8faf19c",
+      "sha256": "9421662073d8e879c6140d89bd1b496e5a9cbb4c92cebde05b0cc1301923c284",
+      "bytes": 23354,
+      "duration_seconds": 1.160998,
+      "source_url": "https://commons.wikimedia.org/wiki/File:En-us-A.ogg",
+      "license": "PD-self",
+      "creator": "Muke Tever",
+      "listening_status": "pending"
+    },
+    {
+      "id": "letter-b-us",
+      "file": "letter-b-us.ogg",
+      "source_sha1": "019f463873b7aee24dc6558ba780ce7550ae5c81",
+      "sha256": "c38d56e8654265fa819be5cf2758721d74a7a8f4154be91996825a4ac8e598e1",
+      "bytes": 21452,
+      "duration_seconds": 1.772834,
+      "source_url": "https://commons.wikimedia.org/wiki/File:En-us-b.ogg",
+      "license": "CC-BY-SA-3.0",
+      "creator": "Twocs",
+      "listening_status": "pending"
+    },
+    {
+      "id": "letter-d-us",
+      "file": "letter-d-us.ogg",
+      "source_sha1": "68b40cad137c7461a0cb9129d7ea5bc14a57cc76",
+      "sha256": "8d27094c948bffc11d2a665e7d3d5f9f9b0c470d25b909c454bb3e9eee00405f",
+      "bytes": 20395,
+      "duration_seconds": 1.615261,
+      "source_url": "https://commons.wikimedia.org/wiki/File:En-us-d.ogg",
+      "license": "CC-BY-SA-3.0",
+      "creator": "Twocs",
+      "listening_status": "pending"
+    },
+    {
+      "id": "letter-e-us",
+      "file": "letter-e-us.ogg",
+      "source_sha1": "6ff8323d5438b486b38904e655f0d23bac1f8f63",
+      "sha256": "a1e5646052b6b0f4a33460a04f27b238161744a925fced285d87d6f9a87b89b2",
+      "bytes": 9444,
+      "duration_seconds": 0.502132,
+      "source_url": "https://commons.wikimedia.org/wiki/File:En-us-e.ogg",
+      "license": "CC-BY-SA-3.0",
+      "creator": "Logictheo",
+      "listening_status": "pending"
+    },
+    {
+      "id": "letter-i-us",
+      "file": "letter-i-us.ogg",
+      "source_sha1": "5157123c7eab72ffbe1bd4524aa7347746e2eb81",
+      "sha256": "7a3a70a505356fd642b866f7c9fb69c28b1861a0242a2b385f6fe36c89f78720",
+      "bytes": 9272,
+      "duration_seconds": 0.487619,
+      "source_url": "https://commons.wikimedia.org/wiki/File:En-us-I.ogg",
+      "license": "PD-self",
+      "creator": "Muke Tever",
+      "listening_status": "pending"
+    },
+    {
+      "id": "letter-o-us",
+      "file": "letter-o-us.ogg",
+      "source_sha1": "d77f4337bb5539ec542a8df93264001fb6a05148",
+      "sha256": "ae1fb7b0a8798b4f8e644bcd97a9327130b8e40fe043f3c9729ea8ac9135deed",
+      "bytes": 9072,
+      "duration_seconds": 0.626939,
+      "source_url": "https://commons.wikimedia.org/wiki/File:En-us-O.ogg",
+      "license": "PD-self",
+      "creator": "DroEsperanto",
+      "listening_status": "pending"
+    },
+    {
+      "id": "letter-p-us",
+      "file": "letter-p-us.ogg",
+      "source_sha1": "53b29e051e2638d9e1aa802347fa285878130bff",
+      "sha256": "44b803d91a9bc9fa6052595a8ca09153726a5d518f99f21729c6a92129e4fbe0",
+      "bytes": 9119,
+      "duration_seconds": 0.476009,
+      "source_url": "https://commons.wikimedia.org/wiki/File:En-us-p.ogg",
+      "license": "CC-BY-SA-3.0",
+      "creator": "Dvortygirl",
+      "listening_status": "pending"
+    },
+    {
+      "id": "letter-u-us",
+      "file": "letter-u-us.ogg",
+      "source_sha1": "3377dfc84cebbcb27252ae49d72ae75d689b62f6",
+      "sha256": "6ee6fc95197fef69cefae722236ebabd84b4aa6dbe0360fb0f4e820544cfc559",
+      "bytes": 19722,
+      "duration_seconds": 1.57585,
+      "source_url": "https://commons.wikimedia.org/wiki/File:En-us-u.ogg",
+      "license": "CC-BY-SA-3.0",
+      "creator": "Twocs",
+      "listening_status": "pending"
+    },
+    {
+      "id": "hello-us",
+      "file": "hello-us.ogg",
+      "source_sha1": "4cda0527da53ae7534968dcba6ec986c243ff072",
+      "sha256": "ade8485f1cfd454e27ec1bb93cc0234d3187b2507230f72e96f46ac686e82972",
+      "bytes": 9036,
+      "duration_seconds": 0.487619,
+      "source_url": "https://commons.wikimedia.org/wiki/File:En-us-hello.ogg",
+      "license": "PD-self",
+      "creator": "Dvortygirl",
+      "listening_status": "pending"
+    },
+    {
+      "id": "hi-us",
+      "file": "hi-us.ogg",
+      "source_sha1": "d96fe098d0f22d1e2c68303ebc8124d199a79e2f",
+      "sha256": "6de6a7ee67bf0014cd0da123fc445be1b9128afb1029271eb637408aeb86b6d9",
+      "bytes": 9695,
+      "duration_seconds": 0.568889,
+      "source_url": "https://commons.wikimedia.org/wiki/File:En-us-hi.ogg",
+      "license": "CC-BY-SA-3.0",
+      "creator": "Dvortygirl",
+      "listening_status": "pending"
+    },
+    {
+      "id": "goodbye-us",
+      "file": "goodbye-us.ogg",
+      "source_sha1": "eb0110abfbe0ffaddfc8100957c0f10322f64f5a",
+      "sha256": "35334cfbbef2243fc3b50e68e8aa49e5da1de2281bf6fa421b7f985ed5b389cd",
+      "bytes": 13588,
+      "duration_seconds": 1.1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:En-us-goodbye.ogg",
+      "license": "CC-BY-SA-3.0",
+      "creator": "Dvortygirl",
+      "listening_status": "pending"
+    },
+    {
+      "id": "exchange-goodbye-voa",
+      "file": "exchange-goodbye-voa.ogg",
+      "source_sha1": "66b7637ca00e29ebf043b727b16caf4f8c5b0137",
+      "sha256": "c2a36b814cc58f40972030b2fe4971373bd89fa42526d67a947092448820bcc3",
+      "bytes": 42786,
+      "duration_seconds": 2.428027,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Goodbye!_-_Goodbye%2C_Anna.ogg",
+      "license": "PD-US-government",
+      "creator": "VOA Learning English",
+      "listening_status": "pending"
+    },
+    {
+      "id": "exchange-hello-voa",
+      "file": "exchange-hello-voa.ogg",
+      "source_sha1": "8bbd802e6198ccd4c74a73a2123e629bf18ee69c",
+      "sha256": "1571524ec4006c5b1b599c14ff46e831461a9a00f374eeffcdfb84364149c765",
+      "bytes": 54891,
+      "duration_seconds": 3.894966,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hello._This_is_Marsha._-_Yes%2C_Marsha.ogg",
+      "license": "PD-US-government",
+      "creator": "VOA Learning English",
+      "listening_status": "pending"
+    },
+    {
+      "id": "alphabet-rp",
+      "file": "alphabet-rp.ogg",
+      "source_sha1": "44fa2d3755d7400e28ffec326009db37af73824e",
+      "sha256": "2e3dc3c16191cf0b0b677b42bdb8f9e34026f365d58638744a06f9d80dd14158",
+      "bytes": 287806,
+      "duration_seconds": 29.454512,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Alphabet.oga",
+      "license": "CC-BY-SA-3.0",
+      "creator": "Obsweant",
+      "listening_status": "pending"
+    }
+  ]
+}
