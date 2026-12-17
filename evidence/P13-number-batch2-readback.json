@@ -1,0 +1,260 @@
+{
+  "schema_version": 1,
+  "status": "staged_not_approved",
+  "source_commit": "45ee4aa3c165cabc9b75aa973cbff82c6fbb9be4",
+  "verification": "Read back 14 binary blobs from GitHub at pinned source commit; independently computed SHA-256, checked byte length, WAV/Ogg signatures and report-to-manifest metadata consistency. Published SHA-1 metadata matched user report; SHA-1 was not independently recomputed in this readback. Termux report records successful FFmpeg decode. No new auditory or rights sign-off.",
+  "verified": [
+    {
+      "id": "us-zero-numberone",
+      "sha256": "cb91b9b7d96c505076205f94bb53eabaf48d456e2368c6341c568041fee0bc6d",
+      "bytes": 10795,
+      "blob": "baa8fe3d4573f2dfee287d0f941ddf7add588d27",
+      "transcript": "zero"
+    },
+    {
+      "id": "us-one-numberone",
+      "sha256": "5d376bafa2254a9d9d428dddc7e51365384cc0ba766be7662abb82b4b6ee44be",
+      "bytes": 10533,
+      "blob": "ca58d464c5c579f81eb13c167c7c5f5ce7c0d5d7",
+      "transcript": "one"
+    },
+    {
+      "id": "us-two-numberone",
+      "sha256": "5a0d8c4453d16d214e29bc065ad224488727734aa56926d19f66d99adfb6213e",
+      "bytes": 10714,
+      "blob": "ba93ae6964991477132e69576df4a0d7ab8a4dcc",
+      "transcript": "two"
+    },
+    {
+      "id": "us-four-numberone",
+      "sha256": "dc034cf3f982f73233483aad11f6bb76fb45b61d163597c5b0a236b4e794152b",
+      "bytes": 12311,
+      "blob": "8f547501c3ed35209a2b51b75e3268c5f6dcd7c4",
+      "transcript": "four"
+    },
+    {
+      "id": "us-five-numberone",
+      "sha256": "8ee2a6f3b7f65a0ee9f87ab1610f1bafc599dbdd60c75044e67a40c2ab2c67ed",
+      "bytes": 16233,
+      "blob": "4b3012a5b161976617de50974d3c204f1a29a5b9",
+      "transcript": "five"
+    },
+    {
+      "id": "us-six-numberone",
+      "sha256": "4ab0d42e317141a2a22ed297dde258c815a5e781b73cb1539a147177b42f58e4",
+      "bytes": 13203,
+      "blob": "cb690241efcaf6e5afbaac10463ec82043e38983",
+      "transcript": "six"
+    },
+    {
+      "id": "us-seven-numberone",
+      "sha256": "d5639c6bc95f381366539ae5ec044ff94831b9bef16ecadceaae10c5f051ea78",
+      "bytes": 15043,
+      "blob": "f64d8c6ef5aac96e9b22bf9f76afdef196418a19",
+      "transcript": "seven"
+    },
+    {
+      "id": "us-eight-numberone",
+      "sha256": "0918cf45796fa891490209c98cc348471fe45f9ab736fd5518f9f36ebb8b09c6",
+      "bytes": 11124,
+      "blob": "991626709b51779a0765fafc05797503f3b72c3d",
+      "transcript": "eight"
+    },
+    {
+      "id": "us-nine-numberone",
+      "sha256": "55056c7c3fced2cff7681e7c1e3a696f7b3a6692f290fc987fb705ecbf0ca38e",
+      "bytes": 12412,
+      "blob": "f4b4262a9581118d6b0f14d5ff0a858dc79dd39f",
+      "transcript": "nine"
+    },
+    {
+      "id": "ll-three-andrevitorkerr",
+      "sha256": "48f5a38e11b1c542a4620593685fcd936405d6d92b346d80c49da0f0daf2aecd",
+      "bytes": 63788,
+      "blob": "3ad64d029a6fef4497296e826b36f171b4217cae",
+      "transcript": "three"
+    },
+    {
+      "id": "us-three-dvortygirl",
+      "sha256": "379f15eb7f0874797c580253194fcff778ffdc608d73e68055d1a2e8dbf799c3",
+      "bytes": 13353,
+      "blob": "254ed7af3a91bec4bed2428de287c28462d277c0",
+      "transcript": "three"
+    },
+    {
+      "id": "us-ten-thedaveross",
+      "sha256": "cbd5fa472a737bfc4fbe2a88b198c6006e5f009a28a412f8ab39dcea3400de47",
+      "bytes": 13507,
+      "blob": "2b378683bbd9a125c095f5387c8b3d3b96255636",
+      "transcript": "ten"
+    },
+    {
+      "id": "ll-two-backache",
+      "sha256": "54b95ee94b0e5075d0460ce7f9a9c00f1b9169572e4d603458be196863feac2c",
+      "bytes": 92972,
+      "blob": "56df8bef90702cd349c3ec9cd871275edab7cf6e",
+      "transcript": "two"
+    },
+    {
+      "id": "ll-four-vealhurl",
+      "sha256": "f99b6eba46510abc46a2dbc364d67fd6b6612d892b1627b320bf4d08af1aba67",
+      "bytes": 74796,
+      "blob": "75cbab7d717ec33ce91992514578ec3112574b5f",
+      "transcript": "four"
+    }
+  ],
+  "number_inventory": {
+    "distinct_file_hashes": 24,
+    "distinct_declared_recording_identities": 24,
+    "numbers_covered": 11,
+    "minimum_additional_files_for_unique_item_mapping": 12,
+    "groups": [
+      {
+        "number": 0,
+        "transcript": "zero",
+        "required_practice": 1,
+        "required_assessment": 3,
+        "available_distinct_file_hashes": 2,
+        "additional_files_for_one_per_item": 2,
+        "candidate_ids": [
+          "us-zero-thedaveross",
+          "us-zero-numberone"
+        ],
+        "approved_recordings": 0
+      },
+      {
+        "number": 1,
+        "transcript": "one",
+        "required_practice": 1,
+        "required_assessment": 2,
+        "available_distinct_file_hashes": 2,
+        "additional_files_for_one_per_item": 1,
+        "candidate_ids": [
+          "ll-one-andrevitorkerr",
+          "us-one-numberone"
+        ],
+        "approved_recordings": 0
+      },
+      {
+        "number": 2,
+        "transcript": "two",
+        "required_practice": 3,
+        "required_assessment": 1,
+        "available_distinct_file_hashes": 3,
+        "additional_files_for_one_per_item": 1,
+        "candidate_ids": [
+          "ll-two-andrevitorkerr",
+          "us-two-numberone",
+          "ll-two-backache"
+        ],
+        "approved_recordings": 0
+      },
+      {
+        "number": 3,
+        "transcript": "three",
+        "required_practice": 2,
+        "required_assessment": 1,
+        "available_distinct_file_hashes": 2,
+        "additional_files_for_one_per_item": 1,
+        "candidate_ids": [
+          "ll-three-andrevitorkerr",
+          "us-three-dvortygirl"
+        ],
+        "approved_recordings": 0
+      },
+      {
+        "number": 4,
+        "transcript": "four",
+        "required_practice": 1,
+        "required_assessment": 2,
+        "available_distinct_file_hashes": 3,
+        "additional_files_for_one_per_item": 0,
+        "candidate_ids": [
+          "ll-four-andrevitorkerr",
+          "us-four-numberone",
+          "ll-four-vealhurl"
+        ],
+        "approved_recordings": 0
+      },
+      {
+        "number": 5,
+        "transcript": "five",
+        "required_practice": 1,
+        "required_assessment": 2,
+        "available_distinct_file_hashes": 2,
+        "additional_files_for_one_per_item": 1,
+        "candidate_ids": [
+          "ll-five-andrevitorkerr",
+          "us-five-numberone"
+        ],
+        "approved_recordings": 0
+      },
+      {
+        "number": 6,
+        "transcript": "six",
+        "required_practice": 2,
+        "required_assessment": 1,
+        "available_distinct_file_hashes": 2,
+        "additional_files_for_one_per_item": 1,
+        "candidate_ids": [
+          "ll-six-baswameenakshi",
+          "us-six-numberone"
+        ],
+        "approved_recordings": 0
+      },
+      {
+        "number": 7,
+        "transcript": "seven",
+        "required_practice": 1,
+        "required_assessment": 2,
+        "available_distinct_file_hashes": 2,
+        "additional_files_for_one_per_item": 1,
+        "candidate_ids": [
+          "ll-seven-backache",
+          "us-seven-numberone"
+        ],
+        "approved_recordings": 0
+      },
+      {
+        "number": 8,
+        "transcript": "eight",
+        "required_practice": 2,
+        "required_assessment": 2,
+        "available_distinct_file_hashes": 2,
+        "additional_files_for_one_per_item": 2,
+        "candidate_ids": [
+          "us-eight-thedaveross",
+          "us-eight-numberone"
+        ],
+        "approved_recordings": 0
+      },
+      {
+        "number": 9,
+        "transcript": "nine",
+        "required_practice": 1,
+        "required_assessment": 2,
+        "available_distinct_file_hashes": 2,
+        "additional_files_for_one_per_item": 1,
+        "candidate_ids": [
+          "us-nine-thedaveross",
+          "us-nine-numberone"
+        ],
+        "approved_recordings": 0
+      },
+      {
+        "number": 10,
+        "transcript": "ten",
+        "required_practice": 1,
+        "required_assessment": 2,
+        "available_distinct_file_hashes": 2,
+        "additional_files_for_one_per_item": 1,
+        "candidate_ids": [
+          "ll-ten-backache",
+          "us-ten-thedaveross"
+        ],
+        "approved_recordings": 0
+      }
+    ]
+  },
+  "remaining": "Verify actual speech, authorship/rights and independence of performances; acquire missing takes; do not assign or enable scoring."
+}
