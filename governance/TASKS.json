@@ -838,16 +838,22 @@
         "web/tests/p11-browser.test.mjs"
       ],
       "expected_deliverables": [
-        "Remaining Pre-A1 lessons in bounded batch"
+        "Twenty-lesson Pre-A1 preview (already delivered under D017)",
+        "AI-First versioned prompt/report contract with bounded conformance tests",
+        "Early B1 Personal Pilot preview on the shared learning engine, not formal B1 completion"
       ],
       "acceptance": [
         {
           "id": "AC1",
-          "evidence": "Remaining mapped Pre-A1 objectives covered with substantial unique lessons and cumulative review."
+          "evidence": "Remaining mapped Pre-A1 content and cumulative review preserved; no mandatory static audio procurement under D018."
         },
         {
           "id": "AC2",
-          "evidence": "Batch passes auditor, representative educational review, renderer and delivery checks."
+          "evidence": "Versioned external AI practice/exam contract, strict report validation and adversarial conformance checks; authentic modality-specific evidence and uncertainty, no automatic mastery from unverified AI reports; representative educational review and pinned delivery tests for changed runtime."
+        },
+        {
+          "id": "AC3",
+          "evidence": "Bounded B1 personal preview prioritized before lower-level completion, with shared engine, explicit self-selected level and no formal prerequisite/mastery claims; release only after applicable checks."
         }
       ],
       "max_revisions": 2,
