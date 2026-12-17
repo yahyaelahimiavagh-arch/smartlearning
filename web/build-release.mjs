@@ -1,5 +1,6 @@
 import {readFileSync,writeFileSync,mkdirSync,readdirSync} from "node:fs";
 import {createHash} from "node:crypto";
+import {execFileSync} from "node:child_process";
 import {auditBundles} from "../validators/curriculum-auditor.mjs";
 import {validateCatalog} from "../learning-core/domain.mjs";
 const root=new URL("../",import.meta.url),read=p=>readFileSync(new URL(p,root),"utf8"),raw=p=>readFileSync(new URL(p,root));
@@ -47,3 +48,6 @@ for(const [path,content] of Object.entries({"index.html":Buffer.from(index),"ass
 }
 if(readdirSync(dir).sort().join()!==entries.join())throw Error("Unexpected generated assets");
 console.log("Versioned pilot: "+entries.length+" assets, 7 lessons, manifest "+hash(manifest));
+
+// Keep local/Termux build checks dependency-free; protected Actions runs the bounded pilot browser suite.
+if(check&&process.env.GITHUB_ACTIONS==="true")execFileSync(process.execPath,[new URL("tests/p11-browser.test.mjs",import.meta.url).pathname],{stdio:"inherit",timeout:300000});
