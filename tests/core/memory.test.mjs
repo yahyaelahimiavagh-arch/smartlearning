@@ -55,6 +55,18 @@ function memoryTests(mem,plan,lesson,assessment,practice){
  const weak=clone(answers);for(const q of assessment.items.slice(0,3))weak[q.item_id]=q.choices.find(x=>x!==q.answer[0]);const failed=mem.recordLocalAssessment(seen,catalog,plan,lesson,assessment,weak,options).memory;
  const s3=begin(failed,3),good=JSON.parse(raw(s3.session));Object.assign(good.observations[0],{independent_correct:100,independent_incorrect:0,error_codes:[],recommended_review:false});
  const afterAI=mem.consumeReport(s3.memory,catalog,plan,lesson,JSON.stringify(good),sid(3),ts).memory;ok(afterAI.progress.mastery[0].status==="needs_review"&&mem.chooseReinforcement(afterAI,catalog,plan,second,later).targets[1].role==="weak","AI never clears confirmed weakness");
+ const baseItem=assessment.items[0],secondObj=plan.objectives[1];
+ const ident={schema_version:1,course_id:"en",lesson_id:second.lesson_id,content_version:1};
+ const newItem={...baseItem,item_id:"X",objective_id:secondObj.objective_id,objective_version:secondObj.version,stimulus:"New primary fixture"};
+ const oldItem={...baseItem,item_id:"Y",role:"review",stimulus:"Independent retrieval fixture"};
+ const newBank={...ident,assessment_version:1,pass_percent:85,essential_percent:85,items:[newItem,oldItem]},newPractice={...ident,items:[{...newItem,item_id:"P",stimulus:"New practice fixture"}]};
+ const newAnswers={X:newItem.answer[0],Y:oldItem.answer[0]};
+ const transfer=mem.recordLocalAssessment(first,catalog,plan,second,newBank,newAnswers,{attempt_id:"B1",completed_at:later,practice:newPractice}).memory;
+ ok(transfer.progress.reviews.find(x=>x.objective_id===objective).interval_days===3,"due independent transfer extends interval");
+ const early=mem.recordLocalAssessment(first,catalog,plan,second,newBank,newAnswers,{attempt_id:"B1",completed_at:ts,practice:newPractice}).memory;
+ ok(early.progress.reviews.find(x=>x.objective_id===objective).due_at===later,"early success does not postpone due review");
+ const transferFail=mem.recordLocalAssessment(first,catalog,plan,second,newBank,{...newAnswers,Y:oldItem.choices.find(x=>x!==oldItem.answer[0])},{attempt_id:"B1",completed_at:later,practice:newPractice}).memory;
+ ok(transferFail.progress.reviews.find(x=>x.objective_id===objective).interval_days===1&&transferFail.progress.mastery.find(x=>x.objective_id===objective).status==="needs_review","failed transfer resets interval and reactivates weakness");
  // Make an artificial later lesson with a large reuse pool; use actual taught IDs and due review records.
  const l=lessonAt(19),p=clone(first);for(let i=1;i<19;i++)p.taught.push({objective_id:plan.objectives[i].objective_id,objective_version:plan.objectives[i].version,first_seen:ts});
  for(let i=1;i<19;i++)p.progress.reviews.push({course_id:"en",objective_id:plan.objectives[i].objective_id,objective_version:plan.objectives[i].version,due_at:later,last_attempt_id:null,interval_days:1});
