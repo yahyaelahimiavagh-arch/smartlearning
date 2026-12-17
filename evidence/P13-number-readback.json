@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "status": "staged_not_approved",
+  "source_commit": "ab60438b9e12035a28dfa54c2815ff88b04cb627",
+  "verification": "Independent GitHub byte readback, SHA-256, file length, WAV/Ogg signature, matching report and manifest metadata. Owner Termux report records ffmpeg decode. No new auditory evaluation or final license sign-off.",
+  "verified": [
+    {
+      "id": "us-zero-thedaveross",
+      "blob": "c025d9c9c97acc67baafb5f481dd18518f6e3693",
+      "sha256": "f5c441cd687c66c4c88f71c5a38292d4af80bb43e7510c852257b1d3a2a91e4d",
+      "bytes": 18232,
+      "transcript": "zero"
+    },
+    {
+      "id": "ll-one-andrevitorkerr",
+      "blob": "cb4581a379966f6e18d9949e79398bb3342afab9",
+      "sha256": "b9034f77350c57311c2cc11a1dc343c41163873c22efc0cb1cfd37968a4411ff",
+      "bytes": 66348,
+      "transcript": "one"
+    },
+    {
+      "id": "ll-two-andrevitorkerr",
+      "blob": "44baa38a3c3778be23f17bf510975a8663259545",
+      "sha256": "b8841f2eba21e79613f08c21b22cfb10dbfac3ac37e0b498eadc86eef50804b2",
+      "bytes": 70508,
+      "transcript": "two"
+    },
+    {
+      "id": "ll-four-andrevitorkerr",
+      "blob": "d3287952c8173b5a63240b6ef56ad0515dd6243e",
+      "sha256": "4c7228df50b8bd7695485a6f60bdf938f0cad7729aed89cc3a6ff25c9bdf9312",
+      "bytes": 63788,
+      "transcript": "four"
+    },
+    {
+      "id": "ll-five-andrevitorkerr",
+      "blob": "dcd2def7fd87aec339ae3d8cce6230b41e169975",
+      "sha256": "1953d727f03afbba79ec47946f70b32ba2991f759191c2063f4fa3edfda5fd24",
+      "bytes": 66604,
+      "transcript": "five"
+    },
+    {
+      "id": "ll-six-baswameenakshi",
+      "blob": "0ee898c7ac6c57c6f0787a3319105756276e7903",
+      "sha256": "17ff9bb73099fdd606793d0a17646f21cce43a5ac88fd04bcfd924cd66065203",
+      "bytes": 126508,
+      "transcript": "six"
+    },
+    {
+      "id": "ll-seven-backache",
+      "blob": "a336af16c1d4f1d375bc498bbdbd5b6f2150d01b",
+      "sha256": "333d2fe08be3dabb742c4207f53d3184cccd3f27a16fe7f324e074ee00751dad",
+      "bytes": 92972,
+      "transcript": "seven"
+    },
+    {
+      "id": "us-eight-thedaveross",
+      "blob": "dbdf019f4b9911f2aa9491bfefd11a6e89ced71b",
+      "sha256": "1ada6236325fa8da7ad64e0c469dec8cfe97a8d794ebf7d26208fae866f30de7",
+      "bytes": 13809,
+      "transcript": "eight"
+    },
+    {
+      "id": "us-nine-thedaveross",
+      "blob": "a0a2077759daa1a9cab6e15c7ff929d5067ef491",
+      "sha256": "bfa1529ba25ca46bcef0efe887d306ad573a0446e46c6071e73d30261c97b9c0",
+      "bytes": 16026,
+      "transcript": "nine"
+    },
+    {
+      "id": "ll-ten-backache",
+      "blob": "844541fcab90b51fff9feee6a1e21dfd6627cdcb",
+      "sha256": "2af15503d9d5ef343f7d71b60a8f24f15761bbf5fdac941f8804f4baefa37f67",
+      "bytes": 92972,
+      "transcript": "ten"
+    }
+  ],
+  "held": [
+    "ll-three-wodencafe"
+  ],
+  "remaining": "Number 3 pinned checksum, additional independent takes for separate partitions, all dialogue recordings, rights and listening review. No assignment or release."
+}
