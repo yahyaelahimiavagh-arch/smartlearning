@@ -99,7 +99,8 @@
     "focus_reading": "Okuma",
     "focus_listening": "Dinleme",
     "focus_review": "Tekrar",
-    "pilotAiHint": "İstersen bugünkü hedefi yapay zekâ öğretmeniyle çalış."
+    "pilotAiHint": "İstersen bugünkü hedefi yapay zekâ öğretmeniyle çalış.",
+    "syntheticAudio": "Yapay eğitim sesi (makine üretimi)"
   },
   "sections": {
     "0": "Bugünkü hedef: İngilizcenin ilk yedi harfini, sıraları değişse bile büyük ve küçük biçimleriyle tanımak. Kelime ezberlemen veya her harfi doğru telaffuz etmen gerekmiyor. Bugün yalnızca harf şekillerini tanıyoruz.",

@@ -99,7 +99,8 @@
     "focus_reading": "Reading",
     "focus_listening": "Listening",
     "focus_review": "Review",
-    "pilotAiHint": "Optionally practise today's objective with an AI tutor."
+    "pilotAiHint": "Optionally practise today's objective with an AI tutor.",
+    "syntheticAudio": "Synthetic learning audio (machine-generated)"
   },
   "sections": {
     "0": "Today's goal: identify the first seven English letters in uppercase and lowercase, even when their order changes. You do not need to memorise words or pronounce every letter correctly. Today we practise recognising letter shapes.",

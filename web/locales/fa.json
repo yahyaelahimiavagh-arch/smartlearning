@@ -99,7 +99,8 @@
     "focus_reading": "خواندن",
     "focus_listening": "شنیدن",
     "focus_review": "مرور",
-    "pilotAiHint": "در صورت تمایل با معلم هوشمند درباره هدف همین درس تمرین کن."
+    "pilotAiHint": "در صورت تمایل با معلم هوشمند درباره هدف همین درس تمرین کن.",
+    "syntheticAudio": "صدای مصنوعی آموزشی (تولید ماشینی)"
   },
   "sections": null,
   "questions": {

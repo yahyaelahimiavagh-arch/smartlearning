@@ -7,7 +7,7 @@ export function renderQuestion(doc,container,q,value,onChange,labels){
  if(q.media_ref!==null){
   if(!/^([A-Za-z0-9_-]+\/)*[A-Za-z0-9_-]+\.(mp3|ogg|wav|webp|png|svg)$/.test(q.media_ref))throw Error("Unsafe media");
   const audio=/\.(mp3|ogg|wav)$/.test(q.media_ref),media=make(audio?"audio":"img");
-  media.src=labels.mediaBase?new URL(q.media_ref.split("/").at(-1),labels.mediaBase).href:"./"+q.media_ref;if(audio){media.controls=true;media.preload="none";media.setAttribute("aria-label",labels.audio)}else{media.alt=labels.image;media.loading="lazy"}wrap.append(media);
+  media.src=labels.mediaBase?new URL(q.media_ref.split("/").at(-1),labels.mediaBase).href:"./"+q.media_ref;if(audio){media.controls=true;media.preload="none";media.setAttribute("aria-label",labels.audio);if(labels.syntheticAudio)wrap.append(make("p",labels.syntheticAudio,"tiny"))}else{media.alt=labels.image;media.loading="lazy"}wrap.append(media);
  }
  if(q.type==="choice"){
   const group=make("div",undefined,"choices");group.setAttribute("role","group");group.setAttribute("aria-label",labels.choose);

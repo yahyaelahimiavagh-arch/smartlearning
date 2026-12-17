@@ -99,7 +99,8 @@
     "focus_reading": "阅读",
     "focus_listening": "听力",
     "focus_review": "复习",
-    "pilotAiHint": "可以选择与 AI 导师练习当天的学习目标。"
+    "pilotAiHint": "可以选择与 AI 导师练习当天的学习目标。",
+    "syntheticAudio": "合成学习音频（机器生成）"
   },
   "sections": {
     "0": "今日目标：即使字母顺序改变，也能识别英语前七个字母的大写和小写形式。无需背单词，也不要求准确读出所有字母。今天只练习识别字母形状。",
