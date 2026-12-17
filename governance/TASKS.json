@@ -779,13 +779,13 @@
       "task_id": "P12-T01",
       "order": 20,
       "phase": "P12",
-      "title": "Pilot learning validation and corrections",
-      "objective": "Pilot learning validation and corrections",
+      "title": "Product stabilization and usability",
+      "objective": "Stabilize lesson delivery, navigation, result review and pending-skill readiness under D016.",
       "depends_on": [
         "P11-T01"
       ],
       "executor": "chatgpt",
-      "reviewer": "gemini",
+      "reviewer": null,
       "publishable": true,
       "allowed_paths": [
         "courses/en/",
@@ -795,20 +795,21 @@
         "evidence/"
       ],
       "expected_deliverables": [
-        "Pilot learning validation and corrections"
+        "Stable mobile preview and bounded Pre-A1 batch delivery",
+        "Direct technical evidence and live release"
       ],
       "acceptance": [
         {
           "id": "AC1",
-          "evidence": "Real immediate and delayed learning evidence recorded without personal data."
+          "evidence": "Navigation, resume, result clarity and safe incomplete-skill state verified; genuine usability observation recorded, not learning evidence."
         },
         {
           "id": "AC2",
-          "evidence": "Necessary bounded corrections validated; quality gate before content expansion."
+          "evidence": "Bounded corrections, batch-ready delivery, placement design continuity, automated regression and live health verified."
         }
       ],
       "max_revisions": 2,
-      "review_rounds_per_attempt": 1,
+      "review_rounds_per_attempt": 0,
       "base_commit": "resolved_at_dispatch",
       "scope_change_requires_owner": true,
       "routine_release_requires_owner": false,
@@ -876,7 +877,7 @@
       "acceptance": [
         {
           "id": "AC1",
-          "evidence": "Comprehensive Pre-A1 assessment, mastery evidence and remediation support verified."
+          "evidence": "Comprehensive Pre-A1 assessment, mastery evidence and remediation support verified; real immediate and delayed learner evidence and independent educational review per D016, without personal data."
         },
         {
           "id": "AC2",
