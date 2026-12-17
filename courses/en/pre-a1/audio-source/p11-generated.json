@@ -1,0 +1,530 @@
+{
+  "schema_version": 1,
+  "engine": "eSpeak NG text-to-speech: 1.52.0  Data at: /data/data/com.termux/files/usr/share/espeak-ng-data",
+  "source_manifest_sha256": "89dc4093967e0f9401cbc1231c8bed4694049d8601c502ad16539f57c522cd40",
+  "provenance": "synthetic speech; phoneme output and decoding verified; not independently listening-reviewed",
+  "clips": [
+    {
+      "path": "courses/en/pre-a1/005/audio/c5p01.mp3",
+      "expected": "A",
+      "voice": "en-gb",
+      "ipa": "ˈeɪ",
+      "duration_seconds": 1.112063,
+      "bytes": 4825,
+      "sha256": "6675c761864dddff31e7360eb3d4d0947fcf78ba1c375f606ef7210e043063f9"
+    },
+    {
+      "path": "courses/en/pre-a1/005/audio/c5p02.mp3",
+      "expected": "E",
+      "voice": "en-gb",
+      "ipa": "ˈiː",
+      "duration_seconds": 1.028571,
+      "bytes": 4511,
+      "sha256": "d01cc746d5a41ee549416a98568f8ef1d80996e605e8003a31c19c409e7e71cc"
+    },
+    {
+      "path": "courses/en/pre-a1/005/audio/c5p03.mp3",
+      "expected": "I",
+      "voice": "en-gb",
+      "ipa": "ˈaɪ",
+      "duration_seconds": 1.060862,
+      "bytes": 4616,
+      "sha256": "ac9d2f990383abd1a05a20dfc77979d9a470e9d17773da08465bf552745b1ace"
+    },
+    {
+      "path": "courses/en/pre-a1/005/audio/c5p04.mp3",
+      "expected": "O",
+      "voice": "en-gb",
+      "ipa": "ˈəʊ",
+      "duration_seconds": 0.978866,
+      "bytes": 4302,
+      "sha256": "975888e6d1a76ab057464ab02e3853d6ea0a9f7441f041b8229cbbe213aa85bc"
+    },
+    {
+      "path": "courses/en/pre-a1/005/audio/c5p05.mp3",
+      "expected": "U",
+      "voice": "en-gb",
+      "ipa": "jˈuː",
+      "duration_seconds": 1.221406,
+      "bytes": 5243,
+      "sha256": "be8dc4cf519b2f9dee9d868b3603698ccc5abea29d16ecb767f101a5d32fd3f1"
+    },
+    {
+      "path": "courses/en/pre-a1/005/audio/c5p06.mp3",
+      "expected": "B",
+      "voice": "en-gb",
+      "ipa": "bˈiː",
+      "duration_seconds": 1.117868,
+      "bytes": 4825,
+      "sha256": "5b18ec4dde41e5a71b4ad9804d68b04bc6af132a40e4ce382502625e56f55659"
+    },
+    {
+      "path": "courses/en/pre-a1/005/audio/c5p07.mp3",
+      "expected": "D",
+      "voice": "en-gb",
+      "ipa": "dˈiː",
+      "duration_seconds": 1.01415,
+      "bytes": 4407,
+      "sha256": "d337b9199099eb3975f7f091e1dc9731ca2560c24bef6e79deb0b0a2f326b108"
+    },
+    {
+      "path": "courses/en/pre-a1/005/audio/c5p08.mp3",
+      "expected": "P",
+      "voice": "en-gb",
+      "ipa": "pˈiː",
+      "duration_seconds": 1.026395,
+      "bytes": 4511,
+      "sha256": "9097500a3bbea6d8f994f8570d9da9bb250e998265e73659ab507fcd4e13312b"
+    },
+    {
+      "path": "courses/en/pre-a1/005/audio/c5a01.mp3",
+      "expected": "P",
+      "voice": "en-us",
+      "ipa": "pˈiː",
+      "duration_seconds": 1.125397,
+      "bytes": 4929,
+      "sha256": "c3060ad39daf8a7738dac409361263ea3e1e7a84366caddd095f71b85c5203f9"
+    },
+    {
+      "path": "courses/en/pre-a1/005/audio/c5a02.mp3",
+      "expected": "U",
+      "voice": "en-us",
+      "ipa": "jˈuː",
+      "duration_seconds": 1.093424,
+      "bytes": 4720,
+      "sha256": "f0f39899bfa4c15a3568ac14d1a73d210e5854e927bda58874d469fcf6836c8f"
+    },
+    {
+      "path": "courses/en/pre-a1/005/audio/c5a03.mp3",
+      "expected": "B",
+      "voice": "en-us",
+      "ipa": "bˈiː",
+      "duration_seconds": 1.029297,
+      "bytes": 4511,
+      "sha256": "c5ab1947b345df1e632b894dd8848b8448f29a1081c549689812cd15757300ca"
+    },
+    {
+      "path": "courses/en/pre-a1/005/audio/c5a04.mp3",
+      "expected": "I",
+      "voice": "en-us",
+      "ipa": "ˈaɪ",
+      "duration_seconds": 0.982358,
+      "bytes": 4302,
+      "sha256": "26d8b13dcf1c9bea268659a350f723b2559412dd8e284eac8db179056a5299d0"
+    },
+    {
+      "path": "courses/en/pre-a1/005/audio/c5a05.mp3",
+      "expected": "D",
+      "voice": "en-us",
+      "ipa": "dˈiː",
+      "duration_seconds": 1.074649,
+      "bytes": 4720,
+      "sha256": "79f4c70775aadd94d7e71aa1968eed16591e48ff90eb7eda0309e916d6d52034"
+    },
+    {
+      "path": "courses/en/pre-a1/005/audio/c5a06.mp3",
+      "expected": "E",
+      "voice": "en-us",
+      "ipa": "ˈiː",
+      "duration_seconds": 0.982902,
+      "bytes": 4302,
+      "sha256": "fb4a72aedf4c4fa63d95dc7c244dcc02418d09df0c75aeeeb517156297c049c6"
+    },
+    {
+      "path": "courses/en/pre-a1/005/audio/c5a07.mp3",
+      "expected": "O",
+      "voice": "en-us",
+      "ipa": "ˈoʊ",
+      "duration_seconds": 1.009705,
+      "bytes": 4407,
+      "sha256": "48029ba75ca25799aaf1a3bebdefb468ebbd491fed5a2f221cc5026df6e4c2df"
+    },
+    {
+      "path": "courses/en/pre-a1/005/audio/c5a08.mp3",
+      "expected": "A",
+      "voice": "en-us",
+      "ipa": "ˈeɪ",
+      "duration_seconds": 0.965941,
+      "bytes": 4302,
+      "sha256": "21c17f1938f51be5e927547b1c7d3852bec4aa4b998c91cd3fb2ca063a3157ee"
+    },
+    {
+      "path": "courses/en/pre-a1/005/audio/c5a09.mp3",
+      "expected": "D",
+      "voice": "en-us",
+      "ipa": "dˈiː",
+      "duration_seconds": 1.079456,
+      "bytes": 4720,
+      "sha256": "df7c00926f69c0556383714123b60c8df84e05dd947060e84c07bae68a3426bf"
+    },
+    {
+      "path": "courses/en/pre-a1/005/audio/c5a10.mp3",
+      "expected": "P",
+      "voice": "en-us",
+      "ipa": "pˈiː",
+      "duration_seconds": 1.07678,
+      "bytes": 4720,
+      "sha256": "59684109ba6fca9027280f2d779143b63a7e1c1326692abf173086fbc4edf3ba"
+    },
+    {
+      "path": "courses/en/pre-a1/005/audio/c5a11.mp3",
+      "expected": "E",
+      "voice": "en-us",
+      "ipa": "ˈiː",
+      "duration_seconds": 0.93941,
+      "bytes": 4198,
+      "sha256": "e8b3256e5782073205f1ae0133e02674946db257a350d35c6f480479ef556d09"
+    },
+    {
+      "path": "courses/en/pre-a1/005/audio/c5a12.mp3",
+      "expected": "I",
+      "voice": "en-us",
+      "ipa": "ˈaɪ",
+      "duration_seconds": 0.983492,
+      "bytes": 4302,
+      "sha256": "28ccd3059d8d519048252a0dd237c6843709df57b4f2285b97b33f543d2b8168"
+    },
+    {
+      "path": "courses/en/pre-a1/006/audio/c6p01.mp3",
+      "expected": "Hello",
+      "voice": "en-gb",
+      "ipa": "həlˈəʊ",
+      "duration_seconds": 1.37093,
+      "bytes": 5869,
+      "sha256": "ade86017f9828ab3b6a7991f49491a86ccb15dcbc2cb6fa98b472488b54899a6"
+    },
+    {
+      "path": "courses/en/pre-a1/006/audio/c6p02.mp3",
+      "expected": "Goodbye",
+      "voice": "en-gb",
+      "ipa": "ɡʊdbˈaɪ",
+      "duration_seconds": 1.451519,
+      "bytes": 6183,
+      "sha256": "fe277aca64eabb1ea4084a87968cd98b41d8cbe62a6dcb1e6011daab61d1586e"
+    },
+    {
+      "path": "courses/en/pre-a1/006/audio/c6p03.mp3",
+      "expected": "Hi",
+      "voice": "en-gb",
+      "ipa": "hˈaɪ",
+      "duration_seconds": 1.158549,
+      "bytes": 5034,
+      "sha256": "0f485eef442126a838a74704f39aaf3c397cb9fe457a5c606ba2d596bacc2b90"
+    },
+    {
+      "path": "courses/en/pre-a1/006/audio/c6p04.mp3",
+      "expected": "Hi",
+      "voice": "en-gb",
+      "ipa": "hˈaɪ",
+      "duration_seconds": 1.103039,
+      "bytes": 4825,
+      "sha256": "dba918ff6f3fb505639260d8500e0629ac112e912873af82daa63af428a16bb4"
+    },
+    {
+      "path": "courses/en/pre-a1/006/audio/c6p05.mp3",
+      "expected": "Goodbye",
+      "voice": "en-gb",
+      "ipa": "ɡʊdbˈaɪ",
+      "duration_seconds": 1.500771,
+      "bytes": 6392,
+      "sha256": "3d95ef744219ee7f1e37bb57ff1b531ab910065c70871d850dfa32b303f96229"
+    },
+    {
+      "path": "courses/en/pre-a1/006/audio/c6p06.mp3",
+      "expected": "Hello",
+      "voice": "en-gb",
+      "ipa": "həlˈəʊ",
+      "duration_seconds": 1.317823,
+      "bytes": 5660,
+      "sha256": "1ff8c4759a2ac2d7599e83cedbf6543f6ca31259b9a229dfa3c3459638c0b24b"
+    },
+    {
+      "path": "courses/en/pre-a1/006/audio/c6a01.mp3",
+      "expected": "Goodbye",
+      "voice": "en-us",
+      "ipa": "ɡʊdbˈaɪ",
+      "duration_seconds": 1.431202,
+      "bytes": 6078,
+      "sha256": "9426d942c79283d449c69de71110b23d966270cf95046972b8b3263553c71398"
+    },
+    {
+      "path": "courses/en/pre-a1/006/audio/c6a02.mp3",
+      "expected": "Hi",
+      "voice": "en-us",
+      "ipa": "hˈaɪ",
+      "duration_seconds": 1.166077,
+      "bytes": 5034,
+      "sha256": "440f4e6569d0aa777fc4415fbc33d8618440d68dbfb7812b3a7b845c5c1cb74f"
+    },
+    {
+      "path": "courses/en/pre-a1/006/audio/c6a03.mp3",
+      "expected": "Hello",
+      "voice": "en-us",
+      "ipa": "həlˈoʊ",
+      "duration_seconds": 1.22644,
+      "bytes": 5347,
+      "sha256": "6486cea67295a29e7ac1d3c4acc6b1461706ebc3e1ab356d0a6105989f885d11"
+    },
+    {
+      "path": "courses/en/pre-a1/006/audio/c6a04.mp3",
+      "expected": "Goodbye",
+      "voice": "en-us",
+      "ipa": "ɡʊdbˈaɪ",
+      "duration_seconds": 1.258277,
+      "bytes": 5451,
+      "sha256": "ac6bde0d2a137d2001a0ec986bf5736e06def476e8d08e2565485eca05383e7b"
+    },
+    {
+      "path": "courses/en/pre-a1/006/audio/c6a05.mp3",
+      "expected": "Hello",
+      "voice": "en-us",
+      "ipa": "həlˈoʊ",
+      "duration_seconds": 1.342766,
+      "bytes": 5765,
+      "sha256": "12197bd3b2205257238f4134f5ce467c54e797b25ad81b0dfdc8d1740af1698e"
+    },
+    {
+      "path": "courses/en/pre-a1/006/audio/c6a06.mp3",
+      "expected": "Hi",
+      "voice": "en-us",
+      "ipa": "hˈaɪ",
+      "duration_seconds": 1.166213,
+      "bytes": 5034,
+      "sha256": "01eb01b1033ba2d0a3c228d6bd9ff487c695fd1604d8c0506ffec769736c4d7c"
+    },
+    {
+      "path": "courses/en/pre-a1/006/audio/c6a07.mp3",
+      "expected": "Goodbye",
+      "voice": "en-us",
+      "ipa": "ɡʊdbˈaɪ",
+      "duration_seconds": 1.319048,
+      "bytes": 5660,
+      "sha256": "50bbc42f3c9a04cd2fd83ec944939ca4ae62165478e684323c35c191cdbf00fd"
+    },
+    {
+      "path": "courses/en/pre-a1/006/audio/c6a08.mp3",
+      "expected": "Hi",
+      "voice": "en-us",
+      "ipa": "hˈaɪ",
+      "duration_seconds": 1.070476,
+      "bytes": 4720,
+      "sha256": "27958132714db3ad2f33c54e3053d8bb20ee7fc055cbb893425946c8359dbd10"
+    },
+    {
+      "path": "courses/en/pre-a1/006/audio/c6a09.mp3",
+      "expected": "Hello",
+      "voice": "en-us",
+      "ipa": "həlˈoʊ",
+      "duration_seconds": 1.33805,
+      "bytes": 5765,
+      "sha256": "ba223525fbbdda71dd27da41f029eba820e271ea32fd560b2e4859f49808a728"
+    },
+    {
+      "path": "courses/en/pre-a1/006/audio/c6a10.mp3",
+      "expected": "Goodbye",
+      "voice": "en-us",
+      "ipa": "ɡʊdbˈaɪ",
+      "duration_seconds": 1.370068,
+      "bytes": 5869,
+      "sha256": "afeb79723f08f08d1b1746ee76c0932de2167ed8df92f6fcbc47033f2d3a9ce1"
+    },
+    {
+      "path": "courses/en/pre-a1/006/audio/c6p07.mp3",
+      "expected": "B",
+      "voice": "en-gb",
+      "ipa": "bˈiː",
+      "duration_seconds": 1.167619,
+      "bytes": 5034,
+      "sha256": "533c04b007449f23f20e4a3e6571679b1a09de6291e98c0077ff25486b095711"
+    },
+    {
+      "path": "courses/en/pre-a1/006/audio/c6p08.mp3",
+      "expected": "E",
+      "voice": "en-gb",
+      "ipa": "ˈiː",
+      "duration_seconds": 1.028662,
+      "bytes": 4511,
+      "sha256": "d9431dd0c4e5613b5cf5a2120acdbc91902de1503f6e37009e68ee99e8d93084"
+    },
+    {
+      "path": "courses/en/pre-a1/006/audio/c6a11.mp3",
+      "expected": "P",
+      "voice": "en-us",
+      "ipa": "pˈiː",
+      "duration_seconds": 1.125896,
+      "bytes": 4929,
+      "sha256": "694f79d7a34242a4d4df342b3556d14369525e5fc769410c872f1241cc277f4a"
+    },
+    {
+      "path": "courses/en/pre-a1/006/audio/c6a12.mp3",
+      "expected": "D",
+      "voice": "en-us",
+      "ipa": "dˈiː",
+      "duration_seconds": 1.025079,
+      "bytes": 4511,
+      "sha256": "061e16c454d9b9c73dd926ad56eea0f25a5ea974af59dd4f16ff8c0762b6a8b2"
+    },
+    {
+      "path": "courses/en/pre-a1/006/audio/c6a13.mp3",
+      "expected": "I",
+      "voice": "en-us",
+      "ipa": "ˈaɪ",
+      "duration_seconds": 1.02127,
+      "bytes": 4511,
+      "sha256": "d33891eaad224c3be5b6c0a195420c07695024b3652816f0ef5ab86e1b50b945"
+    },
+    {
+      "path": "courses/en/pre-a1/006/audio/c6a14.mp3",
+      "expected": "U",
+      "voice": "en-us",
+      "ipa": "jˈuː",
+      "duration_seconds": 1.008571,
+      "bytes": 4407,
+      "sha256": "b372fa29c27f2dafce2f3b4b17f68097fe1e5994e62060125837d90c04547f6f"
+    },
+    {
+      "path": "courses/en/pre-a1/007/audio/c7p03.mp3",
+      "expected": "B",
+      "voice": "en-gb",
+      "ipa": "bˈiː",
+      "duration_seconds": 1.123583,
+      "bytes": 4929,
+      "sha256": "d996a7c528833eacaeec572a12dea14f0805de2064d2b6835bf95cb73b053f16"
+    },
+    {
+      "path": "courses/en/pre-a1/007/audio/c7p04.mp3",
+      "expected": "Hi",
+      "voice": "en-gb",
+      "ipa": "hˈaɪ",
+      "duration_seconds": 1.151474,
+      "bytes": 5034,
+      "sha256": "f86be778f4ea34964370716a994b44afe8c7c53c79d6698fccedac028ef65d27"
+    },
+    {
+      "path": "courses/en/pre-a1/007/audio/c7p09.mp3",
+      "expected": "U",
+      "voice": "en-gb",
+      "ipa": "jˈuː",
+      "duration_seconds": 1.117234,
+      "bytes": 4825,
+      "sha256": "bd0508f6b27d4cd4a56342ed42bc7ca445530247605f12f61f22ed9cbbd21831"
+    },
+    {
+      "path": "courses/en/pre-a1/007/audio/c7p10.mp3",
+      "expected": "Goodbye",
+      "voice": "en-gb",
+      "ipa": "ɡʊdbˈaɪ",
+      "duration_seconds": 1.330703,
+      "bytes": 5765,
+      "sha256": "30d108260a88233b050866531a53b2406be39ab16c34b3ee1ca9b5c7e56a7756"
+    },
+    {
+      "path": "courses/en/pre-a1/007/audio/c7a05.mp3",
+      "expected": "E",
+      "voice": "en-us",
+      "ipa": "ˈiː",
+      "duration_seconds": 1.042721,
+      "bytes": 4511,
+      "sha256": "4a842ca9cff703954babbd6f0d16a14c57229aaeec2ee8d8033e0314b78ec9f0"
+    },
+    {
+      "path": "courses/en/pre-a1/007/audio/c7a06.mp3",
+      "expected": "P",
+      "voice": "en-us",
+      "ipa": "pˈiː",
+      "duration_seconds": 1.079637,
+      "bytes": 4720,
+      "sha256": "5507f0097419e2468289b472a9a7c879a54cc60128010bb176c0e0a094b61789"
+    },
+    {
+      "path": "courses/en/pre-a1/007/audio/c7a07.mp3",
+      "expected": "Hello",
+      "voice": "en-us",
+      "ipa": "həlˈoʊ",
+      "duration_seconds": 1.342721,
+      "bytes": 5765,
+      "sha256": "af6c95ad0b7d9c87bdf3d7e7b7bf53c5ff5be5c736fda155eda940f3434ba8fb"
+    },
+    {
+      "path": "courses/en/pre-a1/007/audio/c7a08.mp3",
+      "expected": "Goodbye",
+      "voice": "en-us",
+      "ipa": "ɡʊdbˈaɪ",
+      "duration_seconds": 1.371111,
+      "bytes": 5869,
+      "sha256": "a3a5fa9a1566a76bf15b8b9be84a622fc885583d88609003c7a90101027935e0"
+    },
+    {
+      "path": "courses/en/pre-a1/007/audio/c7a17.mp3",
+      "expected": "A",
+      "voice": "en-us",
+      "ipa": "ˈeɪ",
+      "duration_seconds": 1.102494,
+      "bytes": 4825,
+      "sha256": "600d491106830fd2b4f91efa413789e3f9b082abc5f2edabf8d6288384977b3e"
+    },
+    {
+      "path": "courses/en/pre-a1/007/audio/c7a18.mp3",
+      "expected": "I",
+      "voice": "en-us",
+      "ipa": "ˈaɪ",
+      "duration_seconds": 1.06907,
+      "bytes": 4720,
+      "sha256": "c2549346d2e056e5940da0466e4ce37366d05cd934b2f0f5b585554ee30f1c38"
+    },
+    {
+      "path": "courses/en/pre-a1/007/audio/c7a19.mp3",
+      "expected": "D",
+      "voice": "en-us",
+      "ipa": "dˈiː",
+      "duration_seconds": 0.977732,
+      "bytes": 4302,
+      "sha256": "69e59d7532bb1c4f06928a49019e0cd9e47cd2d40527047e953d0d6d370a441d"
+    },
+    {
+      "path": "courses/en/pre-a1/007/audio/c7a20.mp3",
+      "expected": "O",
+      "voice": "en-us",
+      "ipa": "ˈoʊ",
+      "duration_seconds": 0.973741,
+      "bytes": 4302,
+      "sha256": "d80c5d8960d1a5a872f7dc8190ebe5165c807a2ebaca1d580f12d3cdedcfb937"
+    },
+    {
+      "path": "courses/en/pre-a1/007/audio/c7a21.mp3",
+      "expected": "Hi",
+      "voice": "en-us",
+      "ipa": "hˈaɪ",
+      "duration_seconds": 1.220635,
+      "bytes": 5243,
+      "sha256": "ae418a00ea603d6c3316480aa07912f141678924d76b7448afac09bd56284314"
+    },
+    {
+      "path": "courses/en/pre-a1/007/audio/c7a22.mp3",
+      "expected": "Goodbye",
+      "voice": "en-us",
+      "ipa": "ɡʊdbˈaɪ",
+      "duration_seconds": 1.370113,
+      "bytes": 5869,
+      "sha256": "380183104704f674d95c73a91ddc1a3572d8731f26e0bbde883b48f23f378f89"
+    },
+    {
+      "path": "courses/en/pre-a1/007/audio/c7a23.mp3",
+      "expected": "Hello",
+      "voice": "en-us",
+      "ipa": "həlˈoʊ",
+      "duration_seconds": 1.221406,
+      "bytes": 5243,
+      "sha256": "9ea1fc42cd500924684d8c07e5b93bfa97aa1d3ff22ab922772bb763ead0e41a"
+    },
+    {
+      "path": "courses/en/pre-a1/007/audio/c7a24.mp3",
+      "expected": "Goodbye",
+      "voice": "en-us",
+      "ipa": "ɡʊdbˈaɪ",
+      "duration_seconds": 1.265351,
+      "bytes": 5451,
+      "sha256": "431b1a67987e77fd560b38b2d7976eb3e3404f659da502a13dca3e32d89799e3"
+    }
+  ]
+}
