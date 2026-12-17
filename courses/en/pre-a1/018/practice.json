@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "course_id": "en",
+  "lesson_id": "EN-PREA1-018",
+  "content_version": 1,
+  "items": [
+    {
+      "item_id": "P01",
+      "objective_id": "EN-PREA1-FORM-R",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شمارهٔ خانهٔ نام را انتخاب کن.",
+      "stimulus": "1. Name ____\n2. Country ____",
+      "choices": [
+        "1",
+        "2"
+      ],
+      "answer": [
+        "1"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "پاسخ درست: 1",
+      "error_codes": [
+        "meaning_recall",
+        "field_confusion"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "P02",
+      "objective_id": "EN-PREA1-FORM-R",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شمارهٔ خانهٔ کشور را انتخاب کن.",
+      "stimulus": "1. COUNTRY ____\n2. NAME ____",
+      "choices": [
+        "1",
+        "2"
+      ],
+      "answer": [
+        "1"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "پاسخ درست: 1",
+      "error_codes": [
+        "meaning_recall",
+        "field_confusion"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "P03",
+      "objective_id": "EN-PREA1-FORM-R",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شمارهٔ خانهٔ نام را انتخاب کن.",
+      "stimulus": "1 [Country]\n2 [Name]",
+      "choices": [
+        "1",
+        "2"
+      ],
+      "answer": [
+        "2"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "پاسخ درست: 2",
+      "error_codes": [
+        "meaning_recall",
+        "field_confusion"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "P04",
+      "objective_id": "EN-PREA1-FORM-R",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شمارهٔ خانهٔ کشور را انتخاب کن.",
+      "stimulus": "1 [Name]\n2 [Country]",
+      "choices": [
+        "1",
+        "2"
+      ],
+      "answer": [
+        "2"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "پاسخ درست: 2",
+      "error_codes": [
+        "meaning_recall",
+        "field_confusion"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "P05",
+      "objective_id": "EN-PREA1-LABELS",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "معنی تابلو: ۱ سرویس بهداشتی، ۲ خروج، ۳ توقف، ۴ باز است.",
+      "stimulus": "← EXIT",
+      "choices": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": [
+        "2"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "پاسخ درست: 2",
+      "error_codes": [
+        "meaning_recall",
+        "letter_confusion"
+      ],
+      "role": "review",
+      "media_ref": null
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "course_id": "en",
+  "lesson_id": "EN-PREA1-018",
+  "content_version": 1,
+  "level": "Pre-A1",
+  "sequence": 18,
+  "focus": "reading",
+  "title": "Reading a simple form",
+  "primary_objective_id": "EN-PREA1-FORM-R",
+  "prerequisites": [
+    "EN-PREA1-NAME-SP",
+    "EN-PREA1-LABELS",
+    "EN-PREA1-ORIGIN-SP"
+  ],
+  "reuses": [
+    "EN-PREA1-NAME-L",
+    "EN-PREA1-NAME-SP",
+    "EN-PREA1-LABELS",
+    "EN-PREA1-ORIGIN-L",
+    "EN-PREA1-ORIGIN-SP"
+  ],
+  "assessment_version": 1,
+  "estimated_minutes": 25,
+  "content_ref": "content.json",
+  "practice_ref": "practice.json",
+  "assessment_ref": "assessment.json",
+  "ai_prompt_ref": "prompts.json"
+}

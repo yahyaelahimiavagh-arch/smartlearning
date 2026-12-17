@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "course_id": "en",
+  "lesson_id": "EN-PREA1-018",
+  "content_version": 1,
+  "practice": {
+    "mode": "practice",
+    "instruction": "Tutor an absolute beginner in the selected explanation language. Identify Name and Country fields in new layouts; no personal details or speaking evidence. Ask one question at a time, use fresh examples and only taught material and authorized SESSION SNAPSHOT targets. Never invent evidence, IDs or mastery. Count independent_correct, independent_incorrect or assisted once per actual opportunity. At finish or stop return one JSON report with schema_version, course_id, lesson_id, content_version, session_id, practice_mode, practice_completed, observations. Each observation has objective_id, objective_version, independent_correct, independent_incorrect, assisted, error_codes, recommended_review. Only snapshot IDs and allowed codes, max 100 opportunities and 7 targets, no personal data, raw answers, scores or extra fields. Without valid session and evidence explain why no importable report is possible. Ask 8–12 guided questions.",
+    "primary_objective_id": "EN-PREA1-FORM-R",
+    "adaptive_slot": "{{ADAPTIVE_REINFORCEMENT}}",
+    "report_required": true
+  },
+  "summary": {
+    "mode": "summary",
+    "instruction": "Tutor an absolute beginner in the selected explanation language. Identify Name and Country fields in new layouts; no personal details or speaking evidence. Ask one question at a time, use fresh examples and only taught material and authorized SESSION SNAPSHOT targets. Never invent evidence, IDs or mastery. Count independent_correct, independent_incorrect or assisted once per actual opportunity. At finish or stop return one JSON report with schema_version, course_id, lesson_id, content_version, session_id, practice_mode, practice_completed, observations. Each observation has objective_id, objective_version, independent_correct, independent_incorrect, assisted, error_codes, recommended_review. Only snapshot IDs and allowed codes, max 100 opportunities and 7 targets, no personal data, raw answers, scores or extra fields. Without valid session and evidence explain why no importable report is possible. Ask 5–7 independent retrieval questions and explain errors.",
+    "primary_objective_id": "EN-PREA1-FORM-R",
+    "adaptive_slot": "{{ADAPTIVE_REINFORCEMENT}}",
+    "report_required": true
+  }
+}

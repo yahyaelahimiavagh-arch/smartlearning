@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "course_id": "en",
+  "lesson_id": "EN-PREA1-019",
+  "content_version": 1,
+  "assessment_version": 1,
+  "pass_percent": 85,
+  "essential_percent": 85,
+  "items": [
+    {
+      "item_id": "A01",
+      "objective_id": "EN-PREA1-FORM-W",
+      "objective_version": 1,
+      "type": "open_writing",
+      "instruction": "فرم را با اطلاعات ساختگی کارت روی کاغذ یا در پاسخ متنی کامل کن.",
+      "stimulus": "Card: Eva · Italy\nName: ___\nCountry: ___",
+      "choices": [],
+      "answer": [],
+      "rubric": [
+        "Correct name in Name and country in Country.",
+        "Required letters present in correct order; minor capitalization variation distinguished from spelling.",
+        "Record copying from cue separately from independent recall; no automatic mastery."
+      ],
+      "weight": 1,
+      "feedback": "نمونهٔ پاسخ؛ بدون نمرهٔ خودکار: Name: Eva\nCountry: Italy",
+      "error_codes": [
+        "field_confusion",
+        "letter_order",
+        "spelling"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A02",
+      "objective_id": "EN-PREA1-FORM-W",
+      "objective_version": 1,
+      "type": "open_writing",
+      "instruction": "فرم را با اطلاعات ساختگی کارت روی کاغذ یا در پاسخ متنی کامل کن.",
+      "stimulus": "Card: Sam · Canada\nCountry: ___\nName: ___",
+      "choices": [],
+      "answer": [],
+      "rubric": [
+        "Correct name in Name and country in Country.",
+        "Required letters present in correct order; minor capitalization variation distinguished from spelling.",
+        "Record copying from cue separately from independent recall; no automatic mastery."
+      ],
+      "weight": 1,
+      "feedback": "نمونهٔ پاسخ؛ بدون نمرهٔ خودکار: Name: Sam\nCountry: Canada",
+      "error_codes": [
+        "field_confusion",
+        "letter_order",
+        "spelling"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A03",
+      "objective_id": "EN-PREA1-FORM-W",
+      "objective_version": 1,
+      "type": "open_writing",
+      "instruction": "فرم را با اطلاعات ساختگی کارت روی کاغذ یا در پاسخ متنی کامل کن.",
+      "stimulus": "Card: Ada · Italy\nName: ___\nCountry: ___",
+      "choices": [],
+      "answer": [],
+      "rubric": [
+        "Correct name in Name and country in Country.",
+        "Required letters present in correct order; minor capitalization variation distinguished from spelling.",
+        "Record copying from cue separately from independent recall; no automatic mastery."
+      ],
+      "weight": 1,
+      "feedback": "نمونهٔ پاسخ؛ بدون نمرهٔ خودکار: Name: Ada\nCountry: Italy",
+      "error_codes": [
+        "field_confusion",
+        "letter_order",
+        "spelling"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A04",
+      "objective_id": "EN-PREA1-FORM-W",
+      "objective_version": 1,
+      "type": "open_writing",
+      "instruction": "فرم را با اطلاعات ساختگی کارت روی کاغذ یا در پاسخ متنی کامل کن.",
+      "stimulus": "Card: Ben · Japan\nCountry: ___\nName: ___",
+      "choices": [],
+      "answer": [],
+      "rubric": [
+        "Correct name in Name and country in Country.",
+        "Required letters present in correct order; minor capitalization variation distinguished from spelling.",
+        "Record copying from cue separately from independent recall; no automatic mastery."
+      ],
+      "weight": 1,
+      "feedback": "نمونهٔ پاسخ؛ بدون نمرهٔ خودکار: Name: Ben\nCountry: Japan",
+      "error_codes": [
+        "field_confusion",
+        "letter_order",
+        "spelling"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A05",
+      "objective_id": "EN-PREA1-FORM-R",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شمارهٔ خانهٔ کشور را انتخاب کن.",
+      "stimulus": "1. Name ___\n2. Country ___",
+      "choices": [
+        "1",
+        "2"
+      ],
+      "answer": [
+        "2"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "پاسخ درست: 2",
+      "error_codes": [
+        "meaning_recall",
+        "field_confusion"
+      ],
+      "role": "review",
+      "media_ref": null
+    },
+    {
+      "item_id": "A06",
+      "objective_id": "EN-PREA1-LETTERS-4",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل بزرگ حرف وسط را انتخاب کن.",
+      "stimulus": "b y D",
+      "choices": [
+        "X",
+        "Y",
+        "Z"
+      ],
+      "answer": [
+        "Y"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "پاسخ درست: Y",
+      "error_codes": [
+        "letter_case",
+        "letter_confusion"
+      ],
+      "role": "review",
+      "media_ref": null
+    }
+  ]
+}

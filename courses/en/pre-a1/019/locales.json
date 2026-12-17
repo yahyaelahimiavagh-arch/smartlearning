@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "lesson_id": "EN-PREA1-019",
+  "locales": {
+    "en": {
+      "sections": {
+        "0": "Today fill Name and Country from a fictional card. Read each label before writing its value.",
+        "2": "Write the letters in the correct order. Names and countries usually begin with capitals; correct letters and fields are today's priority.",
+        "4": "Writing directly from a card is copying. For independent recall, cover the card after studying it and fill a new form without looking. Keep results separate.",
+        "5": "Practise on paper and review against the rubric. No score or mastery is recorded without valid evaluation."
+      },
+      "items": {
+        "P01": {
+          "instruction": "Fill the form using the fictional card on paper or in a text response.",
+          "feedback": "Model response; no automatic score: Name: Mia\nCountry: Canada"
+        },
+        "P02": {
+          "instruction": "Fill the form using the fictional card on paper or in a text response.",
+          "feedback": "Model response; no automatic score: Name: Leo\nCountry: Japan"
+        },
+        "P03": {
+          "instruction": "Choose the number of the name field.",
+          "feedback": "Correct answer: 2"
+        },
+        "A01": {
+          "instruction": "Fill the form using the fictional card on paper or in a text response.",
+          "feedback": "Model response; no automatic score: Name: Eva\nCountry: Italy"
+        },
+        "A02": {
+          "instruction": "Fill the form using the fictional card on paper or in a text response.",
+          "feedback": "Model response; no automatic score: Name: Sam\nCountry: Canada"
+        },
+        "A03": {
+          "instruction": "Fill the form using the fictional card on paper or in a text response.",
+          "feedback": "Model response; no automatic score: Name: Ada\nCountry: Italy"
+        },
+        "A04": {
+          "instruction": "Fill the form using the fictional card on paper or in a text response.",
+          "feedback": "Model response; no automatic score: Name: Ben\nCountry: Japan"
+        },
+        "A05": {
+          "instruction": "Choose the number of the country field.",
+          "feedback": "Correct answer: 2"
+        },
+        "A06": {
+          "instruction": "Choose the uppercase middle letter.",
+          "feedback": "Correct answer: Y"
+        }
+      }
+    },
+    "tr": {
+      "sections": {
+        "0": "Bugün Name ve Country alanlarını kurgusal kartla doldur. Bilgiyi yazmadan önce etiketi oku.",
+        "2": "Harfleri doğru sırada yaz. Kişi ve ülke adları genellikle büyük harfle başlar; bugün doğru harf ve alan önceliklidir.",
+        "4": "Karttan doğrudan yazmak kopyalamadır. Bağımsız hatırlama için kartı kapat ve yeni formu bakmadan doldur. Sonuçları ayrı tut.",
+        "5": "Kâğıtta çalış ve ölçütlere göre kontrol et. Geçerli değerlendirme olmadan puan veya yeterlik kaydedilmez."
+      },
+      "items": {
+        "P01": {
+          "instruction": "Kurgusal kartla formu kâğıtta veya yazılı yanıtta doldur.",
+          "feedback": "Örnek yanıt; otomatik puan yok: Name: Mia\nCountry: Canada"
+        },
+        "P02": {
+          "instruction": "Kurgusal kartla formu kâğıtta veya yazılı yanıtta doldur.",
+          "feedback": "Örnek yanıt; otomatik puan yok: Name: Leo\nCountry: Japan"
+        },
+        "P03": {
+          "instruction": "Ad alanının numarasını seç.",
+          "feedback": "Doğru yanıt: 2"
+        },
+        "A01": {
+          "instruction": "Kurgusal kartla formu kâğıtta veya yazılı yanıtta doldur.",
+          "feedback": "Örnek yanıt; otomatik puan yok: Name: Eva\nCountry: Italy"
+        },
+        "A02": {
+          "instruction": "Kurgusal kartla formu kâğıtta veya yazılı yanıtta doldur.",
+          "feedback": "Örnek yanıt; otomatik puan yok: Name: Sam\nCountry: Canada"
+        },
+        "A03": {
+          "instruction": "Kurgusal kartla formu kâğıtta veya yazılı yanıtta doldur.",
+          "feedback": "Örnek yanıt; otomatik puan yok: Name: Ada\nCountry: Italy"
+        },
+        "A04": {
+          "instruction": "Kurgusal kartla formu kâğıtta veya yazılı yanıtta doldur.",
+          "feedback": "Örnek yanıt; otomatik puan yok: Name: Ben\nCountry: Japan"
+        },
+        "A05": {
+          "instruction": "Ülke alanının numarasını seç.",
+          "feedback": "Doğru yanıt: 2"
+        },
+        "A06": {
+          "instruction": "Ortadaki harfin büyük biçimini seç.",
+          "feedback": "Doğru yanıt: Y"
+        }
+      }
+    },
+    "ru": {
+      "sections": {
+        "0": "Сегодня заполни Name и Country по вымышленной карточке. Перед записью прочитай заголовок.",
+        "2": "Записывай буквы в правильном порядке. Имена и страны обычно начинаются с заглавной; сегодня главное — буквы и поля.",
+        "4": "Запись с карточки — списывание. Для самостоятельного воспроизведения закрой карточку после изучения и заполни новую форму. Разделяй результаты.",
+        "5": "Практикуйся на бумаге и проверяй по критериям. Без надёжной оценки баллы и освоение не фиксируются."
+      },
+      "items": {
+        "P01": {
+          "instruction": "Заполни форму по вымышленной карточке на бумаге или письменно.",
+          "feedback": "Пример ответа; без автоматической оценки: Name: Mia\nCountry: Canada"
+        },
+        "P02": {
+          "instruction": "Заполни форму по вымышленной карточке на бумаге или письменно.",
+          "feedback": "Пример ответа; без автоматической оценки: Name: Leo\nCountry: Japan"
+        },
+        "P03": {
+          "instruction": "Выбери номер поля имени.",
+          "feedback": "Правильный ответ: 2"
+        },
+        "A01": {
+          "instruction": "Заполни форму по вымышленной карточке на бумаге или письменно.",
+          "feedback": "Пример ответа; без автоматической оценки: Name: Eva\nCountry: Italy"
+        },
+        "A02": {
+          "instruction": "Заполни форму по вымышленной карточке на бумаге или письменно.",
+          "feedback": "Пример ответа; без автоматической оценки: Name: Sam\nCountry: Canada"
+        },
+        "A03": {
+          "instruction": "Заполни форму по вымышленной карточке на бумаге или письменно.",
+          "feedback": "Пример ответа; без автоматической оценки: Name: Ada\nCountry: Italy"
+        },
+        "A04": {
+          "instruction": "Заполни форму по вымышленной карточке на бумаге или письменно.",
+          "feedback": "Пример ответа; без автоматической оценки: Name: Ben\nCountry: Japan"
+        },
+        "A05": {
+          "instruction": "Выбери номер поля страны.",
+          "feedback": "Правильный ответ: 2"
+        },
+        "A06": {
+          "instruction": "Выбери заглавную форму средней буквы.",
+          "feedback": "Правильный ответ: Y"
+        }
+      }
+    },
+    "zh-Hans": {
+      "sections": {
+        "0": "今天根据虚构卡片填写 Name 和 Country。填写前先阅读标签。",
+        "2": "按正确顺序写字母。人名和国名通常首字母大写；今天优先检查字母和栏位。",
+        "4": "照卡片填写是抄写。独立回忆时，学习后盖住卡片，不看提示填写新表格。分别记录结果。",
+        "5": "在纸上练习并按标准检查。没有有效评价时，不记录分数或掌握程度。"
+      },
+      "items": {
+        "P01": {
+          "instruction": "根据虚构卡片，在纸上或文字回答中填写表格。",
+          "feedback": "参考回答；不自动评分：Name: Mia\nCountry: Canada"
+        },
+        "P02": {
+          "instruction": "根据虚构卡片，在纸上或文字回答中填写表格。",
+          "feedback": "参考回答；不自动评分：Name: Leo\nCountry: Japan"
+        },
+        "P03": {
+          "instruction": "选择姓名栏的编号。",
+          "feedback": "正确答案：2"
+        },
+        "A01": {
+          "instruction": "根据虚构卡片，在纸上或文字回答中填写表格。",
+          "feedback": "参考回答；不自动评分：Name: Eva\nCountry: Italy"
+        },
+        "A02": {
+          "instruction": "根据虚构卡片，在纸上或文字回答中填写表格。",
+          "feedback": "参考回答；不自动评分：Name: Sam\nCountry: Canada"
+        },
+        "A03": {
+          "instruction": "根据虚构卡片，在纸上或文字回答中填写表格。",
+          "feedback": "参考回答；不自动评分：Name: Ada\nCountry: Italy"
+        },
+        "A04": {
+          "instruction": "根据虚构卡片，在纸上或文字回答中填写表格。",
+          "feedback": "参考回答；不自动评分：Name: Ben\nCountry: Japan"
+        },
+        "A05": {
+          "instruction": "选择国家栏的编号。",
+          "feedback": "正确答案：2"
+        },
+        "A06": {
+          "instruction": "选择中间字母的大写形式。",
+          "feedback": "正确答案：Y"
+        }
+      }
+    }
+  }
+}

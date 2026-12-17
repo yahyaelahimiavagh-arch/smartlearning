@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "course_id": "en",
+  "lesson_id": "EN-PREA1-019",
+  "content_version": 1,
+  "sections": [
+    {
+      "kind": "explanation",
+      "lang": "fa",
+      "text": "امروز دو خانهٔ Name و Country را با اطلاعات کارت ساختگی کامل کن. ابتدا عنوان را بخوان و بعد مقدار مربوط را بنویس."
+    },
+    {
+      "kind": "example",
+      "lang": "en",
+      "text": "Card: Ada · Japan\nName: Ada\nCountry: Japan"
+    },
+    {
+      "kind": "explanation",
+      "lang": "fa",
+      "text": "حروف نام و کشور را به همان ترتیب بنویس. نام افراد و کشورها معمولاً با حرف بزرگ آغاز می‌شوند؛ اولویت این درس ترتیب درست حروف و انتخاب خانه است."
+    },
+    {
+      "kind": "example",
+      "lang": "en",
+      "text": "Card: Ben · Italy\nCountry: Italy\nName: Ben"
+    },
+    {
+      "kind": "common_error",
+      "lang": "fa",
+      "text": "نوشتن مستقیم از کارت رونویسی است. برای یادآوری مستقل، کارت را پس از مطالعه بپوشان و فرم دیگری را بدون نگاه کردن کامل کن. نتایج را جدا نگه دار."
+    },
+    {
+      "kind": "instruction",
+      "lang": "fa",
+      "text": "روی کاغذ تمرین کن و پاسخ را با معیارها بررسی کن. بدون ارزیابی معتبر نمره یا تسلط ثبت نمی‌شود."
+    }
+  ]
+}
