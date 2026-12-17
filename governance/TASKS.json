@@ -831,7 +831,11 @@
       "allowed_paths": [
         "courses/en/",
         "curriculum/",
-        "evidence/"
+        "evidence/",
+        "web/delivery-pilot/assets/bundle.json",
+        "web/delivery-pilot/assets-manifest.tsv",
+        "web/delivery-pilot/index.html",
+        "web/tests/p11-browser.test.mjs"
       ],
       "expected_deliverables": [
         "Remaining Pre-A1 lessons in bounded batch"
