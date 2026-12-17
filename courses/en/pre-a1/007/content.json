@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "course_id": "en",
+  "lesson_id": "EN-PREA1-007",
+  "content_version": 1,
+  "sections": [
+    {
+      "kind": "explanation",
+      "lang": "fa",
+      "text": "امروز مطلب جدیدی معرفی نمی‌شود؛ هدف بازیابی شکل حروف، هشت نام شنیداری و معنی سلام و خداحافظی است."
+    },
+    {
+      "kind": "example",
+      "lang": "en",
+      "text": "A–G · H–N · O–U · V–Z"
+    },
+    {
+      "kind": "instruction",
+      "lang": "fa",
+      "text": "پیش از نگاه کردن به درس‌های گذشته از حافظه پاسخ بده. بعد از تمرین دلیل خطا را بررسی کن."
+    },
+    {
+      "kind": "example",
+      "lang": "en",
+      "text": "A · E · I · O · U · B · D · P"
+    },
+    {
+      "kind": "explanation",
+      "lang": "fa",
+      "text": "در سؤال دیداری به شکل و بزرگی یا کوچکی دقت کن. در شنیدار به صدا گوش کن؛ از متن یا موقعیت گزینه حدس نزن."
+    },
+    {
+      "kind": "example",
+      "lang": "en",
+      "text": "A: Hi!   B: Hello!\nA: Goodbye!   B: Goodbye!"
+    },
+    {
+      "kind": "common_error",
+      "lang": "fa",
+      "text": "قبولی کلی نباید ضعف یک گروه از حروف یا شنیدار را پنهان کند. هدف ضعیف را جداگانه مرور کن."
+    },
+    {
+      "kind": "instruction",
+      "lang": "fa",
+      "text": "آزمون را بدون راهنمایی انجام بده. نتیجهٔ فوری با ماندگاری آینده متفاوت است؛ این مرور گواهی CEFR نیست."
+    }
+  ]
+}

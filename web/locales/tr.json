@@ -87,7 +87,20 @@
     "operationFailed": "İşlem başarısız; önceki veriler korundu.",
     "loading": "Hafıza yükleniyor…",
     "notSaved": "Sonuç kaydedilmedi.",
-    "reportPreview": "Rapor yapısı geçerli; {n} yanıt bildirildi. Kaydetmek için onayla."
+    "reportPreview": "Rapor yapısı geçerli; {n} yanıt bildirildi. Kaydetmek için onayla.",
+    "lessonSelect": "Ders seç",
+    "pilotDay": "Gün {day}",
+    "pilotStep": "Planlanan 20 dersten {day}. ders",
+    "pilotTime": "{n} dk · {focus}",
+    "pilotExam": "{day}. ders sınavı",
+    "pilotExamIntro": "{n} bağımsız soru; cevaplar bitince gösterilir.",
+    "listenFirst": "Önce sesin tamamını dinle.",
+    "audioUnavailable": "Ses kullanılamıyor; dinleme kanıtı kaydedilemez.",
+    "focus_reading": "Okuma",
+    "focus_listening": "Dinleme",
+    "focus_review": "Tekrar",
+    "pilotAiHint": "İstersen bugünkü hedefi yapay zekâ öğretmeniyle çalış.",
+    "syntheticAudio": "Yapay eğitim sesi (makine üretimi)"
   },
   "sections": {
     "0": "Bugünkü hedef: İngilizcenin ilk yedi harfini, sıraları değişse bile büyük ve küçük biçimleriyle tanımak. Kelime ezberlemen veya her harfi doğru telaffuz etmen gerekmiyor. Bugün yalnızca harf şekillerini tanıyoruz.",

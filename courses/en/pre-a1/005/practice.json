@@ -1,0 +1,248 @@
+{
+  "schema_version": 1,
+  "course_id": "en",
+  "lesson_id": "EN-PREA1-005",
+  "content_version": 1,
+  "items": [
+    {
+      "item_id": "P01",
+      "objective_id": "EN-PREA1-LETTER-SOUND",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "صدا را گوش کن و حرف بزرگ درست را انتخاب کن.",
+      "stimulus": "P-5-01",
+      "choices": [
+        "A",
+        "E",
+        "I"
+      ],
+      "answer": [
+        "A"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "حرف شنیده‌شده A است.",
+      "error_codes": [
+        "letter_name_match"
+      ],
+      "role": "primary",
+      "media_ref": "audio/c5p01.mp3"
+    },
+    {
+      "item_id": "P02",
+      "objective_id": "EN-PREA1-LETTER-SOUND",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "صدا را گوش کن و حرف بزرگ درست را انتخاب کن.",
+      "stimulus": "P-5-02",
+      "choices": [
+        "I",
+        "O",
+        "E"
+      ],
+      "answer": [
+        "E"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "حرف شنیده‌شده E است.",
+      "error_codes": [
+        "letter_name_match"
+      ],
+      "role": "primary",
+      "media_ref": "audio/c5p02.mp3"
+    },
+    {
+      "item_id": "P03",
+      "objective_id": "EN-PREA1-LETTER-SOUND",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "صدا را گوش کن و حرف بزرگ درست را انتخاب کن.",
+      "stimulus": "P-5-03",
+      "choices": [
+        "U",
+        "I",
+        "O"
+      ],
+      "answer": [
+        "I"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "حرف شنیده‌شده I است.",
+      "error_codes": [
+        "letter_name_match"
+      ],
+      "role": "primary",
+      "media_ref": "audio/c5p03.mp3"
+    },
+    {
+      "item_id": "P04",
+      "objective_id": "EN-PREA1-LETTER-SOUND",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "صدا را گوش کن و حرف بزرگ درست را انتخاب کن.",
+      "stimulus": "P-5-04",
+      "choices": [
+        "O",
+        "U",
+        "A"
+      ],
+      "answer": [
+        "O"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "حرف شنیده‌شده O است.",
+      "error_codes": [
+        "letter_name_match"
+      ],
+      "role": "primary",
+      "media_ref": "audio/c5p04.mp3"
+    },
+    {
+      "item_id": "P05",
+      "objective_id": "EN-PREA1-LETTER-SOUND",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "صدا را گوش کن و حرف بزرگ درست را انتخاب کن.",
+      "stimulus": "P-5-05",
+      "choices": [
+        "A",
+        "E",
+        "U"
+      ],
+      "answer": [
+        "U"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "حرف شنیده‌شده U است.",
+      "error_codes": [
+        "letter_name_match"
+      ],
+      "role": "primary",
+      "media_ref": "audio/c5p05.mp3"
+    },
+    {
+      "item_id": "P06",
+      "objective_id": "EN-PREA1-LETTER-SOUND",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "صدا را گوش کن و حرف بزرگ درست را انتخاب کن.",
+      "stimulus": "P-5-06",
+      "choices": [
+        "D",
+        "B",
+        "P"
+      ],
+      "answer": [
+        "B"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "حرف شنیده‌شده B است.",
+      "error_codes": [
+        "letter_name_match"
+      ],
+      "role": "primary",
+      "media_ref": "audio/c5p06.mp3"
+    },
+    {
+      "item_id": "P07",
+      "objective_id": "EN-PREA1-LETTER-SOUND",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "صدا را گوش کن و حرف بزرگ درست را انتخاب کن.",
+      "stimulus": "P-5-07",
+      "choices": [
+        "D",
+        "B",
+        "P"
+      ],
+      "answer": [
+        "D"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "حرف شنیده‌شده D است.",
+      "error_codes": [
+        "letter_name_match"
+      ],
+      "role": "primary",
+      "media_ref": "audio/c5p07.mp3"
+    },
+    {
+      "item_id": "P08",
+      "objective_id": "EN-PREA1-LETTER-SOUND",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "صدا را گوش کن و حرف بزرگ درست را انتخاب کن.",
+      "stimulus": "P-5-08",
+      "choices": [
+        "D",
+        "B",
+        "P"
+      ],
+      "answer": [
+        "P"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "حرف شنیده‌شده P است.",
+      "error_codes": [
+        "letter_name_match"
+      ],
+      "role": "primary",
+      "media_ref": "audio/c5p08.mp3"
+    },
+    {
+      "item_id": "P09",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل بزرگ حرف وسط را انتخاب کن.",
+      "stimulus": "i  g  M",
+      "choices": [
+        "B",
+        "C",
+        "G"
+      ],
+      "answer": [
+        "G"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل درست G است.",
+      "error_codes": [
+        "letter_confusion"
+      ],
+      "role": "review",
+      "media_ref": null
+    },
+    {
+      "item_id": "P10",
+      "objective_id": "EN-PREA1-LETTERS-4",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل کوچک حرف وسط را انتخاب کن.",
+      "stimulus": "l  V  T",
+      "choices": [
+        "z",
+        "v",
+        "y"
+      ],
+      "answer": [
+        "v"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل درست v است.",
+      "error_codes": [
+        "letter_confusion"
+      ],
+      "role": "review",
+      "media_ref": null
+    }
+  ]
+}

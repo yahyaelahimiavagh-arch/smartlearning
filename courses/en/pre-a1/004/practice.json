@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "course_id": "en",
+  "lesson_id": "EN-PREA1-004",
+  "content_version": 1,
+  "items": [
+    {
+      "item_id": "P01",
+      "objective_id": "EN-PREA1-LETTERS-4",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل کوچک این حرف را انتخاب کن.",
+      "stimulus": "V",
+      "choices": [
+        "t",
+        "x",
+        "v"
+      ],
+      "answer": [
+        "v"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "جفت این حرف V و v است؛ به شکل و بزرگی یا کوچکی خواسته‌شده دقت کن.",
+      "error_codes": [
+        "letter_confusion"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "P02",
+      "objective_id": "EN-PREA1-LETTERS-4",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل بزرگ این حرف را انتخاب کن.",
+      "stimulus": "w",
+      "choices": [
+        "X",
+        "W",
+        "T"
+      ],
+      "answer": [
+        "W"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "جفت این حرف W و w است؛ به شکل و بزرگی یا کوچکی خواسته‌شده دقت کن.",
+      "error_codes": [
+        "letter_confusion"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "P03",
+      "objective_id": "EN-PREA1-LETTERS-4",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل کوچک این حرف را انتخاب کن.",
+      "stimulus": "X",
+      "choices": [
+        "x",
+        "t",
+        "w"
+      ],
+      "answer": [
+        "x"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "جفت این حرف X و x است؛ به شکل و بزرگی یا کوچکی خواسته‌شده دقت کن.",
+      "error_codes": [
+        "letter_confusion"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "P04",
+      "objective_id": "EN-PREA1-LETTERS-4",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل بزرگ این حرف را انتخاب کن.",
+      "stimulus": "y",
+      "choices": [
+        "T",
+        "W",
+        "Y"
+      ],
+      "answer": [
+        "Y"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "جفت این حرف Y و y است؛ به شکل و بزرگی یا کوچکی خواسته‌شده دقت کن.",
+      "error_codes": [
+        "letter_confusion"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "P05",
+      "objective_id": "EN-PREA1-LETTERS-4",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل کوچک این حرف را انتخاب کن.",
+      "stimulus": "Z",
+      "choices": [
+        "w",
+        "z",
+        "t"
+      ],
+      "answer": [
+        "z"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "جفت این حرف Z و z است؛ به شکل و بزرگی یا کوچکی خواسته‌شده دقت کن.",
+      "error_codes": [
+        "letter_confusion"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "P06",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل کوچک این حرف را انتخاب کن.",
+      "stimulus": "E",
+      "choices": [
+        "e",
+        "u",
+        "x"
+      ],
+      "answer": [
+        "e"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "جفت این حرف E و e است؛ به شکل و بزرگی یا کوچکی خواسته‌شده دقت کن.",
+      "error_codes": [
+        "letter_confusion"
+      ],
+      "role": "review",
+      "media_ref": null
+    },
+    {
+      "item_id": "P07",
+      "objective_id": "EN-PREA1-LETTERS-2",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل کوچک این حرف را انتخاب کن.",
+      "stimulus": "M",
+      "choices": [
+        "u",
+        "x",
+        "m"
+      ],
+      "answer": [
+        "m"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "جفت این حرف M و m است؛ به شکل و بزرگی یا کوچکی خواسته‌شده دقت کن.",
+      "error_codes": [
+        "letter_confusion"
+      ],
+      "role": "review",
+      "media_ref": null
+    },
+    {
+      "item_id": "P08",
+      "objective_id": "EN-PREA1-LETTERS-3",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل کوچک این حرف را انتخاب کن.",
+      "stimulus": "U",
+      "choices": [
+        "x",
+        "u",
+        "t"
+      ],
+      "answer": [
+        "u"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "جفت این حرف U و u است؛ به شکل و بزرگی یا کوچکی خواسته‌شده دقت کن.",
+      "error_codes": [
+        "letter_confusion"
+      ],
+      "role": "review",
+      "media_ref": null
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+# P11-T01 bounded browser acceptance suite
+
+Added under allowed web/ scope. Existing protected CI calls build-release.mjs --check; in GitHub Actions only this invokes the new bounded suite (300-second cap), no changes to protected workflow or other deployment settings. Local builds do not require Chromium. Test covers seven lessons × five locales, 360px layout, each guided and independent item, actual end-of-playback on all 58 MP3 clips, fail-closed missing audio in fixture, cross-lesson evidence and persistence. Synthetic audio is muted in the automated browser only; playback still uses actual decoding. No claimed result until pinned CI logs arrive. Independent educational and listening review remains a separate gate.

@@ -87,7 +87,20 @@
     "operationFailed": "操作失败，原有数据保留。",
     "loading": "正在加载学习记忆…",
     "notSaved": "结果未保存。",
-    "reportPreview": "报告结构有效，记录{n}次回答。请确认保存。"
+    "reportPreview": "报告结构有效，记录{n}次回答。请确认保存。",
+    "lessonSelect": "选择课程",
+    "pilotDay": "第 {day} 天",
+    "pilotStep": "计划 20 课中的第 {day} 课",
+    "pilotTime": "{n} 分钟 · {focus}",
+    "pilotExam": "第 {day} 课测验",
+    "pilotExamIntro": "{n} 道独立题；完成后显示答案。",
+    "listenFirst": "请先完整听完音频。",
+    "audioUnavailable": "音频不可用；无法记录听力证据。",
+    "focus_reading": "阅读",
+    "focus_listening": "听力",
+    "focus_review": "复习",
+    "pilotAiHint": "可以选择与 AI 导师练习当天的学习目标。",
+    "syntheticAudio": "合成学习音频（机器生成）"
   },
   "sections": {
     "0": "今日目标：即使字母顺序改变，也能识别英语前七个字母的大写和小写形式。无需背单词，也不要求准确读出所有字母。今天只练习识别字母形状。",

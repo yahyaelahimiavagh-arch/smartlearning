@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "course_id": "en",
+  "lesson_id": "EN-PREA1-005",
+  "content_version": 1,
+  "sections": [
+    {
+      "kind": "explanation",
+      "lang": "fa",
+      "text": "امروز نام شنیداری هشت حرف A، E، I، O، U، B، D و P را می‌آموزی. نام حرف با صدای آن در یک کلمه یکسان نیست."
+    },
+    {
+      "kind": "example",
+      "lang": "en",
+      "text": "A a · E e · I i · O o · U u · B b · D d · P p"
+    },
+    {
+      "kind": "explanation",
+      "lang": "fa",
+      "text": "نام A، E و I متفاوت است؛ به تمام صدا توجه کن. O و U نیز یکسان نیستند."
+    },
+    {
+      "kind": "example",
+      "lang": "en",
+      "text": "A · I · E     O · U"
+    },
+    {
+      "kind": "common_error",
+      "lang": "fa",
+      "text": "نام B، D و P پایان مشابهی دارد. برای تشخیص، به آغاز نام دقت کن؛ از جای گزینه‌ها حدس نزن."
+    },
+    {
+      "kind": "example",
+      "lang": "en",
+      "text": "B · D · P"
+    },
+    {
+      "kind": "instruction",
+      "lang": "fa",
+      "text": "ابتدا صدا را گوش کن و سپس حرف را انتخاب کن. بعد از پاسخ، بازخورد را بخوان و در صورت نیاز دوباره گوش کن."
+    },
+    {
+      "kind": "instruction",
+      "lang": "fa",
+      "text": "در آزمون بدون متن صوتی پاسخ بده. اگر صدا پخش نشد، سؤال را شاهد شنیدار حساب نکن. این درس آموزش کامل تلفظ الفبا نیست."
+    }
+  ]
+}

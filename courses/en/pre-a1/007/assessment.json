@@ -1,0 +1,581 @@
+{
+  "schema_version": 1,
+  "course_id": "en",
+  "lesson_id": "EN-PREA1-007",
+  "content_version": 1,
+  "assessment_version": 1,
+  "pass_percent": 85,
+  "essential_percent": 85,
+  "items": [
+    {
+      "item_id": "A01",
+      "objective_id": "EN-PREA1-REVIEW-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل کوچک حرف وسط را انتخاب کن.",
+      "stimulus": "l  K  Z",
+      "choices": [
+        "l",
+        "m",
+        "k"
+      ],
+      "answer": [
+        "k"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل درست k است.",
+      "error_codes": [
+        "letter_confusion"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A02",
+      "objective_id": "EN-PREA1-REVIEW-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل بزرگ حرف وسط را انتخاب کن.",
+      "stimulus": "o  s  G",
+      "choices": [
+        "M",
+        "S",
+        "L"
+      ],
+      "answer": [
+        "S"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل درست S است.",
+      "error_codes": [
+        "letter_confusion"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A03",
+      "objective_id": "EN-PREA1-REVIEW-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل کوچک حرف وسط را انتخاب کن.",
+      "stimulus": "r  A  N",
+      "choices": [
+        "a",
+        "n",
+        "o"
+      ],
+      "answer": [
+        "a"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل درست a است.",
+      "error_codes": [
+        "letter_confusion"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A04",
+      "objective_id": "EN-PREA1-REVIEW-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل بزرگ حرف وسط را انتخاب کن.",
+      "stimulus": "u  x  U",
+      "choices": [
+        "N",
+        "O",
+        "X"
+      ],
+      "answer": [
+        "X"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل درست X است.",
+      "error_codes": [
+        "letter_confusion"
+      ],
+      "role": "primary",
+      "media_ref": null
+    },
+    {
+      "item_id": "A05",
+      "objective_id": "EN-PREA1-REVIEW-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "صدا را گوش کن و حرف بزرگ درست را انتخاب کن.",
+      "stimulus": "A-7-05",
+      "choices": [
+        "E",
+        "A",
+        "I"
+      ],
+      "answer": [
+        "E"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "حرف شنیده‌شده E است.",
+      "error_codes": [
+        "letter_name_match"
+      ],
+      "role": "primary",
+      "media_ref": "audio/c7a05.mp3"
+    },
+    {
+      "item_id": "A06",
+      "objective_id": "EN-PREA1-REVIEW-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "صدا را گوش کن و حرف بزرگ درست را انتخاب کن.",
+      "stimulus": "A-7-06",
+      "choices": [
+        "D",
+        "B",
+        "P"
+      ],
+      "answer": [
+        "P"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "حرف شنیده‌شده P است.",
+      "error_codes": [
+        "letter_name_match"
+      ],
+      "role": "primary",
+      "media_ref": "audio/c7a06.mp3"
+    },
+    {
+      "item_id": "A07",
+      "objective_id": "EN-PREA1-REVIEW-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "به گفت‌وگوی کوتاه دو نفر گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+      "stimulus": "A-7-07",
+      "choices": [
+        "1",
+        "2"
+      ],
+      "answer": [
+        "1"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "A: Hello! · B: Hi! — سلام (۱).",
+      "error_codes": [
+        "meaning_recall"
+      ],
+      "role": "primary",
+      "media_ref": "audio/c7a07.mp3"
+    },
+    {
+      "item_id": "A08",
+      "objective_id": "EN-PREA1-REVIEW-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "به گفت‌وگوی کوتاه دو نفر گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+      "stimulus": "A-7-08",
+      "choices": [
+        "1",
+        "2"
+      ],
+      "answer": [
+        "2"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "A: Goodbye! · B: Goodbye! — خداحافظی (۲).",
+      "error_codes": [
+        "meaning_recall"
+      ],
+      "role": "primary",
+      "media_ref": "audio/c7a08.mp3"
+    },
+    {
+      "item_id": "A09",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل بزرگ حرف وسط را انتخاب کن.",
+      "stimulus": "a  a  I",
+      "choices": [
+        "A",
+        "E",
+        "F"
+      ],
+      "answer": [
+        "A"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل درست A است.",
+      "error_codes": [
+        "letter_confusion"
+      ],
+      "role": "review",
+      "media_ref": null
+    },
+    {
+      "item_id": "A10",
+      "objective_id": "EN-PREA1-LETTERS-1",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل کوچک حرف وسط را انتخاب کن.",
+      "stimulus": "d  F  P",
+      "choices": [
+        "e",
+        "g",
+        "f"
+      ],
+      "answer": [
+        "f"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل درست f است.",
+      "error_codes": [
+        "letter_confusion"
+      ],
+      "role": "review",
+      "media_ref": null
+    },
+    {
+      "item_id": "A11",
+      "objective_id": "EN-PREA1-LETTERS-2",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل بزرگ حرف وسط را انتخاب کن.",
+      "stimulus": "g  h  W",
+      "choices": [
+        "I",
+        "H",
+        "N"
+      ],
+      "answer": [
+        "H"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل درست H است.",
+      "error_codes": [
+        "letter_confusion"
+      ],
+      "role": "review",
+      "media_ref": null
+    },
+    {
+      "item_id": "A12",
+      "objective_id": "EN-PREA1-LETTERS-2",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل کوچک حرف وسط را انتخاب کن.",
+      "stimulus": "j  M  D",
+      "choices": [
+        "m",
+        "h",
+        "i"
+      ],
+      "answer": [
+        "m"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل درست m است.",
+      "error_codes": [
+        "letter_confusion"
+      ],
+      "role": "review",
+      "media_ref": null
+    },
+    {
+      "item_id": "A13",
+      "objective_id": "EN-PREA1-LETTERS-3",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل بزرگ حرف وسط را انتخاب کن.",
+      "stimulus": "m  o  K",
+      "choices": [
+        "Q",
+        "R",
+        "O"
+      ],
+      "answer": [
+        "O"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل درست O است.",
+      "error_codes": [
+        "letter_confusion"
+      ],
+      "role": "review",
+      "media_ref": null
+    },
+    {
+      "item_id": "A14",
+      "objective_id": "EN-PREA1-LETTERS-3",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل کوچک حرف وسط را انتخاب کن.",
+      "stimulus": "p  T  R",
+      "choices": [
+        "r",
+        "t",
+        "q"
+      ],
+      "answer": [
+        "t"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل درست t است.",
+      "error_codes": [
+        "letter_confusion"
+      ],
+      "role": "review",
+      "media_ref": null
+    },
+    {
+      "item_id": "A15",
+      "objective_id": "EN-PREA1-LETTERS-4",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل بزرگ حرف وسط را انتخاب کن.",
+      "stimulus": "s  v  Y",
+      "choices": [
+        "V",
+        "X",
+        "Y"
+      ],
+      "answer": [
+        "V"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل درست V است.",
+      "error_codes": [
+        "letter_confusion"
+      ],
+      "role": "review",
+      "media_ref": null
+    },
+    {
+      "item_id": "A16",
+      "objective_id": "EN-PREA1-LETTERS-4",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "شکل کوچک حرف وسط را انتخاب کن.",
+      "stimulus": "v  Z  F",
+      "choices": [
+        "x",
+        "y",
+        "z"
+      ],
+      "answer": [
+        "z"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "شکل درست z است.",
+      "error_codes": [
+        "letter_confusion"
+      ],
+      "role": "review",
+      "media_ref": null
+    },
+    {
+      "item_id": "A17",
+      "objective_id": "EN-PREA1-LETTER-SOUND",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "صدا را گوش کن و حرف بزرگ درست را انتخاب کن.",
+      "stimulus": "A-7-17",
+      "choices": [
+        "A",
+        "E",
+        "I"
+      ],
+      "answer": [
+        "A"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "حرف شنیده‌شده A است.",
+      "error_codes": [
+        "letter_name_match"
+      ],
+      "role": "review",
+      "media_ref": "audio/c7a17.mp3"
+    },
+    {
+      "item_id": "A18",
+      "objective_id": "EN-PREA1-LETTER-SOUND",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "صدا را گوش کن و حرف بزرگ درست را انتخاب کن.",
+      "stimulus": "A-7-18",
+      "choices": [
+        "E",
+        "O",
+        "I"
+      ],
+      "answer": [
+        "I"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "حرف شنیده‌شده I است.",
+      "error_codes": [
+        "letter_name_match"
+      ],
+      "role": "review",
+      "media_ref": "audio/c7a18.mp3"
+    },
+    {
+      "item_id": "A19",
+      "objective_id": "EN-PREA1-LETTER-SOUND",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "صدا را گوش کن و حرف بزرگ درست را انتخاب کن.",
+      "stimulus": "A-7-19",
+      "choices": [
+        "P",
+        "D",
+        "B"
+      ],
+      "answer": [
+        "D"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "حرف شنیده‌شده D است.",
+      "error_codes": [
+        "letter_name_match"
+      ],
+      "role": "review",
+      "media_ref": "audio/c7a19.mp3"
+    },
+    {
+      "item_id": "A20",
+      "objective_id": "EN-PREA1-LETTER-SOUND",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "صدا را گوش کن و حرف بزرگ درست را انتخاب کن.",
+      "stimulus": "A-7-20",
+      "choices": [
+        "O",
+        "U",
+        "A"
+      ],
+      "answer": [
+        "O"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "حرف شنیده‌شده O است.",
+      "error_codes": [
+        "letter_name_match"
+      ],
+      "role": "review",
+      "media_ref": "audio/c7a20.mp3"
+    },
+    {
+      "item_id": "A21",
+      "objective_id": "EN-PREA1-GREETING-L",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "به گفت‌وگوی کوتاه دو نفر گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+      "stimulus": "A-7-21",
+      "choices": [
+        "2",
+        "1"
+      ],
+      "answer": [
+        "1"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "A: Hi! · B: Hello! — سلام (۱).",
+      "error_codes": [
+        "meaning_recall"
+      ],
+      "role": "review",
+      "media_ref": "audio/c7a21.mp3"
+    },
+    {
+      "item_id": "A22",
+      "objective_id": "EN-PREA1-GREETING-L",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "به گفت‌وگوی کوتاه دو نفر گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+      "stimulus": "A-7-22",
+      "choices": [
+        "2",
+        "1"
+      ],
+      "answer": [
+        "2"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "A: Goodbye! · B: Goodbye! — خداحافظی (۲).",
+      "error_codes": [
+        "meaning_recall"
+      ],
+      "role": "review",
+      "media_ref": "audio/c7a22.mp3"
+    },
+    {
+      "item_id": "A23",
+      "objective_id": "EN-PREA1-GREETING-L",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "به گفت‌وگوی کوتاه دو نفر گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+      "stimulus": "A-7-23",
+      "choices": [
+        "1",
+        "2"
+      ],
+      "answer": [
+        "1"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "A: Hello! · B: Hi! — سلام (۱).",
+      "error_codes": [
+        "meaning_recall"
+      ],
+      "role": "review",
+      "media_ref": "audio/c7a23.mp3"
+    },
+    {
+      "item_id": "A24",
+      "objective_id": "EN-PREA1-GREETING-L",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "به گفت‌وگوی کوتاه دو نفر گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+      "stimulus": "A-7-24",
+      "choices": [
+        "1",
+        "2"
+      ],
+      "answer": [
+        "2"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "A: Goodbye! · B: Goodbye! — خداحافظی (۲).",
+      "error_codes": [
+        "meaning_recall"
+      ],
+      "role": "review",
+      "media_ref": "audio/c7a24.mp3"
+    }
+  ]
+}

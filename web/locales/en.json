@@ -87,7 +87,20 @@
     "operationFailed": "Operation failed; previous data retained.",
     "loading": "Loading memory…",
     "notSaved": "Result not saved.",
-    "reportPreview": "Report structure valid; {n} reported responses. Confirm to save."
+    "reportPreview": "Report structure valid; {n} reported responses. Confirm to save.",
+    "lessonSelect": "Choose lesson",
+    "pilotDay": "Day {day}",
+    "pilotStep": "Lesson {day} of 20 planned",
+    "pilotTime": "{n} min · {focus}",
+    "pilotExam": "Lesson {day} test",
+    "pilotExamIntro": "{n} independent questions; answers are shown after completion.",
+    "listenFirst": "Listen to the full audio first.",
+    "audioUnavailable": "Audio unavailable; listening evidence cannot be recorded.",
+    "focus_reading": "Reading",
+    "focus_listening": "Listening",
+    "focus_review": "Review",
+    "pilotAiHint": "Optionally practise today's objective with an AI tutor.",
+    "syntheticAudio": "Synthetic learning audio (machine-generated)"
   },
   "sections": {
     "0": "Today's goal: identify the first seven English letters in uppercase and lowercase, even when their order changes. You do not need to memorise words or pronounce every letter correctly. Today we practise recognising letter shapes.",

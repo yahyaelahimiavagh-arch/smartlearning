@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "course_id": "en",
+  "lesson_id": "EN-PREA1-006",
+  "content_version": 1,
+  "items": [
+    {
+      "item_id": "P01",
+      "objective_id": "EN-PREA1-GREETING-L",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "به گفت‌وگوی کوتاه دو نفر گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+      "stimulus": "P-6-01",
+      "choices": [
+        "1",
+        "2"
+      ],
+      "answer": [
+        "1"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "A: Hello! · B: Hi! — سلام (۱).",
+      "error_codes": [
+        "meaning_recall"
+      ],
+      "role": "primary",
+      "media_ref": "audio/c6p01.mp3"
+    },
+    {
+      "item_id": "P02",
+      "objective_id": "EN-PREA1-GREETING-L",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "به گفت‌وگوی کوتاه دو نفر گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+      "stimulus": "P-6-02",
+      "choices": [
+        "2",
+        "1"
+      ],
+      "answer": [
+        "2"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "A: Goodbye! · B: Goodbye! — خداحافظی (۲).",
+      "error_codes": [
+        "meaning_recall"
+      ],
+      "role": "primary",
+      "media_ref": "audio/c6p02.mp3"
+    },
+    {
+      "item_id": "P03",
+      "objective_id": "EN-PREA1-GREETING-L",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "به گفت‌وگوی کوتاه دو نفر گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+      "stimulus": "P-6-03",
+      "choices": [
+        "1",
+        "2"
+      ],
+      "answer": [
+        "1"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "A: Hi! · B: Hello! — سلام (۱).",
+      "error_codes": [
+        "meaning_recall"
+      ],
+      "role": "primary",
+      "media_ref": "audio/c6p03.mp3"
+    },
+    {
+      "item_id": "P04",
+      "objective_id": "EN-PREA1-GREETING-L",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "به گفت‌وگوی کوتاه دو نفر گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+      "stimulus": "P-6-04",
+      "choices": [
+        "2",
+        "1"
+      ],
+      "answer": [
+        "1"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "A: Hi! · B: Hello! — سلام (۱).",
+      "error_codes": [
+        "meaning_recall"
+      ],
+      "role": "primary",
+      "media_ref": "audio/c6p04.mp3"
+    },
+    {
+      "item_id": "P05",
+      "objective_id": "EN-PREA1-GREETING-L",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "به گفت‌وگوی کوتاه دو نفر گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+      "stimulus": "P-6-05",
+      "choices": [
+        "1",
+        "2"
+      ],
+      "answer": [
+        "2"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "A: Goodbye! · B: Goodbye! — خداحافظی (۲).",
+      "error_codes": [
+        "meaning_recall"
+      ],
+      "role": "primary",
+      "media_ref": "audio/c6p05.mp3"
+    },
+    {
+      "item_id": "P06",
+      "objective_id": "EN-PREA1-GREETING-L",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "به گفت‌وگوی کوتاه دو نفر گوش کن: ۱ = سلام، ۲ = خداحافظی.",
+      "stimulus": "P-6-06",
+      "choices": [
+        "2",
+        "1"
+      ],
+      "answer": [
+        "1"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "A: Hello! · B: Hi! — سلام (۱).",
+      "error_codes": [
+        "meaning_recall"
+      ],
+      "role": "primary",
+      "media_ref": "audio/c6p06.mp3"
+    },
+    {
+      "item_id": "P07",
+      "objective_id": "EN-PREA1-LETTER-SOUND",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "صدا را گوش کن و حرف بزرگ درست را انتخاب کن.",
+      "stimulus": "P-6-07",
+      "choices": [
+        "B",
+        "D",
+        "P"
+      ],
+      "answer": [
+        "B"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "حرف شنیده‌شده B است.",
+      "error_codes": [
+        "letter_name_match"
+      ],
+      "role": "review",
+      "media_ref": "audio/c6p07.mp3"
+    },
+    {
+      "item_id": "P08",
+      "objective_id": "EN-PREA1-LETTER-SOUND",
+      "objective_version": 1,
+      "type": "choice",
+      "instruction": "صدا را گوش کن و حرف بزرگ درست را انتخاب کن.",
+      "stimulus": "P-6-08",
+      "choices": [
+        "I",
+        "O",
+        "E"
+      ],
+      "answer": [
+        "E"
+      ],
+      "rubric": [],
+      "weight": 1,
+      "feedback": "حرف شنیده‌شده E است.",
+      "error_codes": [
+        "letter_name_match"
+      ],
+      "role": "review",
+      "media_ref": "audio/c6p08.mp3"
+    }
+  ]
+}
