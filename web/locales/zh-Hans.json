@@ -116,7 +116,16 @@
     "availableLessons": "计划 {total} 课，已有 {n} 课可预览",
     "resumeHint": "继续上次打开的课程；测验进度不变。",
     "yourAnswer": "你的答案",
-    "correctAnswer": "正确答案"
+    "correctAnswer": "正确答案",
+    "focus_speaking": "口语",
+    "focus_vocabulary": "词汇",
+    "focus_writing": "写作",
+    "focus_assessment": "评估",
+    "focus_pronunciation": "发音",
+    "focus_grammar": "语法",
+    "focus_concept": "概念",
+    "focus_procedure": "步骤",
+    "pendingSkill": "此测验尚待有效技能评估，不记录成绩或掌握情况。"
   },
   "sections": {
     "0": "今日目标：即使字母顺序改变，也能识别英语前七个字母的大写和小写形式。无需背单词，也不要求准确读出所有字母。今天只练习识别字母形状。",

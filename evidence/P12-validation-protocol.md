@@ -9,3 +9,6 @@ D015: validate ready reading skills only; listening and full weekly assessment r
 
 ## Owner usability observation
 The owner confirms the initial attempt was partly random and above their target skill level. Treat as usability only; no learning evidence or delayed result claimed. Result review now separately displays selected and correct responses, folds correct items, and reduces spacing. No raw responses, identity or screenshots retained. Review and deployment pending.
+
+## D016 scope
+Learner validation is deferred to the Pre-A1 exit gate; no manual owner test required for P12. Builder accepts contiguous complete bundles 7–20, rejects partial/gapped bundles, retains synthetic archive verification without delivering audio. New audio references remain unserved, and open skills/listening plus dependent assessed objectives are blocked from scoring and memory evidence. Added missing focus labels in all five languages. The seven-lesson release is still the current content set; future actual batches must pass build/renderer checks. No claim that 20 lessons exist or that future audio is ready.

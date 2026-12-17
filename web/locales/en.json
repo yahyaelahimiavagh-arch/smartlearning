@@ -116,7 +116,16 @@
     "availableLessons": "{n} preview lessons of {total} planned",
     "resumeHint": "Resume the last opened lesson; assessment progress is unchanged.",
     "yourAnswer": "Your answer",
-    "correctAnswer": "Correct answer"
+    "correctAnswer": "Correct answer",
+    "focus_speaking": "Speaking",
+    "focus_vocabulary": "Vocabulary",
+    "focus_writing": "Writing",
+    "focus_assessment": "Assessment",
+    "focus_pronunciation": "Pronunciation",
+    "focus_grammar": "Grammar",
+    "focus_concept": "Concept",
+    "focus_procedure": "Procedure",
+    "pendingSkill": "This test awaits valid skill evaluation. No result or mastery is recorded."
   },
   "sections": {
     "0": "Today's goal: identify the first seven English letters in uppercase and lowercase, even when their order changes. You do not need to memorise words or pronounce every letter correctly. Today we practise recognising letter shapes.",

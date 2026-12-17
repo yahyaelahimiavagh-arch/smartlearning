@@ -1,4 +1,4 @@
-import {readFileSync,writeFileSync,mkdirSync,readdirSync,unlinkSync} from "node:fs";
+import {readFileSync,writeFileSync,mkdirSync,readdirSync,unlinkSync,existsSync} from "node:fs";
 import {createHash} from "node:crypto";
 import {execFileSync} from "node:child_process";
 import {auditBundles} from "../validators/curriculum-auditor.mjs";
@@ -14,9 +14,11 @@ const report=JSON.parse(read("courses/en/pre-a1/audio-source/p11-generated.json"
 if(report.schema_version!==1||report.clips.length!==58||new Set(report.clips.map(x=>x.path)).size!==58)throw Error("Missing verified media report");
 const source=JSON.parse(read("courses/en/pre-a1/audio-source/p11-clips.json"));if(report.source_manifest_sha256!==hash(raw("courses/en/pre-a1/audio-source/p11-clips.json"))||source.clips.length!==58||source.clips.filter(x=>x.exchange?.length===2).length!==24||report.clips.filter(x=>x.exchange?.length===2).length!==24)throw Error("Exchange provenance mismatch");
 const used=new Set();
-for(let d=1;d<=7;d++){
+const parts=["lesson","content","practice","assessment","prompts"];
+let gap=false;
+for(let d=1;d<=plan.lessons.length;d++){
  const dir="courses/en/pre-a1/"+String(d).padStart(3,"0")+"/",bundle={};
- for(const k of ["lesson","content","practice","assessment","prompts"])bundle[k]=JSON.parse(read(dir+k+".json"));
+ const present=[...parts,"locales"].filter(k=>existsSync(new URL(dir+k+".json",root)));if(!present.length){gap=true;continue}if(gap||parts.some(k=>!present.includes(k))||(d!==1&&!present.includes("locales")))throw Error("Partial or non-contiguous lesson "+d);for(const k of parts)bundle[k]=JSON.parse(read(dir+k+".json"));
  if(d!==1){
   const l=JSON.parse(read(dir+"locales.json"));if(l.lesson_id!==bundle.lesson.lesson_id||l.schema_version!==1)throw Error("Invalid locale identity");bundle.localeOverlay=l.locales;
   for(const lang of langs){
@@ -26,15 +28,15 @@ for(let d=1;d<=7;d++){
   }
  }
  for(const q of [...bundle.practice.items,...bundle.assessment.items])if(q.media_ref!==null){
-  const name=q.media_ref.split("/").at(-1),path=dir+q.media_ref;if(!/^c[567][pa][0-9]{2}[.]mp3$/.test(name)||Object.hasOwn(assets,name))throw Error("Unsafe or duplicate media");
+  const name=q.media_ref.split("/").at(-1),path=dir+q.media_ref;if(d>7){if(!/\.(mp3|ogg|wav)$/.test(name))throw Error("New visual media not yet supported");continue;}if(!/^c[567][pa][0-9]{2}[.]mp3$/.test(name)||used.has(path))throw Error("Unsafe or duplicate media");
   const row=report.clips.find(x=>x.path===path),bytes=raw(path);if(!row||row.bytes!==bytes.length||row.sha256!==hash(bytes)||row.duration_seconds<=0||row.duration_seconds>=4)throw Error("Media verification mismatch: "+path);
   used.add(path); // archive verification only: no synthetic media in current delivery
  }
  bundles.push(bundle);
 }
-if(used.size!==58)throw Error("Unreferenced media");
-const audit=auditBundles(plan,bundles);if(!audit.structural_pass||audit.checked!==7)throw Error("Pilot audit failed: "+JSON.stringify(audit.issues));
-const projection={course_id:plan.course_id,level:plan.level,lessons:plan.lessons.slice(0,7),objectives:plan.objectives.slice(0,7)};
+if(bundles.length<7||bundles.length>20||used.size!==58)throw Error("Unreferenced media");
+const audit=auditBundles(plan,bundles);if(!audit.structural_pass||audit.checked!==bundles.length)throw Error("Pilot audit failed: "+JSON.stringify(audit.issues));
+const projection={course_id:plan.course_id,level:plan.level,lessons:plan.lessons.slice(0,bundles.length),objectives:plan.objectives.filter(o=>bundles.some(x=>x.lesson.primary_objective_id===o.objective_id))};
 const omit=(o,fields)=>Object.fromEntries(Object.entries(o).filter(([k])=>!fields.includes(k)));
 const catalog={schema_version:1,course:{course_id:"en",title:"English",content_version:1,levels:["Pre-A1"]},lessons:bundles.map(b=>omit(b.lesson,["schema_version","title","estimated_minutes"])),objectives:projection.objectives.map(o=>omit(o,["parent_outcome_id","error_codes","assessment_evidence","checkpoint","parent_outcome_ids"]))};
 validateCatalog(catalog);
@@ -48,7 +50,7 @@ for(const [path,content] of Object.entries({"index.html":Buffer.from(index),"ass
  const file=new URL(path,base);if(check){if(!readFileSync(file).equals(content))throw Error("Generated asset mismatch: "+path)}else writeFileSync(file,content);
 }
 if(readdirSync(dir).sort().join()!==entries.join())throw Error("Unexpected generated assets");
-console.log("Versioned pilot: "+entries.length+" assets, 7 lessons, manifest "+hash(manifest));
+console.log("Versioned pilot: "+entries.length+" assets, "+bundles.length+" lessons, manifest "+hash(manifest));
 
 // Keep local/Termux build checks dependency-free; protected Actions runs the bounded pilot browser suite.
 if(check&&process.env.GITHUB_ACTIONS==="true")execFileSync(process.execPath,[new URL("tests/p11-browser.test.mjs",import.meta.url).pathname],{stdio:"inherit",timeout:300000});
