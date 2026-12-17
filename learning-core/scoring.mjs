@@ -10,20 +10,20 @@ const unique=a=>new Set(a).size===a.length;
 const clean=s=>typeof s==="string"&&s.length<=2000?s.trim():fail("Invalid answer");
 function validResponse(q,response){
  if(response===undefined||response===null)return false;
- if(isOpen(q))return response===true; // explicit acknowledgement only; never an evaluated response
+ if(isOpen(q)){if(response!==true&&response!==false)fail("Open acknowledgement must be boolean");return response===true;} // explicit acknowledgement only; never an evaluated response
  if(q.type==="match"||q.type==="ordering"){
-  if(!Array.isArray(response)||response.length!==q.choices.length||!unique(response)||response.some(x=>!q.choices.includes(x)))fail("Invalid permutation");
-  return true;
+  if(!Array.isArray(response)||response.length>q.choices.length||!unique(response)||response.some(x=>!q.choices.includes(x)))fail("Invalid permutation");
+  return response.length===q.choices.length;
  }
  const v=clean(response);if(!v)return false;
- if(q.type==="choice"&&!q.choices.includes(v))fail("Choice outside options");
+ if(q.type==="choice"&&!q.choices.includes(response))fail("Choice outside options");
  return true;
 }
 export function evaluateItem(q,response){
  if(!allowedKinds.includes(q.type))fail("Unsupported question type");
  if(!validResponse(q,response))return {outcome:"unanswered",correct:null};
  if(isOpen(q))return {outcome:"needs_evaluation",correct:null};
- const correct=q.type==="match"||q.type==="ordering"?same(response,q.answer):q.answer.includes(clean(response));
+ const correct=q.type==="match"||q.type==="ordering"?same(response,q.answer):q.answer.includes(q.type==="choice"?response:clean(response));
  return {outcome:"scored",correct};
 }
 export function scoreAssessment(lesson,assessment,plan,responses,{previousAttempts=[],kind="assessment",practice}={}){
@@ -46,7 +46,7 @@ export function scoreAssessment(lesson,assessment,plan,responses,{previousAttemp
  const score=total?100*earned/total:null;
  const qualifies=complete&&!open&&!repeated&&total>0&&earned*100>=assessment.pass_percent*total&&objectives.every(o=>o.meets_threshold);
  const status=!complete?"incomplete":repeated?"practice_only":open?"needs_evaluation":qualifies?"assessed_pass":"needs_review";
- return {status,complete,qualifies,score:complete&&!open?score:null,closed_score:complete?score:null,items:items.map((e,i)=>({...e,feedback:complete?assessment.items[i].feedback:null})),objectives:objectives.map(({meets_threshold,...o})=>o)};
+ return {status,complete,qualifies,score:complete&&!open?score:null,closed_score:complete?score:null,items:items.map((e,i)=>({...e,correct:complete?e.correct:null,feedback:complete?assessment.items[i].feedback:null})),objectives:objectives.map(({meets_threshold,...o})=>o)};
 }
 // This transition recomputes evidence from trusted lesson data, never accepts a caller-supplied score.
 export function recordAssessment(progress,catalog,lesson,assessment,plan,responses,options){
@@ -58,6 +58,7 @@ export function recordAssessment(progress,catalog,lesson,assessment,plan,respons
  if(typeof attempt_id!=="string"||progress.attempts.some(a=>a.attempt_id===attempt_id))fail("Duplicate or invalid attempt");
  if(typeof completed_at!=="string"||!Number.isFinite(Date.parse(completed_at))||new Date(completed_at).toISOString()!==completed_at)fail("Invalid time");
  if(progress.attempts.some(a=>a.completed_at>completed_at))fail("Out of order attempt");
+ if(!practice)fail("Canonical practice bundle required");
  if(kind==="delayed_review")fail("Delayed review scheduling and independent bank verification belong to P10-T02");
  const result=scoreAssessment(lesson,assessment,plan,responses,{previousAttempts:progress.attempts,kind,practice});
  if(!result.complete)fail("Incomplete attempt");
@@ -69,7 +70,7 @@ export function recordAssessment(progress,catalog,lesson,assessment,plan,respons
   for(const r of attempt.results){
    const m={course_id:l.course_id,objective_id:r.objective_id,objective_version:r.objective_version,status:result.qualifies?"assessed_pass":"needs_review",evidence_attempt_id:attempt_id,updated_at:completed_at};
    const index=p.mastery.findIndex(x=>x.course_id===m.course_id&&x.objective_id===m.objective_id&&x.objective_version===m.objective_version);
-   if(index<0)p.mastery.push(m);else p.mastery[index]=m;
+   if(index<0)p.mastery.push(m);else if(!(p.mastery[index].status==="assessed_pass"&&!result.qualifies&&r.outcome==="scored"&&r.score>=assessment.essential_percent))p.mastery[index]=m;
   }
  }
  validateProgress(p,catalog);return {progress:p,result};
