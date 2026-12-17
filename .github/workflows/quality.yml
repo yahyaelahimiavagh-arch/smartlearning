@@ -52,6 +52,7 @@ jobs:
           if [[ -f tests/deploy/host-release.test.sh ]]; then bash tests/deploy/host-release.test.sh; fi
           if [[ -f tests/core/memory.test.mjs ]]; then node tests/core/domain.test.mjs; node tests/core/scoring.test.mjs; node tests/core/memory.test.mjs; node tests/core/local-store.test.mjs; fi
           if [[ -f web/build-release.mjs ]]; then node web/build-release.mjs --check; fi
+          if [[ -f tests/core/release-browser.test.mjs ]]; then node tests/core/release-browser.test.mjs; fi
   deploy-pilot:
     name: deploy-pilot
     environment: smartlearning-pilot
@@ -71,6 +72,7 @@ jobs:
           persist-credentials: false
           ref: ${{ github.sha }}
       - name: Deploy only approved pilot artifact
+        id: deliver
         shell: bash
         env:
           SSH_HOST: ${{ secrets.SMARTLEARNING_SSH_HOST }}
@@ -98,3 +100,7 @@ jobs:
           protocol=deploy
           if grep -q '<meta name="smartlearning-assets-sha256"' web/delivery-pilot/index.html; then protocol=deploy-v2; fi
           ssh -F /dev/null -o BatchMode=yes -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile="$tmp/known_hosts" -o ConnectTimeout=15 -i "$tmp/key" -p "$SSH_PORT" -- "$SSH_USER@$SSH_HOST" "$protocol $GITHUB_SHA $hash"
+          if [[ "$protocol" == deploy-v2 ]]; then echo "v2=true" >> "$GITHUB_OUTPUT"; fi
+      - name: Verify deployed learner in a fresh browser
+        if: steps.deliver.outputs.v2 == 'true'
+        run: node tests/core/release-browser.test.mjs --live "$GITHUB_SHA"
